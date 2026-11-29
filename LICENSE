@@ -1,5 +1,4 @@
-<!--! \page LICENSE License -->
-                    GNU AFFERO GENERAL PUBLIC LICENSE
+                    GNU AFFERO GENERAL PUBLIC LICENSE <!--! \page LICENSE License -->
                        Version 3, 19 November 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
