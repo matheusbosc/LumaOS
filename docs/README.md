@@ -2,10 +2,11 @@
 
 ---
 
-![Build Status](https://img.shields.io/badge/build-none-red?style=plastic)
+![Build Status](https://img.shields.io/github/actions/workflow/status/matheusbosc/LumaOS/build.yml?style=plastic&label=Build%20Status)
 ![Architecture](https://img.shields.io/badge/arch-x86_64-blue?style=plastic)
 <a href="https://www.gnu.org/licenses/agpl-3.0.en.html">![License](https://img.shields.io/badge/license-AGPL3.0-green?style=plastic&link=https%3A%2F%2Fwww.gnu.org%2Flicenses%2Fagpl-3.0.en.html)</a>
-![Version](https://img.shields.io/badge/version-v0.1.50-purple?style=plastic)
+![Version](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatheusbosc%2FLumaOS%2Frefs%2Fheads%2Fmaster%2Fconf%2Finfo.json&search=%22version_major%22%5Cs*%3A%5Cs*(%5Cd%2B)%2C%5Cs*%22version_minor%22%5Cs*%3A%5Cs*(%5Cd%2B)%2C%5Cs*%22version_build%22%5Cs*%3A%5Cs*(%5Cd%2B)&replace=%241.%242.%243&style=plastic&label=version&color=purple)
+
 
 ## Contents
 
