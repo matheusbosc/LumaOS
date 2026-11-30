@@ -10,6 +10,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   build:
@@ -131,3 +133,27 @@ jobs:
           target_commitish: ${{ github.sha }}
           generate_release_notes: true
           files: ${{ steps.find-iso.outputs.iso }}
+      
+      # ==========================================
+      # Setup pages
+      # ==========================================
+
+      - name: Upload Documentation
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: doxygen_docs/html/
+    
+  deploy:
+    name: Deploy Documentation
+    needs: build
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
