@@ -1,0 +1,13 @@
+<map id="kernel/src/include/arch/x86_64/pic.h" name="kernel/src/include/arch/x86_64/pic.h">
+<area shape="rect" id="Node000001" title="Handles the legacy PIC for IRQ interrupts." alt="" coords="342,5,478,54"/>
+<area shape="rect" id="Node000002" href="$dd/de7/irq_8c.html" title="IRQ Handler and utilities." alt="" coords="5,102,148,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="327,57,149,107,147,102,326,52"/>
+<area shape="rect" id="Node000003" href="$da/dde/pic_8c.html" title="Handles the legacy PIC for IRQ interrupts." alt="" coords="172,102,315,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="358,61,286,104,284,99,353,63"/>
+<area shape="rect" id="Node000004" href="$d6/dbf/pit_8c.html" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="339,102,481,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="412,67,412,103,408,100,408,71"/>
+<area shape="rect" id="Node000005" href="$de/dbd/keyboard_8c.html" title="Handler and utilities for the keyboard." alt="" coords="505,102,637,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="464,60,533,102,528,101,463,65"/>
+<area shape="rect" id="Node000006" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="662,112,835,141"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="493,51,700,111,695,111,493,57"/>
+</map>

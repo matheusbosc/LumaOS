@@ -1,0 +1,7 @@
+<map id="test_memmove" name="test_memmove">
+<area shape="rect" id="Node000001" title="Tests the memmove utility." alt="" coords="5,29,124,59"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="37,29,33,20,37,11,48,5,65,3,83,5,94,14,88,14,81,10,64,8,49,10,41,15,39,20,42,29"/>
+<area shape="rect" id="Node000002" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="172,29,260,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,42,158,44,153,44,124,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="189,28,185,20,188,11,199,5,216,3,234,5,245,15,240,14,232,10,216,8,201,10,192,15,190,20,194,30"/>
+</map>

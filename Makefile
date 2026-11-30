@@ -60,7 +60,7 @@ out/font.o: kernel/font.psf
 build-iso: $(KERNEL) conf/limine.conf
 	rm -f $(ISO)
 	@$(MAKE) increment-version
-	@$(MAKE) create-iso ISO=out/lumaos_v$$(jq -r '"\(.version_major).\(.version_minor).\(.version_build)"' info.json).iso
+	@$(MAKE) create-iso ISO=out/lumaos_v$$(jq -r '"\(.version_major).\(.version_minor).\(.version_build)"' conf/info.json).iso
 
 # ISO: the kernel + limine.conf + the Limine files -> bootable ISO
 create-iso: $(KERNEL) conf/limine.conf

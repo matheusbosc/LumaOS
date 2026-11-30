@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['sc_5flower_0',['sc_lower',['../de/dbd/keyboard_8c.html#a2b6fa932df31e3c63d497ad0035467c6',1,'keyboard.c']]],
+  ['sc_5fupper_1',['sc_upper',['../de/dbd/keyboard_8c.html#a3e07d0dfeb59de6a82a4b54a8ceea1b1',1,'keyboard.c']]],
+  ['scancode_2',['scancode',['../d7/d6c/structkey__event.html#a549b3ccec7399c120f5422e31ec0b64d',1,'key_event']]],
+  ['scroll_5fup_3',['scroll_up',['../d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6',1,'scroll_up(void):&#160;console.c'],['../d0/de3/console_8h.html#a594f1f31ef96bcf4e7e3494fa5ab02f6',1,'scroll_up(void):&#160;console.c']]],
+  ['serial_2ec_4',['serial.c',['../d8/d90/serial_8c.html',1,'']]],
+  ['serial_2eh_5',['serial.h',['../db/d11/serial_8h.html',1,'']]],
+  ['serial_5finit_6',['serial_init',['../d8/d90/serial_8c.html#a3bcc3a07cfa3cd1f90781a819457d548',1,'serial_init(void):&#160;serial.c'],['../db/d11/serial_8h.html#a3bcc3a07cfa3cd1f90781a819457d548',1,'serial_init(void):&#160;serial.c']]],
+  ['serial_5fprint_5fhex_7',['serial_print_hex',['../d8/d90/serial_8c.html#a184f4757b6a11dfea7d85aaf2c6c1afa',1,'serial_print_hex(uint64_t address, uint64_t digit_count):&#160;serial.c'],['../db/d11/serial_8h.html#a920d342e0592d13bc4a5ce7ee76a4323',1,'serial_print_hex(uint64_t address, uint64_t byte_count):&#160;serial.c']]],
+  ['serial_5fprint_5fint_8',['serial_print_int',['../d8/d90/serial_8c.html#abab9d45660bcbab1de560a82f5495eff',1,'serial_print_int(uint64_t value):&#160;serial.c'],['../db/d11/serial_8h.html#abab9d45660bcbab1de560a82f5495eff',1,'serial_print_int(uint64_t value):&#160;serial.c']]],
+  ['serial_5fputc_9',['serial_putc',['../d8/d90/serial_8c.html#a9c751f48f189bdf68240e476f01ea070',1,'serial_putc(char c):&#160;serial.c'],['../db/d11/serial_8h.html#a9c751f48f189bdf68240e476f01ea070',1,'serial_putc(char c):&#160;serial.c']]],
+  ['serial_5fputs_10',['serial_puts',['../d8/d90/serial_8c.html#a332d255b8b89981594cf9f3dde7dfc58',1,'serial_puts(char *str):&#160;serial.c'],['../db/d11/serial_8h.html#a332d255b8b89981594cf9f3dde7dfc58',1,'serial_puts(char *str):&#160;serial.c']]],
+  ['set_5fbg_5fcolor_11',['set_bg_color',['../d0/d56/console_8c.html#a2161ea6995542b14e950c40e1209c9a7',1,'set_bg_color(struct rgb color):&#160;console.c'],['../d0/de3/console_8h.html#a2161ea6995542b14e950c40e1209c9a7',1,'set_bg_color(struct rgb color):&#160;console.c']]],
+  ['set_5fdebug_5fon_12',['set_debug_on',['../d7/d7f/log_8h.html#af33ddae3110ad1cab4654dd1180612d2',1,'set_debug_on(bool is_on):&#160;log.c'],['../d7/df8/log_8c.html#af33ddae3110ad1cab4654dd1180612d2',1,'set_debug_on(bool is_on):&#160;log.c']]],
+  ['set_5ffg_5fcolor_13',['set_fg_color',['../d0/d56/console_8c.html#aaf367779890b7b1831655ccd2cf563bf',1,'set_fg_color(struct rgb color):&#160;console.c'],['../d0/de3/console_8h.html#aaf367779890b7b1831655ccd2cf563bf',1,'set_fg_color(struct rgb color):&#160;console.c']]],
+  ['set_5fhddm_5foffset_14',['set_hddm_offset',['../d5/d71/vars_8h.html#aae179ccc4f44550893e95cd1a1f9a507',1,'set_hddm_offset(uint64_t value):&#160;vars.c'],['../da/d15/vars_8c.html#a1af7df566da5adba4f2f4b7080877b7b',1,'set_hddm_offset(const uint64_t value):&#160;vars.c']]],
+  ['shift_5fdown_15',['shift_down',['../de/dbd/keyboard_8c.html#a81b69e067fd993115ab3d3bebde7c4f2',1,'shift_down:&#160;keyboard.c'],['../d6/da0/keyboard_8h.html#a81b69e067fd993115ab3d3bebde7c4f2',1,'shift_down:&#160;keyboard.c']]],
+  ['stand_20out_16',['Why does it stand out?',['../index.html#autotoc_md15',1,'']]],
+  ['start_17',['start',['../d8/db8/structvmm__region.html#ad24166b0361f14bcf2c12effcec02a0b',1,'vmm_region']]],
+  ['started_18',['Getting Started',['../index.html#autotoc_md22',1,'']]],
+  ['started_19',['Why it was started?',['../index.html#autotoc_md14',1,'']]],
+  ['strcat_20',['strcat',['../d7/d63/kstring_8h.html#a09061231080cc647a4e74be9fe5b704d',1,'strcat(char *str1, const char *str2):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a09061231080cc647a4e74be9fe5b704d',1,'strcat(char *str1, const char *str2):&#160;kstring.c']]],
+  ['strcmp_21',['strcmp',['../d7/d63/kstring_8h.html#a11bd144d7d44914099a3aeddf1c8567d',1,'strcmp(const char *s1, const char *s2):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a11bd144d7d44914099a3aeddf1c8567d',1,'strcmp(const char *s1, const char *s2):&#160;kstring.c']]],
+  ['strlen_22',['strlen',['../d7/d63/kstring_8h.html#a008e171a518fe0e0352f31b245e03875',1,'strlen(const char *str):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a008e171a518fe0e0352f31b245e03875',1,'strlen(const char *str):&#160;kstring.c']]],
+  ['strncmp_23',['strncmp',['../d7/d63/kstring_8h.html#a07f4a84c11c106e95c32b6ab509346ef',1,'strncmp(const char *s1, const char *s2, size_t n):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a07f4a84c11c106e95c32b6ab509346ef',1,'strncmp(const char *s1, const char *s2, size_t n):&#160;kstring.c']]],
+  ['sub_5frgb_24',['sub_rgb',['../da/dec/color_8h.html#aa171b9215addc18a89315aa9d05c0200',1,'sub_rgb(struct rgb a, struct rgb b):&#160;color.c'],['../d5/def/color_8c.html#aa171b9215addc18a89315aa9d05c0200',1,'sub_rgb(struct rgb a, struct rgb b):&#160;color.c']]]
+];

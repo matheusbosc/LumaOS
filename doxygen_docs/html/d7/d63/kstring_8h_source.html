@@ -1,0 +1,209 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!-- BEGIN opengraph metadata -->
+<meta property="og:title" content="LumaOS" />
+<meta property="og:description" content="An experimental custom OS created from scratch." />
+<meta property="og:url" content="https://jothepro.github.io/doxygen-awesome-css/" />
+<!-- END opengraph metadata -->
+<!-- BEGIN twitter metadata -->
+<meta name="twitter:image:src" content="https://repository-images.githubusercontent.com/348492097/4f16df80-88fb-11eb-9d31-4015ff22c452" />
+<meta name="twitter:title" content="LumaOS" />
+<meta name="twitter:description" content="An experimental custom OS created from scratch." />
+<!-- END twitter metadata -->
+<title>LumaOS: kernel/src/include/lib/kstring.h Source File</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<link rel="icon" type="image/svg+xml" href="logo.drawio.svg"/>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<script type="text/javascript" src="../../codefolding.js"></script>
+<script type="text/javascript" src="../../doxygen-awesome-darkmode-toggle.js"></script>
+<script type="text/javascript" src="../../doxygen-awesome-fragment-copy-button.js"></script>
+<script type="text/javascript" src="../../doxygen-awesome-paragraph-link.js"></script>
+<script type="text/javascript" src="../../doxygen-awesome-interactive-toc.js"></script>
+<script type="text/javascript" src="../../doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="../../toggle-alternative-theme.js"></script>
+<script type="text/javascript">
+    DoxygenAwesomeFragmentCopyButton.init()
+    DoxygenAwesomeDarkModeToggle.init()
+    DoxygenAwesomeParagraphLink.init()
+    DoxygenAwesomeInteractiveToc.init()
+    DoxygenAwesomeTabs.init()
+</script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<script type="text/javascript" src="../../cookie.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="../../doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="../../doxygen-awesome-sidebar-only-darkmode-toggle.css" rel="stylesheet" type="text/css"/>
+<link href="../../theme-round.css" rel="stylesheet" type="text/css"/>
+<link href="../../theme-robot.css" rel="stylesheet" type="text/css"/>
+<link href="../../custom.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<!-- https://tholman.com/github-corners/ -->
+<a href="https://github.com/matheusbosc/LumaOS" class="github-corner" title="View source on GitHub" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
+    <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">LumaOS
+   &#160;<span id="projectnumber">v0.1.50</span>
+   </div>
+   <div id="projectbrief">An experimental x86-64 OS</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+<div id="theme-selection">
+ <label for="theme-select">Theme:</label>
+ <select id="theme-select">
+  <option value="theme-default">Default</option>
+  <option value="theme-round">Round</option>
+  <option value="theme-robot">Robot</option>
+ </select>
+</div>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "../../search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "../../",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('d7/d63/kstring_8h_source.html','../../',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">kstring.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="../../d7/d63/kstring_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#ifndef KERNEL_LIB_STRING_H</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#define KERNEL_LIB_STRING_H</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;stddef.h&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keywordtype">void</span>* <a class="code hl_function" href="../../d7/d63/kstring_8h.html#aba088e716bccbc96d42da97e96316df1">memcpy</a>(<span class="keywordtype">void</span>* dest, <span class="keyword">const</span> <span class="keywordtype">void</span>* src, <span class="keywordtype">size_t</span> n);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keywordtype">void</span>* <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a340d11725e5c81a874f508fbcdf1c5ef">memmove</a>(<span class="keywordtype">void</span>* dest, <span class="keyword">const</span> <span class="keywordtype">void</span>* src, <span class="keywordtype">size_t</span> n);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keywordtype">void</span>* <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a1dfdc55c5334154353963674598faf1b">memset</a>(<span class="keywordtype">void</span>* dest, <span class="keywordtype">int</span> c, <span class="keywordtype">size_t</span> n);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keywordtype">int</span> <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a701be7fad48e63631c1e6a656ab729c6">memcmp</a>(<span class="keyword">const</span> <span class="keywordtype">void</span>* a, <span class="keyword">const</span> <span class="keywordtype">void</span>* b, <span class="keywordtype">size_t</span> n);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="keywordtype">int</span> <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a11bd144d7d44914099a3aeddf1c8567d">strcmp</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *s1, <span class="keyword">const</span> <span class="keywordtype">char</span> *s2);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keywordtype">int</span> <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a07f4a84c11c106e95c32b6ab509346ef">strncmp</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *s1, <span class="keyword">const</span> <span class="keywordtype">char</span> *s2, <span class="keywordtype">size_t</span> n);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="keywordtype">size_t</span> <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a008e171a518fe0e0352f31b245e03875">strlen</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *str);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="keywordtype">char</span>* <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a09061231080cc647a4e74be9fe5b704d">strcat</a>(<span class="keywordtype">char</span> *str1, <span class="keyword">const</span> <span class="keywordtype">char</span> *str2);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="keywordtype">char</span>* <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a779cb3da2b28bf8c03b93d1ca6c8e62b">int_to_str</a>(uint64_t value, <span class="keywordtype">char</span> *buff);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="keywordtype">void</span> <a class="code hl_function" href="../../d7/d63/kstring_8h.html#a5afa19df25b8647ffb4e7c25e3b12afd">int_to_hex_str</a>(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> value, <span class="keywordtype">char</span> *buff, uint8_t char_limit);</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="akstring_8h_html_a008e171a518fe0e0352f31b245e03875"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a008e171a518fe0e0352f31b245e03875">strlen</a></div><div class="ttdeci">size_t strlen(const char *str)</div><div class="ttdoc">Calculates the length of a string.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00092">kstring.c:92</a></div></div>
+<div class="ttc" id="akstring_8h_html_a07f4a84c11c106e95c32b6ab509346ef"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a07f4a84c11c106e95c32b6ab509346ef">strncmp</a></div><div class="ttdeci">int strncmp(const char *s1, const char *s2, size_t n)</div><div class="ttdoc">Compares 2 strings up to n characters.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00077">kstring.c:77</a></div></div>
+<div class="ttc" id="akstring_8h_html_a09061231080cc647a4e74be9fe5b704d"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a09061231080cc647a4e74be9fe5b704d">strcat</a></div><div class="ttdeci">char * strcat(char *str1, const char *str2)</div><div class="ttdoc">Concatenates (joins) 2 strings.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00107">kstring.c:107</a></div></div>
+<div class="ttc" id="akstring_8h_html_a11bd144d7d44914099a3aeddf1c8567d"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a11bd144d7d44914099a3aeddf1c8567d">strcmp</a></div><div class="ttdeci">int strcmp(const char *s1, const char *s2)</div><div class="ttdoc">Compares 2 strings.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00066">kstring.c:66</a></div></div>
+<div class="ttc" id="akstring_8h_html_a1dfdc55c5334154353963674598faf1b"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a1dfdc55c5334154353963674598faf1b">memset</a></div><div class="ttdeci">void * memset(void *dest, int c, size_t n)</div><div class="ttdoc">Fills n bytes of the destination with c.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00044">kstring.c:44</a></div></div>
+<div class="ttc" id="akstring_8h_html_a340d11725e5c81a874f508fbcdf1c5ef"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a340d11725e5c81a874f508fbcdf1c5ef">memmove</a></div><div class="ttdeci">void * memmove(void *dest, const void *src, size_t n)</div><div class="ttdoc">Copies memory from one address to the other with possible overlap.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00026">kstring.c:26</a></div></div>
+<div class="ttc" id="akstring_8h_html_a5afa19df25b8647ffb4e7c25e3b12afd"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a5afa19df25b8647ffb4e7c25e3b12afd">int_to_hex_str</a></div><div class="ttdeci">void int_to_hex_str(unsigned long long value, char *buff, uint8_t char_limit)</div><div class="ttdoc">Converts an integer value into a hex string.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00165">kstring.c:165</a></div></div>
+<div class="ttc" id="akstring_8h_html_a701be7fad48e63631c1e6a656ab729c6"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a701be7fad48e63631c1e6a656ab729c6">memcmp</a></div><div class="ttdeci">int memcmp(const void *a, const void *b, size_t n)</div><div class="ttdoc">Compares 2 the value of 2 memory addresses.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00052">kstring.c:52</a></div></div>
+<div class="ttc" id="akstring_8h_html_a779cb3da2b28bf8c03b93d1ca6c8e62b"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a779cb3da2b28bf8c03b93d1ca6c8e62b">int_to_str</a></div><div class="ttdeci">char * int_to_str(uint64_t value, char *buff)</div><div class="ttdoc">Converts an integer to a string.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00120">kstring.c:120</a></div></div>
+<div class="ttc" id="akstring_8h_html_aba088e716bccbc96d42da97e96316df1"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#aba088e716bccbc96d42da97e96316df1">memcpy</a></div><div class="ttdeci">void * memcpy(void *dest, const void *src, size_t n)</div><div class="ttdoc">Copies memory from one address to the other without overlapping.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00014">kstring.c:14</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>kernel</b></li><li class="navelem"><b>src</b></li><li class="navelem"><b>include</b></li><li class="navelem"><b>lib</b></li><li class="navelem"><a href="../../d7/d63/kstring_8h.html">kstring.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

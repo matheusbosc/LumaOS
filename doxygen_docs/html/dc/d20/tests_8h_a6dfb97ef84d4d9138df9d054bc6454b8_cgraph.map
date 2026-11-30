@@ -1,0 +1,7 @@
+<map id="test_memcmp" name="test_memcmp">
+<area shape="rect" id="Node000001" title="Tests the memcmp utility." alt="" coords="5,29,115,59"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="34,29,31,20,34,11,44,5,60,3,77,5,88,14,82,14,75,10,60,8,46,10,38,14,36,20,39,29"/>
+<area shape="rect" id="Node000002" href="$d6/d19/kstring_8c.html#a2acc06bfaed812489ca340f296abdd3a" title="Compares 2 the value of 2 memory addresses." alt="" coords="163,29,242,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,42,150,44,144,44,115,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="177,28,173,20,176,11,186,5,202,3,219,5,230,15,225,14,217,10,202,8,188,10,180,14,178,20,181,30"/>
+</map>

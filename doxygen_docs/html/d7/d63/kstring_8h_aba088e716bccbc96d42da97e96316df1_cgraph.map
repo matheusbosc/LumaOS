@@ -1,0 +1,4 @@
+<map id="memcpy" name="memcpy">
+<area shape="rect" id="Node000001" title="Copies memory from one address to the other without overlapping." alt="" coords="5,29,80,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="28,29,27,12,33,5,43,3,52,6,58,14,53,14,49,10,42,8,36,10,33,14,33,29"/>
+</map>

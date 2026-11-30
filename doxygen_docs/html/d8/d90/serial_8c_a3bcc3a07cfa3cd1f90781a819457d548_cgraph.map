@@ -1,0 +1,10 @@
+<map id="serial_init" name="serial_init">
+<area shape="rect" id="Node000001" title="Initializes the serial port &amp; output." alt="" coords="5,68,85,98"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="24,68,21,59,24,50,32,44,45,41,59,44,67,52,62,53,57,49,45,47,34,48,28,53,27,59,29,68"/>
+<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="138,29,178,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,67,125,54,121,58,86,72"/>
+<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="133,107,183,136"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="85,94,121,107,116,109,85,99"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="137,28,134,20,137,11,145,5,158,3,172,5,180,14,175,14,169,10,158,8,147,10,141,14,139,20,142,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="137,105,134,98,137,89,145,82,158,80,172,83,180,92,175,91,169,87,158,85,147,87,141,92,139,98,142,108"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="kbd_getchar" name="kbd_getchar">
+<area shape="rect" id="Node000001" title="Waits for a key to be pressed and returns the character." alt="" coords="5,29,104,59"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="28,29,24,20,28,11,38,5,55,3,72,5,83,14,78,14,70,10,54,8,40,10,32,14,29,20,33,29"/>
+<area shape="rect" id="Node000002" href="$de/dbd/keyboard_8c.html#a2f3a48f837a59d9c64ddfd20ef3080e9" title="Pops byte from the keyboard key buffer." alt="" coords="152,29,253,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,42,139,44,134,44,104,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="176,28,172,20,175,11,186,5,202,3,220,5,231,15,226,14,218,10,202,8,188,10,179,14,177,20,181,30"/>
+</map>

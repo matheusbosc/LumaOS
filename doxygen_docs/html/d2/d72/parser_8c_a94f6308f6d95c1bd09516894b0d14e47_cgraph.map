@@ -1,0 +1,10 @@
+<map id="parse_flag" name="parse_flag">
+<area shape="rect" id="Node000001" title="Checks if a flag is present in a string." alt="" coords="5,29,91,59"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="21,29,18,20,21,11,32,5,48,3,66,5,76,14,71,14,64,10,48,8,33,10,25,14,23,20,27,29"/>
+<area shape="rect" id="Node000002" href="$d2/d72/parser_8c.html#a0f29ea62e16250cd23d760b6bc5dd4bb" title="Find a flag and its associated value in a string." alt="" coords="139,29,251,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,42,126,44,121,45,91,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="171,28,167,20,170,11,180,5,195,3,211,5,221,15,215,14,209,10,195,8,182,10,175,14,173,20,176,30"/>
+<area shape="rect" id="Node000003" href="$d6/d19/kstring_8c.html#a008e171a518fe0e0352f31b245e03875" title="Calculates the length of a string." alt="" coords="299,29,356,59"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="251,42,286,44,281,44,251,47"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="304,28,300,20,303,11,313,5,328,3,344,5,354,15,348,13,342,10,328,8,315,10,307,14,305,20,308,30"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="find_argument" name="find_argument">
+<area shape="rect" id="Node000001" title="Find a flag and its associated value in a string." alt="" coords="5,29,118,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="37,29,34,20,37,11,47,5,62,3,78,5,87,14,82,14,76,10,61,8,48,10,41,14,39,20,42,29"/>
+<area shape="rect" id="Node000002" href="$d6/d19/kstring_8c.html#a008e171a518fe0e0352f31b245e03875" title="Calculates the length of a string." alt="" coords="166,29,223,59"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="118,42,153,44,147,44,118,47"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="170,28,167,20,170,11,179,5,194,3,210,5,220,15,215,14,208,10,194,8,181,10,174,14,172,20,175,30"/>
+</map>

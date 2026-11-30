@@ -1,0 +1,12 @@
+<map id="kernel/src/include/drivers/serial.h" name="kernel/src/include/drivers/serial.h">
+<area shape="rect" id="Node000001" title="Serial utilities and configuration." alt="" coords="114,5,246,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,78,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,57,79,96,76,91,143,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="102,102,181,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,53,157,89,152,86,168,57"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="234,180,302,209"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="195,52,256,166,251,166,191,57"/>
+<area shape="rect" id="Node000005" href="$dc/dac/io_8h.html" title="Provides utilities for IO operations with the hardware." alt="" coords="256,102,382,132"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="219,52,285,93,280,94,218,57"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="312,131,288,169,285,164,307,134"/>
+</map>

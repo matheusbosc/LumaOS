@@ -1,0 +1,9 @@
+<map id="kernel/src/include/arch/x86_64/paging.h" name="kernel/src/include/arch/x86_64/paging.h">
+<area shape="rect" id="Node000001" title="Handles memory paging and translation." alt="" coords="193,5,354,54"/>
+<area shape="rect" id="Node000002" href="$de/d38/paging_8c.html" title="Handles memory paging and translation." alt="" coords="5,102,164,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,60,133,104,131,99,210,62"/>
+<area shape="rect" id="Node000003" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="187,112,360,141"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="276,68,276,113,272,110,272,71"/>
+<area shape="rect" id="Node000004" href="$db/d43/vmm_8c.html" title="Virtual memory manager." alt="" coords="384,112,542,141"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="335,59,437,111,432,111,334,64"/>
+</map>

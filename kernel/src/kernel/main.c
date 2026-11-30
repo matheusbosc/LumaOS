@@ -827,7 +827,6 @@ static void memory_init(void)
         *page0 = 0x123456789ABCDEF0;
         *page3 = 0x123456789ABCDEF1;
         *page7 = 0x123456789ABCDEF2;
-        *pageInvalid = 0x123456789ABCDEF3;
 
         LOG_DEBUG("Read back from page 0: 0x%lx\n", *page0);
         LOG_DEBUG("Read back from page 3: 0x%lx\n", *page3);

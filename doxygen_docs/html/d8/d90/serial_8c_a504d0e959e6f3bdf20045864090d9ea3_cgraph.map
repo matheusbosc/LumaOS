@@ -1,0 +1,4 @@
+<map id="get_serial_status" name="get_serial_status">
+<area shape="rect" id="Node000001" title="Returns the status of the serial output (enabled or disabled)." alt="" coords="5,29,130,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="45,29,42,20,44,11,53,5,68,3,83,5,92,14,87,14,80,10,67,8,55,10,49,14,47,20,50,29"/>
+</map>

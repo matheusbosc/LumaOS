@@ -1,0 +1,19 @@
+<map id="console_puts" name="console_puts">
+<area shape="rect" id="Node000001" title="Prints a non&#45;formatted string." alt="" coords="5,68,107,98"/>
+<area shape="poly" id="edge11_Node000001_Node000001" title=" " alt="" coords="29,68,25,59,29,50,39,44,56,41,74,44,85,52,80,53,72,49,56,47,41,49,33,53,31,59,34,67"/>
+<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd" title="Arranges the cursor and prints characters." alt="" coords="155,68,256,98"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,80,142,82,137,84,108,85"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="180,67,176,59,180,50,190,44,205,41,222,44,233,53,227,53,220,49,205,47,191,49,184,53,182,59,185,68"/>
+<area shape="rect" id="Node000003" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="304,29,388,59"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="256,66,291,59,286,61,257,71"/>
+<area shape="rect" id="Node000004" href="$d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6" title="Scrolls the whole console up." alt="" coords="309,107,383,136"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="257,94,297,107,291,107,256,99"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="322,28,318,20,321,11,331,5,346,3,362,5,372,14,367,14,360,10,346,8,333,10,326,14,324,20,327,30"/>
+<area shape="poly" id="edge10_Node000004_Node000004" title=" " alt="" coords="322,105,318,98,321,88,331,82,346,80,362,83,372,92,367,91,360,88,346,85,333,87,326,92,324,98,327,108"/>
+<area shape="rect" id="Node000005" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="455,68,506,98"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="383,108,437,95,442,94,384,113"/>
+<area shape="rect" id="Node000006" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="436,145,525,175"/>
+<area shape="poly" id="edge8_Node000004_Node000006" title=" " alt="" coords="384,130,424,143,419,143,384,135"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="456,66,453,59,456,50,465,44,481,41,497,44,507,53,501,52,495,49,480,47,467,49,460,53,458,59,461,69"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="456,144,453,136,456,127,465,121,481,119,497,121,507,131,501,129,495,126,480,124,467,126,460,130,458,136,461,146"/>
+</map>

@@ -1,0 +1,20 @@
+<map id="kernel/src/include/kernel/tools.h" name="kernel/src/include/kernel/tools.h">
+<area shape="rect" id="Node000001" title="Extra kernel utilities." alt="" coords="82,5,214,54"/>
+<area shape="rect" id="Node000002" href="$de/d68/gdt_8c.html" title="Initializes and holds the GDT for the kernel." alt="" coords="24,199,166,247"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,66,123,103,101,199,96,198,117,101,131,71"/>
+<area shape="rect" id="Node000003" href="$d5/d4a/gdt_8h.html" title="Initializes and holds the GDT for the kernel." alt="" coords="133,102,273,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="170,65,192,101,186,102,169,70"/>
+<area shape="rect" id="Node000004" href="$dc/d20/tests_8h.html" title="Tools for testing different parts of the kernel." alt="" coords="291,199,424,247"/>
+<area shape="poly" id="edge10_Node000001_Node000004" title=" " alt="" coords="224,59,258,77,287,100,308,123,326,149,351,199,345,198,321,152,304,127,284,104,255,82,225,64"/>
+<area shape="rect" id="Node000007" href="$d5/d7f/tests_8c.html" title="Tools for testing different parts of the kernel." alt="" coords="21,305,195,334"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="108,67,57,125,33,161,15,200,8,223,14,246,26,264,42,279,78,303,73,306,39,283,22,267,10,248,3,223,10,198,28,158,53,121,110,62"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="163,163,124,200,120,196,166,159"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="254,156,321,198,316,199,254,161"/>
+<area shape="rect" id="Node000006" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="219,305,392,334"/>
+<area shape="poly" id="edge8_Node000003_Node000006" title=" " alt="" coords="224,162,301,304,295,305,221,167"/>
+<area shape="poly" id="edge9_Node000003_Node000007" title=" " alt="" coords="202,164,195,207,180,249,155,282,128,307,125,302,151,278,175,246,190,206,198,168"/>
+<area shape="rect" id="Node000005" href="$d0/d56/console_8c.html" title="Console utilities and configuration." alt="" coords="417,295,549,344"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="401,254,454,295,449,294,400,259"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="339,260,315,306,311,302,335,262"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="283,254,146,307,145,302,278,252"/>
+</map>

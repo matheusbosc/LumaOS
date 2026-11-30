@@ -1,0 +1,7 @@
+<map id="ps2_wait_read" name="ps2_wait_read">
+<area shape="rect" id="Node000001" title="wait until a byte is waiting" alt="" coords="5,29,114,59"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="37,29,34,20,37,11,46,5,60,3,75,5,84,14,78,14,72,10,59,8,48,10,41,14,39,20,42,29"/>
+<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="162,29,202,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,42,149,44,144,44,114,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="159,28,156,20,159,11,168,5,182,3,197,5,206,15,201,14,195,10,182,8,170,10,163,14,162,20,164,30"/>
+</map>

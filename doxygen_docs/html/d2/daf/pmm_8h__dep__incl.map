@@ -1,0 +1,9 @@
+<map id="kernel/src/include/mm/pmm.h" name="kernel/src/include/mm/pmm.h">
+<area shape="rect" id="Node000001" title="Physical memory manager." alt="" coords="216,5,349,54"/>
+<area shape="rect" id="Node000002" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="5,102,179,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,61,125,104,123,99,213,61"/>
+<area shape="rect" id="Node000003" href="$d7/ddc/pmm_8c.html" title="Physical memory manager." alt="" coords="203,102,362,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="285,68,285,103,281,100,281,72"/>
+<area shape="rect" id="Node000004" href="$db/d43/vmm_8c.html" title="Virtual memory manager." alt="" coords="386,102,544,132"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="348,58,437,101,432,101,347,64"/>
+</map>
