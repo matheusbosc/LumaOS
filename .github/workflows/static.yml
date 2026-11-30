@@ -1,5 +1,4 @@
-name: Deploy Documentation to pages
-description: 'Make docs with Doxygen then deploy the generated HTML to GitHub pages'
+name: Doxygen GitHub Pages Deploy Action
 
 on:
   # Runs on pushes targeting the default branch
@@ -22,62 +21,16 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
-inputs:
-  github_token:
-    description: 'A GitHub token for pushing to the repo. Example: https://git.io/passing-token'
-    required: true
-  branch:
-    description: 'Branch name for pushing GitHub pages files'
-    required: true
-    default: "master"
-  folder:
-    description: 'Folder where Doxygen will generate the HTML build files'
-    required: true
-    default: "doxygen_docs/html"
-  config_file:
-    description: 'Path of the Doxygen configuration file'
-    required: true
-    default: "Doxyfile"
-  target_folder:
-    description: 'Directory on the deployment branch for pushing the build files'
-    required: false
-  doxygen_version:
-    description: 'Version of Doxygen to install'
-    required: false
-    default: "1.18.0"
-
-runs:
-  using: "composite"
-  steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
-      with:
-        submodules: "true"
-
-    - name: Install dependencies
-      run: sudo apt-get update && sudo apt-get install -y wget graphviz
-      shell: bash
-
-    - name: Install Doxygen v${{ inputs.doxygen_version }}
-      run: |
-        transformed_version=$(echo "${{ inputs.doxygen_version }}" | tr '.' '_')
-        wget https://github.com/doxygen/doxygen/releases/download/Release_${transformed_version}/doxygen-${{ inputs.doxygen_version }}.linux.bin.tar.gz
-        tar -xzf doxygen-${{ inputs.doxygen_version }}.linux.bin.tar.gz
-        sudo mv doxygen-${{ inputs.doxygen_version }}/bin/doxygen /usr/local/bin/doxygen
-      shell: bash
-
-    - name: Generate Doxygen Documentation
-      run: doxygen ${{ inputs.config_file }}
-      shell: bash
-      
-    - name: Create .nojekyll (ensures pages with underscores work on gh pages)
-      run: touch ${{ inputs.folder }}/.nojekyll
-      shell: bash
-
-    - name: Deploy to GitHub Pages
-      uses: JamesIves/github-pages-deploy-action@v4
-      with:
-        token: ${{ inputs.github_token }}
-        branch: ${{ inputs.branch }}
-        folder: ${{ inputs.folder }}
-        target-folder: ${{ inputs.target_folder }}
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: DenverCoder1/doxygen-github-pages-action@v2.0.0
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          branch: master
+          folder: doxygen_docs/
+          config_file: Doxyfile
+          doxygen_version: 1.18.0
