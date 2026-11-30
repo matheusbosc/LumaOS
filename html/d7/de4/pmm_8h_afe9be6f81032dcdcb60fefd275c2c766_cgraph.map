@@ -1,0 +1,13 @@
+<map id="pmm_alloc_zeroed" name="pmm_alloc_zeroed">
+<area shape="rect" id="Node000001" title="Allocate and zero a frame from the physical memory manager." alt="" coords="5,105,150,133"/>
+<area shape="poly" id="edge7_Node000001_Node000001" title=" " alt="" coords="44,105,39,96,44,87,57,81,78,79,100,81,113,89,108,91,98,86,77,84,58,86,47,91,45,96,50,104"/>
+<area shape="rect" id="Node000002" href="$da/d15/vars_8c.html#a1b358c794fec2bf9fcb58932ccab1ca9" title="Gets the offset for the HDDM." alt="" coords="202,29,332,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,102,197,67,217,62,212,64,199,72,114,107"/>
+<area shape="rect" id="Node000003" href="$d6/d19/kstring_8c.html#a1dfdc55c5334154353963674598faf1b" title="Fills n bytes of the destination with c." alt="" coords="230,105,305,133"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="150,117,217,118,212,120,151,122"/>
+<area shape="rect" id="Node000004" href="$d7/ddc/pmm_8c.html#a2ed75699a1f05a5c034d4cb1a470d273" title="Allocate a frame from the physical memory manager." alt="" coords="198,181,337,209"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="115,131,219,174,214,176,114,136"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="234,28,229,20,233,11,246,5,267,3,290,5,303,14,298,14,288,10,267,8,248,10,237,15,234,20,239,29"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="234,104,229,96,233,87,246,81,267,79,290,81,303,90,298,90,288,86,267,84,248,86,237,91,234,96,239,106"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="234,180,229,172,233,163,246,157,267,155,290,157,303,166,298,166,288,162,267,160,248,162,237,167,234,172,239,182"/>
+</map>

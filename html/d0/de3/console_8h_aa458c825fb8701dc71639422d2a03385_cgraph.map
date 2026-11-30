@@ -1,0 +1,7 @@
+<map id="console_clear" name="console_clear">
+<area shape="rect" id="Node000001" title="Clears the console (fills with bg color)." alt="" coords="5,29,116,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="34,29,30,20,34,11,44,5,61,3,78,5,89,13,83,14,76,10,60,8,46,10,38,14,36,20,39,29"/>
+<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="164,29,252,57"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="116,41,151,43,145,43,116,46"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="182,28,178,20,181,11,191,5,208,3,225,5,236,14,231,13,223,10,208,8,193,10,185,14,183,20,187,30"/>
+</map>

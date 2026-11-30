@@ -1,0 +1,10 @@
+<map id="keyboard_handler" name="keyboard_handler">
+<area shape="rect" id="Node000001" title="Pushes the key code to the key buffer." alt="" coords="5,68,143,96"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="44,68,39,59,43,50,55,43,74,41,95,44,107,52,102,53,93,49,74,47,56,49,47,53,44,59,49,67"/>
+<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="226,29,267,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,65,213,50,208,52,139,70"/>
+<area shape="rect" id="Node000003" href="$de/dbd/keyboard_8c.html#a8809e711628f702c4aa2e3665ee13282" title="Pushes byte to key buffer." alt="" coords="191,105,302,133"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="141,94,178,104,173,104,141,99"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="223,34,213,25,213,14,225,6,246,3,274,9,281,16,280,25,276,22,276,18,272,13,246,8,227,11,218,16,218,23,228,35"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="216,104,211,96,215,87,227,81,246,79,267,81,279,90,274,90,265,86,246,84,229,86,219,91,217,96,221,106"/>
+</map>

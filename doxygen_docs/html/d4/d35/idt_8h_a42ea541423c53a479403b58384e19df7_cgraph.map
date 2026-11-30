@@ -1,5 +1,0 @@
-<map id="init_idt" name="init_idt">
-<area shape="rect" id="Node000001" title="Initializes the IDT and loads it." alt="" coords="5,5,72,33"/>
-<area shape="rect" id="Node000002" href="$d5/d05/idt_8c.html#aefbd2c74083ff4490cf9bcdfe89e39f0" title="Sets a gate (entry) for the idt." alt="" coords="120,5,221,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,17,107,19,101,20,72,22"/>
-</map>

@@ -1,0 +1,7 @@
+<map id="strcat" name="strcat">
+<area shape="rect" id="Node000001" title="Concatenates (joins) 2 strings." alt="" coords="5,29,64,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="15,29,12,20,14,11,22,5,35,3,48,5,56,13,50,14,45,10,34,8,24,10,19,14,17,20,20,29"/>
+<area shape="rect" id="Node000002" href="$d6/d19/kstring_8c.html#a008e171a518fe0e0352f31b245e03875" title="Calculates the length of a string." alt="" coords="112,29,170,57"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="64,41,99,43,93,44,64,46"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="121,28,118,20,121,11,128,5,141,3,154,5,162,14,157,13,152,10,141,8,131,10,125,14,124,20,126,30"/>
+</map>

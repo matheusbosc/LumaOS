@@ -1,5 +1,0 @@
-<map id="io_wait" name="io_wait">
-<area shape="rect" id="Node000001" title="Write 0 to unused port 0x80 to perform a short pause." alt="" coords="5,5,74,33"/>
-<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="122,5,172,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,17,109,19,103,20,74,22"/>
-</map>

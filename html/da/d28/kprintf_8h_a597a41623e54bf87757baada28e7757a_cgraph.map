@@ -1,0 +1,41 @@
+<map id="print_signed" name="print_signed">
+<area shape="rect" id="Node000001" title="Prepares a signed number to be printed through the unsigned print." alt="" coords="5,181,107,209"/>
+<area shape="poly" id="edge23_Node000001_Node000001" title=" " alt="" coords="28,181,24,172,27,163,38,157,56,155,75,157,86,165,81,167,73,162,56,160,40,162,31,166,29,172,33,180"/>
+<area shape="rect" id="Node000002" href="$df/d87/kprintf_8c.html#a28dfb037d64e8ddb8e2d7cdda1f8a746" title="Sends characters to print in the console and serial." alt="" coords="320,181,377,209"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,185,154,181,213,178,272,181,307,187,302,188,272,186,213,183,155,186,108,190"/>
+<area shape="rect" id="Node000013" href="$df/d87/kprintf_8c.html#ac434770f0e279f8873a5c452d32bb1f4" title="Prints unsigned integers of any base lower than base 36." alt="" coords="155,219,272,246"/>
+<area shape="poly" id="edge24_Node000001_Node000013" title=" " alt="" coords="107,205,142,214,137,216,108,210"/>
+<area shape="poly" id="edge16_Node000002_Node000002" title=" " alt="" coords="324,180,321,172,324,163,333,157,349,155,365,157,375,166,370,165,363,162,349,160,335,162,328,166,326,172,329,182"/>
+<area shape="rect" id="Node000003" href="$d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd" title="Arranges the cursor and prints characters." alt="" coords="445,67,552,94"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="357,179,384,143,424,105,432,103,437,100,427,109,388,146,361,183"/>
+<area shape="rect" id="Node000008" href="$d0/d56/console_8c.html#a694561e6566ecd06867591e5523a3329" title="Returns the status of the console (initialized or uninitialized)." alt="" coords="425,143,572,170"/>
+<area shape="poly" id="edge12_Node000002_Node000008" title=" " alt="" coords="377,185,430,174,425,176,378,190"/>
+<area shape="rect" id="Node000009" href="$d8/d90/serial_8c.html#a504d0e959e6f3bdf20045864090d9ea3" title="Returns the status of the serial output (enabled or disabled)." alt="" coords="432,219,565,246"/>
+<area shape="poly" id="edge14_Node000002_Node000009" title=" " alt="" coords="378,200,428,214,423,215,378,205"/>
+<area shape="rect" id="Node000010" href="$d8/d90/serial_8c.html#a9c751f48f189bdf68240e476f01ea070" title="Prints a character to serial port." alt="" coords="452,295,545,322"/>
+<area shape="poly" id="edge17_Node000002_Node000010" title=" " alt="" coords="367,207,427,256,466,286,461,285,424,260,366,212"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="472,65,468,58,471,48,482,42,499,40,516,42,527,51,522,51,514,47,498,45,483,47,475,52,473,57,477,67"/>
+<area shape="rect" id="Node000004" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="620,29,708,57"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="551,66,607,56,602,57,553,71"/>
+<area shape="rect" id="Node000005" href="$d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6" title="Scrolls the whole console up." alt="" coords="624,105,704,133"/>
+<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="552,90,612,106,606,107,552,96"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="639,28,635,20,638,11,648,5,664,3,680,5,691,14,685,13,678,10,664,8,650,10,643,14,641,20,644,30"/>
+<area shape="poly" id="edge11_Node000005_Node000005" title=" " alt="" coords="639,104,635,96,638,87,648,81,664,79,680,81,691,90,685,89,678,86,664,84,650,86,643,90,641,96,644,106"/>
+<area shape="rect" id="Node000006" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="776,68,829,96"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="703,106,763,92,758,94,705,111"/>
+<area shape="rect" id="Node000007" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="756,144,848,172"/>
+<area shape="poly" id="edge9_Node000005_Node000007" title=" " alt="" coords="704,128,744,141,739,141,704,133"/>
+<area shape="poly" id="edge8_Node000006_Node000006" title=" " alt="" coords="777,66,774,59,777,50,786,44,802,41,819,44,829,53,824,52,817,49,802,47,788,49,781,53,779,59,782,69"/>
+<area shape="poly" id="edge10_Node000007_Node000007" title=" " alt="" coords="777,142,774,135,777,126,786,120,802,117,819,120,829,129,824,128,817,125,802,123,788,125,781,129,779,135,782,145"/>
+<area shape="poly" id="edge13_Node000008_Node000008" title=" " alt="" coords="472,141,468,134,471,124,482,118,499,116,516,118,527,127,522,127,514,123,498,121,483,123,475,128,473,133,477,143"/>
+<area shape="poly" id="edge15_Node000009_Node000009" title=" " alt="" coords="472,217,468,210,471,200,482,194,499,192,516,194,527,203,522,202,514,199,498,197,483,199,475,204,473,209,477,219"/>
+<area shape="poly" id="edge22_Node000010_Node000010" title=" " alt="" coords="472,293,468,286,471,276,482,270,499,268,516,270,527,280,522,278,514,275,498,273,483,275,475,280,473,285,477,295"/>
+<area shape="rect" id="Node000011" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="643,219,684,246"/>
+<area shape="poly" id="edge18_Node000010_Node000011" title=" " alt="" coords="530,291,626,249,632,248,532,297"/>
+<area shape="rect" id="Node000012" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="639,295,689,322"/>
+<area shape="poly" id="edge20_Node000010_Node000012" title=" " alt="" coords="545,306,626,308,620,309,545,311"/>
+<area shape="poly" id="edge19_Node000011_Node000011" title=" " alt="" coords="640,218,635,211,638,201,648,194,664,192,682,195,692,206,686,204,680,200,664,197,650,199,642,204,641,210,645,220"/>
+<area shape="poly" id="edge21_Node000012_Node000012" title=" " alt="" coords="639,293,635,286,638,276,648,270,664,268,680,270,690,280,685,278,678,275,664,273,650,275,643,280,641,285,644,296"/>
+<area shape="poly" id="edge25_Node000013_Node000002" title=" " alt="" coords="265,216,308,206,303,208,267,221"/>
+<area shape="poly" id="edge26_Node000013_Node000013" title=" " alt="" coords="189,217,185,210,188,200,198,194,213,192,229,194,240,203,234,203,227,199,213,197,200,199,193,204,191,209,194,219"/>
+</map>

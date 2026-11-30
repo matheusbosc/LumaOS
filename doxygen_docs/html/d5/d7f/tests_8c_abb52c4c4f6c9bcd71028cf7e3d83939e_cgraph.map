@@ -1,5 +1,0 @@
-<map id="test_access_byte" name="test_access_byte">
-<area shape="rect" id="Node000001" title="Tests the access byte utility for the gdt." alt="" coords="5,5,139,33"/>
-<area shape="rect" id="Node000002" href="$de/d68/gdt_8c.html#a7c1c462cf4d8a4de0aa8a88b990804c5" title="Generates the access byte for the GDT." alt="" coords="187,5,316,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,17,174,19,169,19,139,22"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="ps2_wait_read" name="ps2_wait_read">
-<area shape="rect" id="Node000001" title="wait until a byte is waiting" alt="" coords="5,5,121,33"/>
-<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="169,5,210,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,17,156,19,151,19,121,22"/>
-</map>

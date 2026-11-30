@@ -1,7 +1,0 @@
-<map id="parse_bool" name="parse_bool">
-<area shape="rect" id="Node000001" title="Checks if a flag is present in a string and if its set to true or false." alt="" coords="5,32,98,60"/>
-<area shape="rect" id="Node000002" href="$d6/d19/kstring_8c.html#a008e171a518fe0e0352f31b245e03875" title="Calculates the length of a string." alt="" coords="154,5,212,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,34,141,27,136,29,99,39"/>
-<area shape="rect" id="Node000003" href="$d6/d19/kstring_8c.html#a07f4a84c11c106e95c32b6ab509346ef" title="Compares 2 strings up to n characters." alt="" coords="146,57,220,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="98,52,133,61,127,61,98,57"/>
-</map>
