@@ -1,4 +1,0 @@
-<map id="get_flag_byte" name="get_flag_byte">
-<area shape="rect" id="Node000001" title="Generates the flag byte for the GDT." alt="" coords="5,29,111,59"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="38,29,36,20,38,11,46,5,58,3,71,5,79,14,74,14,69,10,58,8,48,10,43,14,41,20,43,29"/>
-</map>

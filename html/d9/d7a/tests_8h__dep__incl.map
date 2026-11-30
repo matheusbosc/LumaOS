@@ -1,9 +1,0 @@
-<map id="kernel/src/include/kernel/tests.h" name="kernel/src/include/kernel/tests.h">
-<area shape="rect" id="Node000001" title="Tools for testing different parts of the kernel." alt="" coords="183,5,315,54"/>
-<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html" title="Console utilities and configuration." alt="" coords="5,102,138,151"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,61,117,104,115,99,189,63"/>
-<area shape="rect" id="Node000003" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="162,112,336,141"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="251,68,251,112,247,110,247,71"/>
-<area shape="rect" id="Node000004" href="$d5/d7f/tests_8c.html" title="Tools for testing different parts of the kernel." alt="" coords="360,112,533,141"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="312,58,419,111,414,111,311,64"/>
-</map>

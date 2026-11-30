@@ -1,7 +1,0 @@
-<map id="test_memcpy" name="test_memcpy">
-<area shape="rect" id="Node000001" title="Tests the memcpy utility." alt="" coords="5,29,116,57"/>
-<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="35,29,31,20,34,11,44,5,61,3,77,5,88,13,83,14,75,10,60,8,46,10,38,14,37,20,40,29"/>
-<area shape="rect" id="Node000002" href="$d6/d19/kstring_8c.html#aba088e716bccbc96d42da97e96316df1" title="Copies memory from one address to the other without overlapping." alt="" coords="164,29,242,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,41,150,43,145,43,116,46"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="177,28,174,20,177,11,187,5,203,3,220,5,230,14,225,13,218,10,203,8,189,10,181,14,179,20,182,30"/>
-</map>

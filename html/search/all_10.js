@@ -1,4 +1,0 @@
-var searchData=
-[
-  ['qemu_0',['Running In QEMU',['../index.html#autotoc_md26',1,'']]]
-];
