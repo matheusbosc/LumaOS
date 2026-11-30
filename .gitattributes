@@ -1,7 +1,7 @@
-docs/* linguist-documentation
-doxygen_docs/* linguist-documentation
-doxygen-custom/* linguist-documentation
-out/* linguist-generated
+docs/** linguist-documentation
+doxygen_docs/** linguist-documentation
+doxygen-custom/** linguist-documentation
+out/** linguist-generated
 *.html linguist-documentation
 *.css linguist-documentation
 *.js linguist-documentation
