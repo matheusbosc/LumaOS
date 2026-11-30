@@ -1,3 +1,40 @@
-docs/* linguistic-documentation
-doxygen_docs/* linguistic-documentation
-doxygen-custom/* linguistic-documentation
+docs/* linguist-documentation
+doxygen_docs/* linguist-documentation
+doxygen-custom/* linguist-documentation
+out/* linguist-generated
+
+# Sources
+*.c     text diff=c
+*.cc    text diff=cpp
+*.cpp   text diff=cpp
+*.c++   text diff=cpp
+*.hpp   text diff=cpp
+*.h     text diff=c
+*.h++   text diff=cpp
+*.hh    text diff=cpp
+
+# Compiled Object files
+*.slo   binary
+*.lo    binary
+*.o     binary
+*.obj   binary
+
+# Precompiled Headers
+*.gch   binary
+*.pch   binary
+
+# Compiled Dynamic libraries
+*.so    binary
+*.dylib binary
+*.dll   binary
+
+# Compiled Static libraries
+*.lai   binary
+*.la    binary
+*.a     binary
+*.lib   binary
+
+# Executables
+*.exe   binary
+*.out   binary
+*.app   binary
