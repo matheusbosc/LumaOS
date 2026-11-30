@@ -2,6 +2,13 @@ docs/* linguist-documentation
 doxygen_docs/* linguist-documentation
 doxygen-custom/* linguist-documentation
 out/* linguist-generated
+*.html linguist-documentation
+*.css linguist-documentation
+*.js linguist-documentation
+*.md linguist-documentation
+*.svg linguist-documentation
+*.md5 linguist-documentation
+*.map linguist-documentation
 
 # Sources
 *.c     text diff=c
