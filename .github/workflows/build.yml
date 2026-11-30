@@ -1,0 +1,86 @@
+
+name: Build LumaOS
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["**"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build x86_64
+    runs-on: ubuntu-latest
+
+    steps:
+      # ==========================================
+      # Checkout
+      # ==========================================
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      # ==========================================
+      # Cache Cross-Compiler
+      # ==========================================
+
+      - name: Cache Cross-Compiler
+        id: cross-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/opt/cross
+          key: cross-compiler-x86_64-elf-gcc-14.2.0-binutils-2.43.1-v1
+
+      # ==========================================
+      # Configure Environment
+      # ==========================================
+
+      - name: Install Build Environment
+        run: |
+          chmod +x config.sh
+          ./config.sh
+
+      # ==========================================
+      # Clean Previous Build
+      # ==========================================
+
+      - name: Clean Build
+        run: make clean
+
+      # ==========================================
+      # Build
+      # ==========================================
+
+      - name: Build LumaOS
+        run: make all
+
+      # ==========================================
+      # Locate ISO
+      # ==========================================
+
+      - name: Locate ISO
+        id: find-iso
+        shell: bash
+        run: |
+          ISO=$(find ./out -type f -name '*.iso' -print -quit)
+
+          if [[ -z "$ISO" ]]; then
+            echo "ERROR: No ISO found in ./out/"
+            exit 1
+          fi
+
+          echo "Found ISO: $ISO"
+          echo "iso=$ISO" >> "$GITHUB_OUTPUT"
+
+      # ==========================================
+      # Upload Artifact
+      # ==========================================
+
+      - name: Upload ISO Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lumaos-iso
+          path: ${{ steps.find-iso.outputs.iso }}
+          if-no-files-found: error
+          retention-days: 14
