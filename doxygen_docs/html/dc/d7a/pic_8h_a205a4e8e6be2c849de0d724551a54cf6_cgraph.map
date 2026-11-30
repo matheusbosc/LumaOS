@@ -1,0 +1,5 @@
+<map id="pic_send_eoi" name="pic_send_eoi">
+<area shape="rect" id="Node000001" title="Sends an EOI to tell the PIC that the interrupt is over." alt="" coords="5,5,111,33"/>
+<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="159,5,209,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,17,146,19,141,19,111,22"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="vmm_unmap" name="vmm_unmap">
+<area shape="rect" id="Node000001" title="Unmaps a virtual address in the given address space." alt="" coords="5,32,113,60"/>
+<area shape="rect" id="Node000002" href="$da/d15/vars_8c.html#a1b358c794fec2bf9fcb58932ccab1ca9" title="Gets the offset for the HDDM." alt="" coords="161,5,291,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,35,148,31,143,33,114,40"/>
+<area shape="rect" id="Node000003" href="$d1/d21/vmm_8h.html#a7149b13fdd507cfa8b716272cfaa9244" title="Invalidate a virtual address in the given address space." alt="" coords="195,57,256,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="113,51,182,63,177,65,113,57"/>
+</map>

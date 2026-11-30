@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['kbd_5fbuf_0',['kbd_buf',['../de/dbd/keyboard_8c.html#a862e56cc7ed30d4c095886a758849604',1,'keyboard.c']]],
+  ['kbd_5fbuf_5fpop_1',['kbd_buf_pop',['../de/dbd/keyboard_8c.html#a2f3a48f837a59d9c64ddfd20ef3080e9',1,'kbd_buf_pop(void):&#160;keyboard.c'],['../d6/da0/keyboard_8h.html#a2f3a48f837a59d9c64ddfd20ef3080e9',1,'kbd_buf_pop(void):&#160;keyboard.c']]],
+  ['kbd_5fbuf_5fpush_2',['kbd_buf_push',['../de/dbd/keyboard_8c.html#a8809e711628f702c4aa2e3665ee13282',1,'keyboard.c']]],
+  ['kbd_5fdecode_3',['kbd_decode',['../de/dbd/keyboard_8c.html#a4f9ed799c1ac26bb8272a16d6d66a10d',1,'kbd_decode(uint8_t raw, struct key_event *ev):&#160;keyboard.c'],['../d6/da0/keyboard_8h.html#a4f9ed799c1ac26bb8272a16d6d66a10d',1,'kbd_decode(uint8_t raw, struct key_event *ev):&#160;keyboard.c']]],
+  ['kbd_5fgetchar_4',['kbd_getchar',['../de/dbd/keyboard_8c.html#a82e8f438b541d45b64e68863d84ff953',1,'kbd_getchar(void):&#160;keyboard.c'],['../d6/da0/keyboard_8h.html#a82e8f438b541d45b64e68863d84ff953',1,'kbd_getchar(void):&#160;keyboard.c']]],
+  ['kbd_5fhead_5',['kbd_head',['../de/dbd/keyboard_8c.html#a0f718834d124c097e53d95a5d12c176b',1,'keyboard.c']]],
+  ['kbd_5ftail_6',['kbd_tail',['../de/dbd/keyboard_8c.html#a0bf4f85c8a9730a01e5ba05cd51f92d2',1,'keyboard.c']]],
+  ['kernel_7',['Kernel',['../index.html#autotoc_md31',1,'']]],
+  ['kernel_20command_20line_20arguments_8',['Kernel Command-Line Arguments',['../db/d62/bootloader.html#autotoc_md6',1,'']]],
+  ['kernel_20documentation_9',['Kernel Documentation',['../d3/dd2/kernel.html',1,'']]],
+  ['kernel_5fself_5ftests_10',['kernel_self_tests',['../d0/d29/main_8c.html#a842390de90202cb65557cbf1618dc46e',1,'main.c']]],
+  ['key_5fevent_11',['key_event',['../d7/d6c/structkey__event.html',1,'']]],
+  ['keyboard_2ec_12',['keyboard.c',['../de/dbd/keyboard_8c.html',1,'']]],
+  ['keyboard_2eh_13',['keyboard.h',['../d6/da0/keyboard_8h.html',1,'']]],
+  ['keyboard_5fhandler_14',['keyboard_handler',['../de/dbd/keyboard_8c.html#ac975a4c59b200a07d8665eaddaa69eca',1,'keyboard.c']]],
+  ['keyboard_5finit_15',['keyboard_init',['../de/dbd/keyboard_8c.html#a5aae8263abc1dec4671638e7ed4af681',1,'keyboard_init(void):&#160;keyboard.c'],['../d6/da0/keyboard_8h.html#a5aae8263abc1dec4671638e7ed4af681',1,'keyboard_init(void):&#160;keyboard.c']]],
+  ['klog_16',['klog',['../d7/d7f/log_8h.html#a9034708605aa471ae0656669e03abb09',1,'klog(int level,...):&#160;log.c'],['../d7/df8/log_8c.html#a9034708605aa471ae0656669e03abb09',1,'klog(int level,...):&#160;log.c']]],
+  ['kprintf_17',['kprintf',['../da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d',1,'kprintf.h']]],
+  ['kprintf_2ec_18',['kprintf.c',['../df/d87/kprintf_8c.html',1,'']]],
+  ['kprintf_2eh_19',['kprintf.h',['../da/d28/kprintf_8h.html',1,'']]],
+  ['kputc_20',['kputc',['../da/d28/kprintf_8h.html#a28dfb037d64e8ddb8e2d7cdda1f8a746',1,'kputc(char c):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#a28dfb037d64e8ddb8e2d7cdda1f8a746',1,'kputc(char c):&#160;kprintf.c']]],
+  ['kstring_2ec_21',['kstring.c',['../d6/d19/kstring_8c.html',1,'']]],
+  ['kstring_2eh_22',['kstring.h',['../d7/d63/kstring_8h.html',1,'']]],
+  ['kvprintf_23',['kvprintf',['../da/d28/kprintf_8h.html#a9030c2969952e08828b28561d13fa3d7',1,'kvprintf(const char *fmt, va_list ap):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#a76ae478dcf2e297f21f84a84ed98c5ac',1,'kvprintf(const char *fmt, va_list ap):&#160;kprintf.c']]]
+];

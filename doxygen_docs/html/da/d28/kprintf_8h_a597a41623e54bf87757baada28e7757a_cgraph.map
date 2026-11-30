@@ -1,0 +1,29 @@
+<map id="print_signed" name="print_signed">
+<area shape="rect" id="Node000001" title="Prepares a signed number to be printed through the unsigned print." alt="" coords="5,109,107,137"/>
+<area shape="rect" id="Node000002" href="$df/d87/kprintf_8c.html#a28dfb037d64e8ddb8e2d7cdda1f8a746" title="Sends characters to print in the console and serial." alt="" coords="320,109,377,137"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,121,306,121,303,126,108,126"/>
+<area shape="rect" id="Node000013" href="$df/d87/kprintf_8c.html#ac434770f0e279f8873a5c452d32bb1f4" title="Prints unsigned integers of any base lower than base 36." alt="" coords="155,135,272,162"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="106,129,141,135,137,138,108,134"/>
+<area shape="rect" id="Node000003" href="$d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd" title="Arranges the cursor and prints characters." alt="" coords="445,31,552,58"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="366,107,424,69,437,66,441,64,427,73,369,111"/>
+<area shape="rect" id="Node000008" href="$d0/d56/console_8c.html#a694561e6566ecd06867591e5523a3329" title="Returns the status of the console (initialized or uninitialized)." alt="" coords="425,83,572,110"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="377,116,413,112,407,113,378,121"/>
+<area shape="rect" id="Node000009" href="$d8/d90/serial_8c.html#a504d0e959e6f3bdf20045864090d9ea3" title="Returns the status of the serial output (enabled or disabled)." alt="" coords="432,135,565,162"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="378,125,420,134,414,135,378,131"/>
+<area shape="rect" id="Node000010" href="$d8/d90/serial_8c.html#a9c751f48f189bdf68240e476f01ea070" title="Prints a character to serial port." alt="" coords="452,211,545,238"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="371,135,466,201,461,202,370,140"/>
+<area shape="rect" id="Node000004" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="620,5,708,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="552,34,607,27,602,29,553,39"/>
+<area shape="rect" id="Node000005" href="$d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6" title="Scrolls the whole console up." alt="" coords="624,57,704,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="552,50,612,62,606,63,552,56"/>
+<area shape="rect" id="Node000006" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="776,32,829,60"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="703,61,763,53,758,54,705,67"/>
+<area shape="rect" id="Node000007" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="756,84,848,112"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="704,76,743,86,738,86,704,81"/>
+<area shape="poly" id="edge12_Node000010_Node000010" title=" " alt="" coords="472,209,468,202,471,192,482,186,499,184,516,186,527,195,522,194,514,191,498,189,483,191,475,196,473,201,477,211"/>
+<area shape="rect" id="Node000011" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="643,184,684,212"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="545,214,625,204,631,203,545,220"/>
+<area shape="rect" id="Node000012" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="639,236,689,264"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="545,229,626,244,620,244,545,234"/>
+<area shape="poly" id="edge14_Node000013_Node000002" title=" " alt="" coords="272,135,307,130,302,132,273,140"/>
+</map>

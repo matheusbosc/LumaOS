@@ -1,0 +1,11 @@
+<map id="console_putc" name="console_putc">
+<area shape="rect" id="Node000001" title="Arranges the cursor and prints characters." alt="" coords="5,32,112,60"/>
+<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="160,5,248,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,34,146,29,142,31,113,39"/>
+<area shape="rect" id="Node000003" href="$d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6" title="Scrolls the whole console up." alt="" coords="164,57,244,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="112,52,151,61,146,62,112,58"/>
+<area shape="rect" id="Node000004" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="316,31,369,58"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="244,61,298,53,303,52,245,66"/>
+<area shape="rect" id="Node000005" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="296,83,388,110"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="244,76,283,85,278,85,244,81"/>
+</map>

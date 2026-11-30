@@ -1,0 +1,7 @@
+<map id="kernel/src/include/drivers/keyboard.h" name="kernel/src/include/drivers/keyboard.h">
+<area shape="rect" id="Node000001" title="Handler and utilities for the keyboard." alt="" coords="87,5,232,54"/>
+<area shape="rect" id="Node000002" href="$de/dbd/keyboard_8c.html" title="Handler and utilities for the keyboard." alt="" coords="5,102,138,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,64,95,103,92,99,125,67"/>
+<area shape="rect" id="Node000003" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="162,112,336,141"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,63,238,111,233,111,191,68"/>
+</map>

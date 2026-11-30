@@ -1,0 +1,9 @@
+<map id="pmm_alloc_zeroed_contiguous" name="pmm_alloc_zeroed_contiguous">
+<area shape="rect" id="Node000001" title="Allocate and zero count contiguous frames from the physical memory manager." alt="" coords="5,57,228,85"/>
+<area shape="rect" id="Node000002" href="$da/d15/vars_8c.html#a1b358c794fec2bf9fcb58932ccab1ca9" title="Gets the offset for the HDDM." alt="" coords="296,5,426,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,54,283,35,279,37,186,59"/>
+<area shape="rect" id="Node000003" href="$d6/d19/kstring_8c.html#a1dfdc55c5334154353963674598faf1b" title="Fills n bytes of the destination with c." alt="" coords="324,57,399,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="228,69,311,71,305,72,229,74"/>
+<area shape="rect" id="Node000004" href="$d7/ddc/pmm_8c.html#a7242e5ef15fb0662b338d16ef5dc454d" title="Allocates count contiguous frames from the physical memory manager." alt="" coords="276,109,447,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="186,83,280,105,275,106,185,88"/>
+</map>

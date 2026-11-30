@@ -1,0 +1,7 @@
+<map id="kernel/src/include/arch/x86_64/pit.h" name="kernel/src/include/arch/x86_64/pit.h">
+<area shape="rect" id="Node000001" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="5,5,141,54"/>
+<area shape="rect" id="Node000002" href="$d4/d35/idt_8h.html" title="Initializes and holds the IDT for the kernel." alt="" coords="8,102,138,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,52,76,86,70,86,72,57"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="39,180,107,209"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="75,130,76,165,70,163,71,134"/>
+</map>

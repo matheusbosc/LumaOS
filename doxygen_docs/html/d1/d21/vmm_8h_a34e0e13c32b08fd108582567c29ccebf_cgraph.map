@@ -1,0 +1,4 @@
+<map id="vmm_init" name="vmm_init">
+<area shape="rect" id="Node000001" title="Initialize the virtual memory manager and the kernel address space." alt="" coords="5,29,83,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="29,29,28,12,34,5,44,3,54,6,60,14,55,14,51,10,44,8,37,10,33,14,34,29"/>
+</map>

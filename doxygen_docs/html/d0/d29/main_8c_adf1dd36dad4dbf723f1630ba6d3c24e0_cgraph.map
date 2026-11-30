@@ -1,0 +1,4 @@
+<map id="draw_pixel" name="draw_pixel">
+<area shape="rect" id="Node000001" title="Draws a pixel to the screen." alt="" coords="5,29,92,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="32,28,31,12,38,5,49,3,60,6,66,14,61,14,57,10,48,8,41,10,36,14,37,30"/>
+</map>

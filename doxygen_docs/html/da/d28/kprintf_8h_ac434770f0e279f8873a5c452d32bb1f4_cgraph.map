@@ -1,0 +1,26 @@
+<map id="print_unsigned" name="print_unsigned">
+<area shape="rect" id="Node000001" title="Prints unsigned integers of any base lower than base 36." alt="" coords="5,109,123,137"/>
+<area shape="rect" id="Node000002" href="$df/d87/kprintf_8c.html#a28dfb037d64e8ddb8e2d7cdda1f8a746" title="Sends characters to print in the console and serial." alt="" coords="171,109,228,137"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,121,157,122,153,124,124,126"/>
+<area shape="rect" id="Node000003" href="$d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd" title="Arranges the cursor and prints characters." alt="" coords="296,31,402,58"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="217,107,275,69,292,63,287,66,277,73,220,111"/>
+<area shape="rect" id="Node000008" href="$d0/d56/console_8c.html#a694561e6566ecd06867591e5523a3329" title="Returns the status of the console (initialized or uninitialized)." alt="" coords="276,83,422,110"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="227,116,263,111,258,113,229,121"/>
+<area shape="rect" id="Node000009" href="$d8/d90/serial_8c.html#a504d0e959e6f3bdf20045864090d9ea3" title="Returns the status of the serial output (enabled or disabled)." alt="" coords="283,135,415,162"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="228,125,270,134,265,135,229,131"/>
+<area shape="rect" id="Node000010" href="$d8/d90/serial_8c.html#a9c751f48f189bdf68240e476f01ea070" title="Prints a character to serial port." alt="" coords="303,211,395,238"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="222,135,317,201,312,202,220,140"/>
+<area shape="rect" id="Node000004" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="470,5,559,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="402,34,458,27,453,29,404,39"/>
+<area shape="rect" id="Node000005" href="$d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6" title="Scrolls the whole console up." alt="" coords="475,57,554,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="403,50,462,62,457,63,403,56"/>
+<area shape="rect" id="Node000006" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="626,32,680,60"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="554,61,614,53,609,54,555,66"/>
+<area shape="rect" id="Node000007" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="607,84,699,112"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="555,76,594,86,589,86,555,81"/>
+<area shape="poly" id="edge12_Node000010_Node000010" title=" " alt="" coords="323,209,318,202,322,192,332,186,349,184,367,186,378,195,373,194,365,191,349,189,334,191,326,196,324,201,327,211"/>
+<area shape="rect" id="Node000011" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="494,184,535,212"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="395,214,476,204,481,203,396,220"/>
+<area shape="rect" id="Node000012" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="489,236,540,264"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="396,229,476,244,471,244,396,234"/>
+</map>

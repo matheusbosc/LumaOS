@@ -1,0 +1,5 @@
+<map id="pmm_init" name="pmm_init">
+<area shape="rect" id="Node000001" title="Initialize the physical memory manager." alt="" coords="5,5,89,33"/>
+<area shape="rect" id="Node000002" href="$da/d15/vars_8c.html#a1b358c794fec2bf9fcb58932ccab1ca9" title="Gets the offset for the HDDM." alt="" coords="137,5,267,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,17,124,19,118,20,89,22"/>
+</map>
