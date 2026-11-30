@@ -49,7 +49,8 @@ sudo apt-get install -y \
     wget \
     curl \
     xz-utils \
-    ca-certificates
+    ca-certificates \
+    xorriso
 
 # ==========================================
 # Prepare Build Environment
