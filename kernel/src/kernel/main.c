@@ -36,6 +36,7 @@
 #include <mm/pmm.h>
 
 #include "arch/x86_64/paging.h"
+#include "mm/vmm.h"
 
 // Prototypes
 static void hcf(void);
@@ -553,9 +554,8 @@ static void memory_init(void)
     // Initializing Physical Memory Manager
     pmm_init(memmap_request.response);
 
-    // Test virtual address translation
-    if (get_debug_on())
-        kprintf("%lx\n", translate((uint64_t)kprintf));
+    vmm_init();
+    vmm_add_region(0xFFFFC00000000000, 0xFFFFC00000000000 + 0x10000, PTE_WRITABLE); // Add a region for the kernel
 
     kprintf("\033[92mPASS\n");
 
@@ -713,6 +713,130 @@ static void memory_init(void)
 
             }
         }
+
+        kprintf("\n\n");
+    }
+
+    // Run page translator tests
+    if (get_debug_on())
+    {
+        LOG_DEBUG("Page Translator Tests\n");
+
+        uint64_t test1 = translate((uint64_t)kprintf);
+        uint64_t test2 = translate(0x500000 + get_hddm_offset());
+
+        uint64_t test_addr = pmm_alloc_frame();
+        uint64_t test3 = translate(0x400000);
+        uint64_t test4 = translate(0x400000 | (1ULL << 48));
+
+        LOG_DEBUG("kprintf: Virtual ADDR=%16lx  Physical ADDR=%16lx\n", (uint64_t)kprintf, test1);
+        LOG_DEBUG("Test 2:  Virtual ADDR=%16lx  Physical ADDR=%16lx\n", 0x500000 + get_hddm_offset(), test2);
+        LOG_DEBUG("Test 3:  Virtual ADDR=%16lx  Physical ADDR=%16lx\n", 0x400000, test3);
+        LOG_DEBUG("Test 4:  Virtual ADDR=%16lx  Physical ADDR=%16lx\n", 0x400000 | (1ULL << 48), test4);
+    }
+
+    // Run VMM Tests
+    if (get_debug_on())
+    {
+        
+
+        kprintf("\n\n");
+        LOG_DEBUG("RUNNING VIRTUAL MEMORY MANAGER TESTS\n");
+
+        // Show original frame_count
+        LOG_DEBUG("Original free_frame count: %lu\n", get_pmm_state().free_frames);
+
+        // Translate the VMM_TEST_BASE
+        translate(VMM_TEST_BASE);
+
+        // Allocate a frame
+        uint64_t frame_addr = pmm_alloc_frame();
+        LOG_DEBUG("Allocated new frame\n");
+
+        // Show new frame_count
+        LOG_DEBUG("New free_frame count: %lu\n", get_pmm_state().free_frames);
+
+        // Map the frame
+        uint64_t virt = vmm_map(get_kernel_pml4_phys(), VMM_TEST_BASE, frame_addr, PTE_WRITABLE);
+
+        if (virt == UINT64_MAX)
+        {
+            LOG_ERROR("Failed to map frame at VMM_TEST_BASE\n");
+            goto post_vmm_test_1;
+        }
+
+        LOG_DEBUG("Mapped frame at VMM_TEST_BASE\n");
+
+        translate(virt);
+
+        // Write and read to the frame
+        *(uint64_t*)virt = 0x123456789ABCDEF0;
+        LOG_DEBUG("Wrote 0x123456789ABCDEF0 to VMM_TEST_BASE\n");
+        LOG_DEBUG("Read back: 0x%lx\n", *(uint64_t*)virt);
+
+        // Translate the new mapping as well
+        translate(VMM_TEST_BASE);
+
+        // Unmap the frame
+        LOG_DEBUG("Unmapping Frame at VMM_TEST_BASE\n");
+        vmm_unmap(get_kernel_pml4_phys(), VMM_TEST_BASE);
+
+        // Translate the unmapped frame
+        translate(VMM_TEST_BASE);
+
+        post_vmm_test_1:
+
+        // Free frame
+        LOG_DEBUG("Freeing Frame\n");
+        pmm_free_frame(frame_addr);
+
+        // Show restored free_frame count
+        LOG_DEBUG("Restored free_frame count: %lu\n", get_pmm_state().free_frames);
+
+        LOG_DEBUG("Testing mapping inside HHDM (should fail)\n");
+
+        LOG_DEBUG("Allocating frame\n");
+        // Check mapping inside hhdm (should fail)
+
+        uint64_t addr = pmm_alloc_frame();
+
+        LOG_DEBUG("Address allocated: 0x%lx\n", addr);
+        LOG_DEBUG("Mapping frame\n");
+        kprintf("\n");
+        uint64_t map = vmm_map(get_kernel_pml4_phys(), addr + get_hddm_offset(), addr, 0);
+        
+        if (map == UINT64_MAX)
+            LOG_DEBUG("Success! VMM Mapper did not map inside HHDM\n");
+        else
+            LOG_DEBUG("Failure! VMM Mapper did mapped inside HHDM\n");
+
+        pmm_free_frame(addr);
+
+
+        kprintf("\n");
+
+        LOG_DEBUG("DEMAND PAGING TESTS\n");
+
+        LOG_DEBUG("Frame count: %lu\n", get_pmm_state().free_frames);
+
+        uint64_t *page0 = (uint64_t*)0xFFFFC00000000000;
+        uint64_t *page3 = (uint64_t*)0xFFFFC00000003000;
+        uint64_t *page7 = (uint64_t*)0xFFFFC00000007000;
+
+        LOG_DEBUG("Writing to page 0, 3, and 7\n");
+        *page0 = 0x123456789ABCDEF0;
+        *page3 = 0x123456789ABCDEF1;
+        *page7 = 0x123456789ABCDEF2;
+        *pageInvalid = 0x123456789ABCDEF3;
+
+        LOG_DEBUG("Read back from page 0: 0x%lx\n", *page0);
+        LOG_DEBUG("Read back from page 3: 0x%lx\n", *page3);
+        LOG_DEBUG("Read back from page 7: 0x%lx\n", *page7);
+ 
+
+        LOG_DEBUG("Frame count: %lu\n", get_pmm_state().free_frames);
+
+        LOG_DEBUG("VMM Tests completed!\n");
 
         kprintf("\n\n");
     }

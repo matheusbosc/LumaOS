@@ -13,6 +13,8 @@
 #include <kernel/vars.h>
 #include <stdint.h>
 
+#include "mm/vmm.h"
+
 /**
  * Halts the cpu
  */
@@ -68,6 +70,17 @@ void exception_handler(struct interrupt_frame *frame) {
 
     uint64_t _vector = frame->vector;
     uint64_t _error_code = frame->error_code;
+
+    if (_vector == 14)
+    {
+        uint64_t fault_address;
+        asm volatile ("mov %%cr2, %0" : "=r" (fault_address));
+
+        if (vmm_page_fault_handler(fault_address, _error_code))
+            return; // Return if the page fault handler handled the fault
+
+        // Else, continue with the exception handling
+    }
 
     kprintf("\n\n===============\n=  EXCEPTION  =\n===============\n");
 

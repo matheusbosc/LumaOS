@@ -124,6 +124,8 @@ uint64_t pmm_alloc_frame(void)
         }
 
         state.next_hint++;
+
+        if (state.next_hint == (state.frame_count + 63) / 64) state.next_hint = 0;
     }
 
     return 0;
@@ -203,6 +205,9 @@ uint64_t pmm_alloc_zeroed(void)
 {
     uint64_t phys_addr = pmm_alloc_frame();
 
+    if (phys_addr == 0)
+        return 0;
+
     // Zero the frame
     return (uint64_t) memset((void*)(phys_addr + get_hddm_offset()), 0, FRAME_SIZE) - get_hddm_offset();
 }
@@ -210,6 +215,9 @@ uint64_t pmm_alloc_zeroed(void)
 uint64_t pmm_alloc_zeroed_contiguous(uint64_t count)
 {
     uint64_t phys_addr = pmm_alloc_contiguous(count);
+
+    if (phys_addr == 0)
+        return 0;
 
     // Zero the frame
     return (uint64_t) memset((void*)(phys_addr + get_hddm_offset()), 0, FRAME_SIZE * count) - get_hddm_offset(); // Zero `count` frames

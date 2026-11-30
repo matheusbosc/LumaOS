@@ -27,6 +27,11 @@
 #define PTE_ADDR_2M     0x000FFFFFFFE00000ULL   // bits 21 to 51: 2 MiB page
 #define PTE_ADDR_1G     0x000FFFFFC0000000ULL   // bits 30 to 51: 1 GiB page
 
+/**
+ * Converts/Translates a virtual address to its corresponding physical address
+ * @param virtual_address The virtual address to translate
+ * @return The physical address corresponding to the virtual address
+ */
 uint64_t translate(uint64_t virtual_address);
 
 #endif

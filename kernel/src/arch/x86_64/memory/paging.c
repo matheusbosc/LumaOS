@@ -15,7 +15,8 @@
 uint64_t translate(uint64_t virtual_address)
 {
 
-    LOG_DEBUG("\nVIRTUAL ADDRESS TRANSLATION\n");
+    kprintf("\n");
+    LOG_DEBUG("VIRTUAL ADDRESS TRANSLATION\n");
     LOG_DEBUG("VIRTUAL ADDRESS: %lx\n", virtual_address);
 
     if ((uint64_t)((int64_t)(virtual_address << 16) >> 16) != virtual_address)

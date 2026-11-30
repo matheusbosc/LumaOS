@@ -52,8 +52,25 @@ void* memset(void* dest, int c, size_t n);
  */
 int memcmp(const void* a, const void* b, size_t n);
 
+/**
+ * Compares 2 strings
+ * @param s1 First string
+ * @param s2 Second String
+ * @return 0 if s1 = s2
+ * @return -1 if s1 < s2
+ * @return 1 if s1 > s2
+ */
 int strcmp(const char *s1, const char *s2);
 
+/**
+ * Compares 2 strings up to n characters
+ * @param s1 First string
+ * @param s2 Second String
+ * @param n The amount of characters to compare
+ * @return 0 if s1 = s2
+ * @return -1 if s1 < s2
+ * @return 1 if s1 > s2
+ */
 int strncmp(const char *s1, const char *s2, size_t n);
 
 /**

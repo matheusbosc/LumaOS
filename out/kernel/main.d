@@ -12,7 +12,7 @@ out/kernel/main.o: kernel/src/kernel/main.c \
  kernel/src/include/kernel/tests.h kernel/src/include/kernel/panic.h \
  kernel/src/include/kernel/vars.h kernel/src/include/kernel/assert.h \
  kernel/src/include/kernel/hexdump.h kernel/src/include/mm/pmm.h \
- kernel/src/include/arch/x86_64/paging.h
+ kernel/src/include/arch/x86_64/paging.h kernel/src/include/mm/vmm.h
 kernel/src/include/drivers/serial.h:
 kernel/src/include/arch/x86_64/io.h:
 kernel/src/include/drivers/console.h:
@@ -37,3 +37,4 @@ kernel/src/include/kernel/assert.h:
 kernel/src/include/kernel/hexdump.h:
 kernel/src/include/mm/pmm.h:
 kernel/src/include/arch/x86_64/paging.h:
+kernel/src/include/mm/vmm.h:
