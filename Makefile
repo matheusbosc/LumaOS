@@ -77,7 +77,7 @@ create-iso: $(KERNEL) conf/limine.conf
 	    iso_root -o $(ISO)
 	limine-bin/limine bios-install $(ISO)
 	rm -rf iso_root
-	doxygen Doxyfile
+	doxygen Doxyfile PROJECT_NUMBER=$(ISO)
 
 increment-version:
 	@tmp=$$(mktemp); \
