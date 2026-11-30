@@ -1,8 +1,0 @@
-<map id="kernel/src/include/arch/x86_64/pic.h" name="kernel/src/include/arch/x86_64/pic.h">
-<area shape="rect" id="Node000001" title="Handles the legacy PIC for IRQ interrupts." alt="" coords="5,5,142,54"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="39,180,108,209"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,53,72,132,74,165,69,163,67,132,70,56"/>
-<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html" title="Provides utilities for IO operations with the hardware." alt="" coords="82,102,126,132"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="83,52,97,87,91,87,81,57"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="100,131,87,166,83,164,96,134"/>
-</map>

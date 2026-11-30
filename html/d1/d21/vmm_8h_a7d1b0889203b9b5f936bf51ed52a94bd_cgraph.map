@@ -1,4 +1,0 @@
-<map id="get_kernel_pml4_phys" name="get_kernel_pml4_phys">
-<area shape="rect" id="Node000001" title="Returns the physical address of the top&#45;level table." alt="" coords="5,29,166,59"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="57,29,53,20,57,11,68,5,86,3,105,5,116,14,111,14,103,10,85,8,69,10,61,15,58,20,62,29"/>
-</map>

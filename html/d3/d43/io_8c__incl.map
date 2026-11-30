@@ -1,7 +1,0 @@
-<map id="kernel/src/arch/x86_64/io/io.c" name="kernel/src/arch/x86_64/io/io.c">
-<area shape="rect" id="Node000001" title="Provides utilities for IO operations with the hardware." alt="" coords="5,5,148,54"/>
-<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html" title="Provides utilities for IO operations with the hardware." alt="" coords="14,102,139,132"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,52,79,86,74,86,76,57"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="42,180,111,209"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="78,130,79,165,74,163,75,134"/>
-</map>

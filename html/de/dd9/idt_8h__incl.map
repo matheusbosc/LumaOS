@@ -1,5 +1,0 @@
-<map id="kernel/src/include/arch/x86_64/idt.h" name="kernel/src/include/arch/x86_64/idt.h">
-<area shape="rect" id="Node000001" title="Initializes and holds the IDT for the kernel." alt="" coords="5,5,141,54"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="39,102,107,132"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,52,76,87,70,85,71,57"/>
-</map>

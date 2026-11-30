@@ -1,7 +1,0 @@
-<map id="ps2_wait_write" name="ps2_wait_write">
-<area shape="rect" id="Node000001" title="Wait until ps/2 input buffer is empty." alt="" coords="5,29,125,57"/>
-<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="42,28,38,20,41,11,50,5,65,3,80,5,90,14,85,14,78,10,65,8,52,10,45,14,44,20,47,29"/>
-<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="173,29,214,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,41,160,43,155,43,125,46"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="170,28,167,20,169,11,179,5,193,3,209,5,218,14,213,13,207,10,193,8,181,10,174,14,172,20,175,30"/>
-</map>

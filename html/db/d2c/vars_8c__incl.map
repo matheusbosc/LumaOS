@@ -1,8 +1,0 @@
-<map id="kernel/src/kernel/vars.c" name="kernel/src/kernel/vars.c">
-<area shape="rect" id="Node000001" title="Kernel wide variables." alt="" coords="5,5,175,35"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="56,161,124,190"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,33,74,83,74,112,82,146,77,146,69,113,69,83,83,38"/>
-<area shape="rect" id="Node000003" href="$d5/d71/vars_8h.html" title="Kernel wide variables." alt="" coords="83,83,188,113"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="99,33,122,69,116,70,98,38"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="129,112,108,149,104,145,125,115"/>
-</map>

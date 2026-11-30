@@ -1,7 +1,0 @@
-<map id="test_flag_byte" name="test_flag_byte">
-<area shape="rect" id="Node000001" title="Tests the flag byte utility for the gdt." alt="" coords="5,29,119,57"/>
-<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="34,29,29,20,33,11,44,5,62,3,81,5,93,14,87,14,79,10,62,8,46,10,37,14,35,20,39,29"/>
-<area shape="rect" id="Node000002" href="$de/d68/gdt_8c.html#ad8cc03db529e992d998bd5e8158ae776" title="Generates the flag byte for the GDT." alt="" coords="167,29,276,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,41,153,43,148,43,119,46"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="193,28,189,20,192,11,204,5,221,3,240,5,252,14,247,14,239,10,221,8,205,10,196,14,194,20,198,30"/>
-</map>
