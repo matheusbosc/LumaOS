@@ -11,6 +11,7 @@
 #define KERNEl_MM_VMM_H
 
 #include <stdint.h>
+#include <stdbool.h>
 
 #define VMM_TEST_BASE  0xFFFFC00000000000ULL   // PML4 slot 384: unused by Limine (verify!)
 
@@ -83,7 +84,7 @@ bool vmm_page_fault_handler(uint64_t fault_address, uint64_t error_code);
  * Invalidate a virtual address in the given address space.
  * @param virt The virtual address to invalidate
  */
-inline void invlpg(void *virt)
+inline static void invlpg(void *virt)
 {
     asm volatile("invlpg (%0)" ::"r"(virt) : "memory");
 }

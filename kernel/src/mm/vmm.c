@@ -130,14 +130,14 @@ uint64_t vmm_unmap(uint64_t pml4_phys, uint64_t virtual_address)
         uint64_t entry = *(uint64_t *)(table_phys + get_hddm_offset() + index * 8);
 
         // Check for a non-present level...
-        if (entry & PTE_PRESENT == 0)
+        if ((entry & PTE_PRESENT) == 0)
         {
             LOG_ERROR("VMM Unmap: Address is not mapped\n");
             return UINT64_MAX;
         }
 
         // Check for a large level 3 or 2
-        if (level <= 3 && entry & PTE_HUGE)
+        if (level <= 3 && (entry & PTE_HUGE))
         {
             LOG_ERROR("VMM Unmap: Address is a large page\n");
             return UINT64_MAX;
@@ -155,15 +155,20 @@ uint64_t vmm_unmap(uint64_t pml4_phys, uint64_t virtual_address)
         return UINT64_MAX;
     }
 
+    uint64_t phys = (*leaf & PTE_ADDR_MASK) | (virtual_address & 0xFFF); // Get the physical address
+
     *leaf = 0; // Clear the leaf entry
     invlpg((void *)virtual_address);
-    return (*leaf & PTE_ADDR_MASK) | (virtual_address & 0xFFF); // Return physical address
+    return phys; // Return physical address
 }
 
 bool vmm_page_fault_handler(uint64_t fault_address, uint64_t error_code)
 {
     if (error_code & 1) // If its present...
         return false; // Protection violation
+
+    if (kernel_address_space.region_count == 0) // If no regions are defined...
+        return false; // Bad access
 
     struct vmm_region region;
 
