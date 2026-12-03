@@ -5,6 +5,8 @@
  * @author Matheus Boscariol
  * @since 02/11/2026
  * @copyright (c) 2026 Matheus Boscariol. Licensed under GNU AGPL-3.0.
+ *
+ * @todo Move tests to a separate file/group all tests together.
  */
 
 #include <stddef.h>
