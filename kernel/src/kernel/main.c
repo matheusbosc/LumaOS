@@ -19,6 +19,7 @@
 #include <arch/x86_64/irq.h>
 #include <arch/x86_64/pic.h>
 #include <arch/x86_64/pit.h>
+#include <arch/x86_64/paging.h>
 
 #include <lib/kstring.h>
 #include <lib/parser.h>
@@ -34,9 +35,10 @@
 #include <kernel/log.h>
 
 #include <mm/pmm.h>
+#include <mm/heap.h>
+#include <mm/vmm.h>
 
-#include "arch/x86_64/paging.h"
-#include "mm/vmm.h"
+#include "lib/xoshiro256.h"
 
 // Prototypes
 static void hcf(void);
@@ -553,11 +555,25 @@ static void memory_init(void)
 
     // Initializing Physical Memory Manager
     pmm_init(memmap_request.response);
+    
+    kprintf("\033[92mPASS\n");
+
+    LOG_INFO("Initializing Virtual Memory Manager...");
+
 
     vmm_init();
     vmm_add_region(0xFFFFC00000000000, 0xFFFFC00000000000 + 0x10000, PTE_WRITABLE); // Add a region for the kernel
 
     kprintf("\033[92mPASS\n");
+
+    LOG_INFO("Initializing Heap Memory Manager...");
+
+
+    heap_init();
+
+    kprintf("\033[92mPASS\n");
+
+
 
     // Run PMM tests
     if (get_debug_on())
@@ -838,6 +854,94 @@ static void memory_init(void)
         LOG_DEBUG("VMM Tests completed!\n");
 
         kprintf("\n\n");
+    }
+
+    // Run Heap tests
+    if (get_debug_on()) 
+    {
+        LOG_DEBUG("RUNNING HEAP TESTS\n");
+
+        LOG_DEBUG("Free Frames: %lu\n", get_pmm_state().free_frames);
+
+        LOG_DEBUG("Running heap dump before tests...\n");
+        heap_dump();
+
+        heap_stats();
+
+        uint64_t *ptr1 = (uint64_t*)kmalloc(8);
+        uint64_t *ptr2 = (uint64_t*)kmalloc(64);
+        uint64_t *ptr3 = (uint64_t*)kmalloc(128);
+
+        LOG_DEBUG("Allocated 3 blocks of memory\n");
+        heap_dump();
+
+        *ptr1 = 0x123456789ABCDEF0;
+        *ptr2 = 0x123456789ABCDEF1;
+        *ptr3 = 0x123456789ABCDEF2;
+
+        LOG_DEBUG("Wrote to the 3 blocks of memory\n");
+        ASSERT(*ptr1 == 0x123456789ABCDEF0);
+        ASSERT(*ptr2 == 0x123456789ABCDEF1);
+        ASSERT(*ptr3 == 0x123456789ABCDEF2);
+
+        ASSERT(kfree(ptr2) == 0);
+        LOG_DEBUG("Freed ptr2\n");
+        heap_dump();
+
+        LOG_DEBUG("Allocating smaller block\n");
+        uint64_t *ptr4 = (uint64_t*)kmalloc(16);
+
+        heap_dump();
+        
+        ASSERT(kfree(ptr1) == 0);
+        ASSERT(kfree(ptr4) == 0);
+        ASSERT(kfree(ptr3) == 0);
+
+        LOG_DEBUG("Freed all blocks\n");
+        
+        heap_dump();
+
+        LOG_DEBUG("Double Free test............");
+        ASSERT(kfree(ptr3) == -1);
+        kprintf("\033[92mPASS\n");
+
+        LOG_DEBUG("Bad Pointer test............");
+        ASSERT(kfree((void*)((uint64_t)(ptr3+1))) == -1);
+        kprintf("\033[92mPASS\n");
+
+        uint64_t test = 1;
+        LOG_DEBUG("Out Of Bounds Pointer test..");
+        ASSERT(kfree((void*)&test) == -1);
+        kprintf("\033[92mPASS\n");
+
+
+        kprintf("\n\n");
+
+        LOG_DEBUG("Stress Tests\n");
+        LOG_DEBUG("Huge Allocation\n\n");
+        LOG_DEBUG("Free Frames: %lu\n", get_pmm_state().free_frames);
+        heap_stats();
+
+        uint64_t *ptr5 = (uint64_t*)kmalloc(102400); // 100 KiB
+
+        LOG_DEBUG("Free Frames: %lu\n", get_pmm_state().free_frames);
+        heap_stats();
+
+        ASSERT(kfree(ptr5) == 0);
+
+        LOG_DEBUG("Free Frames: %lu\n", get_pmm_state().free_frames);
+        heap_stats();
+
+        ASSERT(kmalloc(HEAP_MAX_SIZE + 1) == NULL);
+
+        LOG_DEBUG("Free Frames: %lu\n", get_pmm_state().free_frames);
+
+        kprintf("\n\n");
+
+        LOG_DEBUG("Free Frames: %lu\n", get_pmm_state().free_frames);
+
+
+
     }
 }
 

@@ -16,12 +16,14 @@ var searchData=
   ['keyboard_2eh_13',['keyboard.h',['../d6/da0/keyboard_8h.html',1,'']]],
   ['keyboard_5fhandler_14',['keyboard_handler',['../de/dbd/keyboard_8c.html#ac975a4c59b200a07d8665eaddaa69eca',1,'keyboard.c']]],
   ['keyboard_5finit_15',['keyboard_init',['../de/dbd/keyboard_8c.html#a5aae8263abc1dec4671638e7ed4af681',1,'keyboard_init(void):&#160;keyboard.c'],['../d6/da0/keyboard_8h.html#a5aae8263abc1dec4671638e7ed4af681',1,'keyboard_init(void):&#160;keyboard.c']]],
-  ['klog_16',['klog',['../d7/d7f/log_8h.html#a9034708605aa471ae0656669e03abb09',1,'klog(int level,...):&#160;log.c'],['../d7/df8/log_8c.html#a9034708605aa471ae0656669e03abb09',1,'klog(int level,...):&#160;log.c']]],
-  ['kprintf_17',['kprintf',['../da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d',1,'kprintf.h']]],
-  ['kprintf_2ec_18',['kprintf.c',['../df/d87/kprintf_8c.html',1,'']]],
-  ['kprintf_2eh_19',['kprintf.h',['../da/d28/kprintf_8h.html',1,'']]],
-  ['kputc_20',['kputc',['../da/d28/kprintf_8h.html#a28dfb037d64e8ddb8e2d7cdda1f8a746',1,'kputc(char c):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#a28dfb037d64e8ddb8e2d7cdda1f8a746',1,'kputc(char c):&#160;kprintf.c']]],
-  ['kstring_2ec_21',['kstring.c',['../d6/d19/kstring_8c.html',1,'']]],
-  ['kstring_2eh_22',['kstring.h',['../d7/d63/kstring_8h.html',1,'']]],
-  ['kvprintf_23',['kvprintf',['../da/d28/kprintf_8h.html#a9030c2969952e08828b28561d13fa3d7',1,'kvprintf(const char *fmt, va_list ap):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#a76ae478dcf2e297f21f84a84ed98c5ac',1,'kvprintf(const char *fmt, va_list ap):&#160;kprintf.c']]]
+  ['kfree_16',['kfree',['../da/ddb/heap_8h.html#aa2037d59a2debf48b97ccb5f2d4ceb11',1,'kfree(void *ptr):&#160;heap.c'],['../d2/d29/heap_8c.html#aa2037d59a2debf48b97ccb5f2d4ceb11',1,'kfree(void *ptr):&#160;heap.c']]],
+  ['klog_17',['klog',['../d7/d7f/log_8h.html#a9034708605aa471ae0656669e03abb09',1,'klog(int level,...):&#160;log.c'],['../d7/df8/log_8c.html#a9034708605aa471ae0656669e03abb09',1,'klog(int level,...):&#160;log.c']]],
+  ['kmalloc_18',['kmalloc',['../da/ddb/heap_8h.html#a87d8585002a620e687d68b38ab387a0e',1,'kmalloc(size_t size):&#160;heap.c'],['../d2/d29/heap_8c.html#a87d8585002a620e687d68b38ab387a0e',1,'kmalloc(size_t size):&#160;heap.c']]],
+  ['kprintf_19',['kprintf',['../da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d',1,'kprintf.h']]],
+  ['kprintf_2ec_20',['kprintf.c',['../df/d87/kprintf_8c.html',1,'']]],
+  ['kprintf_2eh_21',['kprintf.h',['../da/d28/kprintf_8h.html',1,'']]],
+  ['kputc_22',['kputc',['../da/d28/kprintf_8h.html#a28dfb037d64e8ddb8e2d7cdda1f8a746',1,'kputc(char c):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#a28dfb037d64e8ddb8e2d7cdda1f8a746',1,'kputc(char c):&#160;kprintf.c']]],
+  ['kstring_2ec_23',['kstring.c',['../d6/d19/kstring_8c.html',1,'']]],
+  ['kstring_2eh_24',['kstring.h',['../d7/d63/kstring_8h.html',1,'']]],
+  ['kvprintf_25',['kvprintf',['../da/d28/kprintf_8h.html#a9030c2969952e08828b28561d13fa3d7',1,'kvprintf(const char *fmt, va_list ap):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#a76ae478dcf2e297f21f84a84ed98c5ac',1,'kvprintf(const char *fmt, va_list ap):&#160;kprintf.c']]]
 ];

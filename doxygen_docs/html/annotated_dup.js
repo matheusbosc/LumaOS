@@ -2,6 +2,8 @@ var annotated_dup =
 [
     [ "address_space", "da/d69/structaddress__space.html", "da/d69/structaddress__space" ],
     [ "console", "df/d87/structconsole.html", "df/d87/structconsole" ],
+    [ "heap_block", "d4/db9/structheap__block.html", "d4/db9/structheap__block" ],
+    [ "heap_test_info", "d7/d30/structheap__test__info.html", null ],
     [ "interrupt_frame", "dd/dc2/structinterrupt__frame.html", null ],
     [ "key_event", "d7/d6c/structkey__event.html", "d7/d6c/structkey__event" ],
     [ "limine_bootloader_info_request", "d1/d98/structlimine__bootloader__info__request.html", null ],
@@ -66,5 +68,6 @@ var annotated_dup =
     [ "psf1_header", "d4/d4f/structpsf1__header.html", null ],
     [ "psf2_header", "df/ded/structpsf2__header.html", null ],
     [ "rgb", "df/d80/structrgb.html", null ],
-    [ "vmm_region", "d8/db8/structvmm__region.html", "d8/db8/structvmm__region" ]
+    [ "vmm_region", "d8/db8/structvmm__region.html", "d8/db8/structvmm__region" ],
+    [ "xoshiro256ss_t", "dd/db2/structxoshiro256ss__t.html", null ]
 ];

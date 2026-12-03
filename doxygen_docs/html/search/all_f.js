@@ -31,12 +31,13 @@ var searchData=
   ['pmm_5finit_28',['pmm_init',['../d7/de4/pmm_8h.html#ab0f5a3e0f7f54c3865a72498b6908ab1',1,'pmm_init(const struct limine_memmap_response *memmap_response):&#160;pmm.c'],['../d7/ddc/pmm_8c.html#ab0f5a3e0f7f54c3865a72498b6908ab1',1,'pmm_init(const struct limine_memmap_response *memmap_response):&#160;pmm.c']]],
   ['pmm_5fstate_29',['pmm_state',['../d6/d47/structpmm__state.html',1,'']]],
   ['pressed_30',['pressed',['../d7/d6c/structkey__event.html#affd699d8b91bfaeec0296f7cc8cde537',1,'key_event']]],
-  ['print_5fsigned_31',['print_signed',['../da/d28/kprintf_8h.html#a597a41623e54bf87757baada28e7757a',1,'print_signed(long long value, uint8_t len):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#a597a41623e54bf87757baada28e7757a',1,'print_signed(long long value, uint8_t len):&#160;kprintf.c']]],
-  ['print_5funsigned_32',['print_unsigned',['../da/d28/kprintf_8h.html#ac434770f0e279f8873a5c452d32bb1f4',1,'print_unsigned(unsigned long long value, uint8_t base, bool uppercase, uint8_t _length):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#ac434770f0e279f8873a5c452d32bb1f4',1,'print_unsigned(unsigned long long value, uint8_t base, bool uppercase, uint8_t _length):&#160;kprintf.c']]],
-  ['programs_33',['Utility Programs',['../index.html#autotoc_md35',1,'']]],
-  ['project_20layout_34',['Project Layout',['../index.html#autotoc_md28',1,'']]],
-  ['ps2_5fwait_5fread_35',['ps2_wait_read',['../d6/da0/keyboard_8h.html#a9ca4359933c85dd8523828bbbcfe9b28',1,'keyboard.h']]],
-  ['ps2_5fwait_5fwrite_36',['ps2_wait_write',['../d6/da0/keyboard_8h.html#a40a1d4c7325d51599b52b604e21f9d15',1,'keyboard.h']]],
-  ['psf1_5fheader_37',['psf1_header',['../d4/d4f/structpsf1__header.html',1,'']]],
-  ['psf2_5fheader_38',['psf2_header',['../df/ded/structpsf2__header.html',1,'']]]
+  ['prev_31',['prev',['../d4/db9/structheap__block.html#a1ff588e469b214956058ef30f27a7669',1,'heap_block']]],
+  ['print_5fsigned_32',['print_signed',['../da/d28/kprintf_8h.html#a597a41623e54bf87757baada28e7757a',1,'print_signed(long long value, uint8_t len):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#a597a41623e54bf87757baada28e7757a',1,'print_signed(long long value, uint8_t len):&#160;kprintf.c']]],
+  ['print_5funsigned_33',['print_unsigned',['../da/d28/kprintf_8h.html#ac434770f0e279f8873a5c452d32bb1f4',1,'print_unsigned(unsigned long long value, uint8_t base, bool uppercase, uint8_t _length):&#160;kprintf.c'],['../df/d87/kprintf_8c.html#ac434770f0e279f8873a5c452d32bb1f4',1,'print_unsigned(unsigned long long value, uint8_t base, bool uppercase, uint8_t _length):&#160;kprintf.c']]],
+  ['programs_34',['Utility Programs',['../index.html#autotoc_md35',1,'']]],
+  ['project_20layout_35',['Project Layout',['../index.html#autotoc_md28',1,'']]],
+  ['ps2_5fwait_5fread_36',['ps2_wait_read',['../d6/da0/keyboard_8h.html#a9ca4359933c85dd8523828bbbcfe9b28',1,'keyboard.h']]],
+  ['ps2_5fwait_5fwrite_37',['ps2_wait_write',['../d6/da0/keyboard_8h.html#a40a1d4c7325d51599b52b604e21f9d15',1,'keyboard.h']]],
+  ['psf1_5fheader_38',['psf1_header',['../d4/d4f/structpsf1__header.html',1,'']]],
+  ['psf2_5fheader_39',['psf2_header',['../df/ded/structpsf2__header.html',1,'']]]
 ];

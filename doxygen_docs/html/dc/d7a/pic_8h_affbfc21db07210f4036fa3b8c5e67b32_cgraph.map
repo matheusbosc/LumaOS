@@ -1,5 +1,7 @@
 <map id="pic_clear_mask" name="pic_clear_mask">
-<area shape="rect" id="Node000001" title="Unmasks (Enables) a line." alt="" coords="5,5,128,33"/>
-<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="176,5,226,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,17,163,19,158,19,128,22"/>
+<area shape="rect" id="Node000001" title="Unmasks (Enables) a line." alt="" coords="5,29,118,59"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="38,29,35,20,38,11,47,5,62,3,77,5,87,14,81,14,75,10,61,8,49,10,42,14,40,20,43,29"/>
+<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="166,29,216,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,42,153,44,148,44,118,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="167,28,164,20,167,11,176,5,191,3,207,5,216,15,211,14,204,10,191,8,178,10,171,14,169,20,172,30"/>
 </map>
