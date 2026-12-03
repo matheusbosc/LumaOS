@@ -1,0 +1,7 @@
+<map id="kernel/src/include/lib/xoshiro256.h" name="kernel/src/include/lib/xoshiro256.h">
+<area shape="rect" id="Node000001" title="Pseudorandom number generator based on the Xoshiro256** algorithm." alt="" coords="130,5,265,50"/>
+<area shape="rect" id="Node000002" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="5,98,182,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,59,112,100,109,95,156,60"/>
+<area shape="rect" id="Node000003" href="$d8/d40/xoshiro256_8c_source.html" title=" " alt="" coords="206,98,397,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="237,57,287,98,282,97,236,62"/>
+</map>

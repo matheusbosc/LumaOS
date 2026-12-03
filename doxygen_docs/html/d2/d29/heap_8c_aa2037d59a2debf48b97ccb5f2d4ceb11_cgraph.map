@@ -1,0 +1,5 @@
+<map id="kfree" name="kfree">
+<area shape="rect" id="Node000001" title="Frees a block of heap memory." alt="" coords="5,5,61,33"/>
+<area shape="rect" id="Node000002" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="109,5,187,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,17,96,18,91,20,61,22"/>
+</map>

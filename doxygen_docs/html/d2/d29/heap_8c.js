@@ -1,0 +1,11 @@
+var heap_8c =
+[
+    [ "coalesce", "d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b", null ],
+    [ "heap_dump", "d2/d29/heap_8c.html#ab342bc87e576901dc14924fd196c3f0f", null ],
+    [ "heap_grow", "d2/d29/heap_8c.html#adc1ee154cd8300e4633c60de0374e4a2", null ],
+    [ "heap_init", "d2/d29/heap_8c.html#a7e7a6625a49b6a560a47ae7575575264", null ],
+    [ "heap_stats", "d2/d29/heap_8c.html#a1cee329a4841262fca3bcd98b3f013a3", null ],
+    [ "kfree", "d2/d29/heap_8c.html#aa2037d59a2debf48b97ccb5f2d4ceb11", null ],
+    [ "kmalloc", "d2/d29/heap_8c.html#a87d8585002a620e687d68b38ab387a0e", null ],
+    [ "split", "d2/d29/heap_8c.html#a95af51aedc7163a44173ba724f1462a7", null ]
+];

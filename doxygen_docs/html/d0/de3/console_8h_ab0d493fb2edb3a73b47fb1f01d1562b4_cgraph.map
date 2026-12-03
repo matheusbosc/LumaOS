@@ -1,22 +1,15 @@
 <map id="console_print_int" name="console_print_int">
-<area shape="rect" id="Node000001" title="Prints an int to the console." alt="" coords="5,68,132,98"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="39,68,36,59,39,50,51,44,69,41,88,44,99,52,94,53,86,49,68,47,52,49,43,53,41,59,45,67"/>
-<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#a69a449860e077526c59e7159cdc3bd4c" title="Prints a non&#45;formatted string." alt="" coords="180,68,281,98"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="132,80,166,82,162,84,133,85"/>
-<area shape="poly" id="edge13_Node000002_Node000002" title=" " alt="" coords="203,67,200,59,203,50,214,44,230,41,248,44,259,53,254,53,246,49,230,47,215,49,207,53,205,59,208,68"/>
-<area shape="rect" id="Node000003" href="$d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd" title="Arranges the cursor and prints characters." alt="" coords="329,68,430,98"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="281,80,316,82,311,83,282,85"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="354,67,351,59,354,50,364,44,380,41,397,44,407,53,402,52,395,49,380,47,366,49,358,53,356,59,359,69"/>
-<area shape="rect" id="Node000004" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="478,29,563,59"/>
-<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="430,66,461,60,466,59,432,71"/>
-<area shape="rect" id="Node000005" href="$d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6" title="Scrolls the whole console up." alt="" coords="483,107,558,136"/>
-<area shape="poly" id="edge7_Node000003_Node000005" title=" " alt="" coords="431,94,471,107,466,107,431,99"/>
-<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="496,28,493,20,496,11,505,5,521,3,537,5,547,15,541,14,535,10,520,8,507,10,500,14,498,20,501,30"/>
-<area shape="poly" id="edge12_Node000005_Node000005" title=" " alt="" coords="496,105,493,98,496,88,505,82,521,80,537,83,547,92,541,91,535,88,520,85,507,87,500,92,498,98,501,108"/>
-<area shape="rect" id="Node000006" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="629,68,680,98"/>
-<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="558,108,611,95,617,94,559,113"/>
-<area shape="rect" id="Node000007" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="611,145,699,175"/>
-<area shape="poly" id="edge10_Node000005_Node000007" title=" " alt="" coords="558,130,598,143,593,143,558,135"/>
-<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="631,66,627,59,630,50,640,44,655,41,671,44,681,53,676,52,669,49,655,47,642,49,634,53,632,59,635,69"/>
-<area shape="poly" id="edge11_Node000007_Node000007" title=" " alt="" coords="631,144,627,136,630,127,640,121,655,119,671,121,681,131,676,129,669,126,655,124,642,126,634,130,632,136,635,146"/>
+<area shape="rect" id="Node000001" title="Prints an int to the console." alt="" coords="5,32,138,60"/>
+<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#a69a449860e077526c59e7159cdc3bd4c" title="Prints a non&#45;formatted string." alt="" coords="186,32,292,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,43,172,45,167,47,138,48"/>
+<area shape="rect" id="Node000003" href="$d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd" title="Arranges the cursor and prints characters." alt="" coords="340,32,446,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="292,43,327,46,322,46,293,48"/>
+<area shape="rect" id="Node000004" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="494,5,583,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="446,33,476,31,481,30,447,39"/>
+<area shape="rect" id="Node000005" href="$d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6" title="Scrolls the whole console up." alt="" coords="499,57,578,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="447,52,486,62,481,62,447,58"/>
+<area shape="rect" id="Node000006" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="650,31,704,58"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="578,61,633,53,638,52,579,66"/>
+<area shape="rect" id="Node000007" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="631,83,723,110"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="579,76,618,85,613,85,579,81"/>
 </map>
