@@ -35,13 +35,6 @@ struct heap_block {
     struct heap_block *prev;
 };  // 32 bytes, so the payload starts 16-byte aligned
 
-struct heap_test_info
-{
-    void *addr;
-    uint64_t magic;
-    uint64_t size;
-};
-
 /**
  * Initialize the heap and grow it the initial amount of pages.
  */

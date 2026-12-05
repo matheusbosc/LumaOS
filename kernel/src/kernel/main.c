@@ -40,6 +40,7 @@
 #include <mm/heap.h>
 #include <mm/vmm.h>
 
+#include "arch/x86_64/apic.h"
 #include "lib/xoshiro256.h"
 
 // Prototypes
@@ -181,10 +182,10 @@ static void hcf(void) {
 
     uint64_t previous_second = 0;
 
-    previous_second = pit_ticks / pit_frequency;
+    previous_second = timer_ticks / 100;
     // Print uptime
     uint64_t flags = irq_save(); // Save IRQ
-    kprintf("Uptime %lds\r", previous_second); // Print
+    kprintf("Uptime %lds  %lds\r", pit_ticks / pit_frequency, previous_second); // Print
     irq_restore(flags); // Restore IRQ
 
 
@@ -238,11 +239,12 @@ static void hcf(void) {
                 main_console.cursor_row = main_console.rows - 1;
                 main_console.cursor_col = 0;
 
-                previous_second = pit_ticks / pit_frequency;
+                previous_second = timer_ticks / 100;
 
                 // Print uptime
                 uint64_t flags = irq_save(); // Save IRQ
-                kprintf("Uptime %lds\r", previous_second); // Print
+                kprintf("Uptime %lds  %lds\r", pit_ticks / pit_frequency, previous_second); // Print
+
                 irq_restore(flags); // Restore IRQ
             } else {
                 // Reset the cursor for the uptime counter
@@ -256,12 +258,13 @@ static void hcf(void) {
             
         }
 
-        if (pit_ticks / pit_frequency != previous_second)
+        if (timer_ticks / 100 != previous_second)
         {
-            previous_second = pit_ticks / pit_frequency;
+            previous_second = timer_ticks / 100;
             // Print uptime
             uint64_t flags = irq_save(); // Save IRQ
-            kprintf("Uptime %lds\r", previous_second); // Print
+            kprintf("Uptime %lds  %lds\r", pit_ticks / pit_frequency, previous_second); // Print
+
             irq_restore(flags); // Restore IRQ
         }
     }
@@ -524,23 +527,15 @@ static void interrupt_system_init(void)
     LOG_INFO("Initializing IRQ and PIC Handlers......");
     if (get_debug_on()) kprintf("\n");
 
-    // Disable APIC
-    uint64_t apic_base = rdmsr(0x1B);
-
-    if (apic_base & (1ULL << 10)) {
-        apic_base &= ~(1ULL << 10);
-        wrmsr(0x1B, apic_base);
-    }
-
-    apic_base &= ~(1ULL << 11);
-    wrmsr(0x1B, apic_base);
-
     // Remap the PIC vectors
     pic_remap(0x20, 0x28); // Initialize PIC
 
-    // Initialize devices
+    // Initialize devices (PIC)
     pit_init(100); // Initialize timer
     keyboard_init();
+
+    // Initialize devices (APIC)
+    init_apic(100);
 
     // Enable interrupts
     asm volatile ("sti"); // Re-enable interrupts

@@ -8,8 +8,7 @@ var searchData=
   ['heap_5fgrow_5',['heap_grow',['../da/ddb/heap_8h.html#adc1ee154cd8300e4633c60de0374e4a2',1,'heap_grow(size_t bytes):&#160;heap.c'],['../d2/d29/heap_8c.html#adc1ee154cd8300e4633c60de0374e4a2',1,'heap_grow(size_t bytes):&#160;heap.c']]],
   ['heap_5finit_6',['heap_init',['../da/ddb/heap_8h.html#a7e7a6625a49b6a560a47ae7575575264',1,'heap_init(void):&#160;heap.c'],['../d2/d29/heap_8c.html#a7e7a6625a49b6a560a47ae7575575264',1,'heap_init(void):&#160;heap.c']]],
   ['heap_5fstats_7',['heap_stats',['../da/ddb/heap_8h.html#a1cee329a4841262fca3bcd98b3f013a3',1,'heap_stats(void):&#160;heap.c'],['../d2/d29/heap_8c.html#a1cee329a4841262fca3bcd98b3f013a3',1,'heap_stats(void):&#160;heap.c']]],
-  ['heap_5ftest_5finfo_8',['heap_test_info',['../d7/d30/structheap__test__info.html',1,'']]],
-  ['hexdump_9',['hexdump',['../dd/d74/hexdump_8h.html#a18d5a64e7cad7e08ce18a4f0659eaab6',1,'hexdump(const void *data, size_t size):&#160;hexdump.c'],['../db/da9/hexdump_8c.html#a989630de6f404ac81716bd59035c7842',1,'hexdump(const void *data, const size_t size):&#160;hexdump.c']]],
-  ['hexdump_2ec_10',['hexdump.c',['../db/da9/hexdump_8c.html',1,'']]],
-  ['hexdump_2eh_11',['hexdump.h',['../dd/d74/hexdump_8h.html',1,'']]]
+  ['hexdump_8',['hexdump',['../dd/d74/hexdump_8h.html#a18d5a64e7cad7e08ce18a4f0659eaab6',1,'hexdump(const void *data, size_t size):&#160;hexdump.c'],['../db/da9/hexdump_8c.html#a989630de6f404ac81716bd59035c7842',1,'hexdump(const void *data, const size_t size):&#160;hexdump.c']]],
+  ['hexdump_2ec_9',['hexdump.c',['../db/da9/hexdump_8c.html',1,'']]],
+  ['hexdump_2eh_10',['hexdump.h',['../dd/d74/hexdump_8h.html',1,'']]]
 ];

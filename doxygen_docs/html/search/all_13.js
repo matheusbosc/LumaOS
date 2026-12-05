@@ -14,7 +14,7 @@ var searchData=
   ['test_5fstrlen_11',['test_strlen',['../dc/d20/tests_8h.html#a5df1c613dae176b8b4a87b6d250b0fa8',1,'test_strlen(const char *str, uint8_t expected_value):&#160;tests.c'],['../d5/d7f/tests_8c.html#a5df1c613dae176b8b4a87b6d250b0fa8',1,'test_strlen(const char *str, uint8_t expected_value):&#160;tests.c']]],
   ['tests_2ec_12',['tests.c',['../d5/d7f/tests_8c.html',1,'']]],
   ['tests_2eh_13',['tests.h',['../dc/d20/tests_8h.html',1,'']]],
-  ['timer_5firq_14',['timer_irq',['../d6/dbf/pit_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c',1,'pit.c']]],
+  ['timer_5firq_14',['timer_irq',['../d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c',1,'timer_irq(struct interrupt_frame *frame):&#160;apic.c'],['../d6/dbf/pit_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c',1,'timer_irq(struct interrupt_frame *frame):&#160;pit.c']]],
   ['todo_20list_15',['Todo List',['../dd/da0/todo.html',1,'']]],
   ['tools_2eh_16',['tools.h',['../d5/da5/tools_8h.html',1,'']]],
   ['translate_17',['translate',['../de/d38/paging_8c.html#a099f071d3fa1cbc0a9defec13a73107e',1,'translate(uint64_t virtual_address):&#160;paging.c'],['../d4/df4/paging_8h.html#a099f071d3fa1cbc0a9defec13a73107e',1,'translate(uint64_t virtual_address):&#160;paging.c']]]

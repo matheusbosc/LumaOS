@@ -1,7 +1,9 @@
 <map id="kernel/src/include/arch/x86_64/pit.h" name="kernel/src/include/arch/x86_64/pit.h">
-<area shape="rect" id="Node000001" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="100,5,235,54"/>
-<area shape="rect" id="Node000002" href="$d6/dbf/pit_8c.html" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="5,102,148,151"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,64,101,103,98,99,132,67"/>
-<area shape="rect" id="Node000003" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="171,112,344,141"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="201,63,247,111,242,111,199,68"/>
+<area shape="rect" id="Node000001" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="184,5,319,54"/>
+<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html" title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer." alt="" coords="5,102,156,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,61,124,104,122,99,193,63"/>
+<area shape="rect" id="Node000003" href="$d6/dbf/pit_8c.html" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="180,102,322,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="253,67,253,103,249,100,249,71"/>
+<area shape="rect" id="Node000004" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="346,112,519,141"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="310,59,408,111,403,111,309,64"/>
 </map>

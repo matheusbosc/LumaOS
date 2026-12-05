@@ -10,6 +10,10 @@
 #define KERNEL_KERNEL_VARS_H
 
 #include <stdint.h>
+#include <stdbool.h>
+
+/// Is the APIC being used, or should the legacy PIC be used
+extern bool using_apic;
 
 /**
  * Sets the offset for the HDDM

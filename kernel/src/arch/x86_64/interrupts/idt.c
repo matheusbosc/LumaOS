@@ -62,7 +62,7 @@ struct idtr _idtr;
 
 void exception_handler(struct interrupt_frame *frame) {
     // Check if the vector is an IRQ
-    if (frame->vector >= 32 && frame->vector < 48)
+    if (frame->vector >= 32)
     {
         irq_handler(frame);
         return;
@@ -171,7 +171,7 @@ void exception_handler(struct interrupt_frame *frame) {
 
 void init_idt(void) {
     LOG_DEBUG("Initializing IDT gates...\n");
-    for (int i = 0; i < 48; i++) {
+    for (int i = 0; i < 256; i++) {
         idt_set_gate(i, isr_stub_table[i], 0x08, 0, 0x8E);
     }
 

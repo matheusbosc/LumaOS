@@ -1,7 +1,10 @@
 <map id="scroll_up" name="scroll_up">
-<area shape="rect" id="Node000001" title="Scrolls the whole console up." alt="" coords="5,32,85,60"/>
-<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="152,5,206,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,35,139,26,135,29,86,40"/>
-<area shape="rect" id="Node000003" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="133,57,225,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="85,51,120,59,115,60,85,56"/>
+<area shape="rect" id="Node000001" title="Scrolls the whole console up." alt="" coords="5,68,80,98"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="19,68,16,59,19,50,28,44,43,41,58,44,68,52,63,53,56,49,42,47,30,49,23,53,21,59,24,67"/>
+<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="146,29,198,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,69,134,54,130,58,81,74"/>
+<area shape="rect" id="Node000003" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="128,107,216,136"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="80,91,115,103,110,105,80,97"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="148,28,145,20,148,11,157,5,172,3,188,5,197,14,192,14,185,10,172,8,159,10,152,14,150,20,153,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="148,105,145,98,148,89,157,82,172,80,188,83,197,92,192,91,185,88,172,85,159,87,152,92,150,98,153,108"/>
 </map>

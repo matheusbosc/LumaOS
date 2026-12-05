@@ -1,8 +1,11 @@
 <map id="kernel/src/kernel/vars.c" name="kernel/src/kernel/vars.c">
-<area shape="rect" id="Node000001" title="Kernel wide variables." alt="" coords="5,5,175,35"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="56,161,124,190"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,33,74,83,74,112,82,146,77,146,69,113,69,83,83,38"/>
-<area shape="rect" id="Node000003" href="$d5/d71/vars_8h.html" title="Kernel wide variables." alt="" coords="83,83,188,113"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="99,33,122,69,116,70,98,38"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="129,112,108,149,104,145,125,115"/>
+<area shape="rect" id="Node000001" title="Kernel wide variables." alt="" coords="30,5,199,35"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,161,85,190"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,38,72,58,53,84,45,115,44,146,39,145,39,114,48,82,68,54,95,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="148,161,216,190"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,33,161,54,181,82,189,114,189,147,184,144,184,115,176,84,157,58,136,38"/>
+<area shape="rect" id="Node000004" href="$d5/d71/vars_8h.html" title="Kernel wide variables." alt="" coords="62,83,166,113"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="115,33,117,68,112,67,113,38"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="104,112,70,151,66,147,99,115"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="128,111,162,149,157,149,126,116"/>
 </map>

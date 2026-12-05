@@ -4,5 +4,6 @@ var searchData=
   ['memcpy_1',['memcpy',['../d7/d63/kstring_8h.html#aba088e716bccbc96d42da97e96316df1',1,'memcpy(void *dest, const void *src, size_t n):&#160;kstring.c'],['../d6/d19/kstring_8c.html#aba088e716bccbc96d42da97e96316df1',1,'memcpy(void *dest, const void *src, size_t n):&#160;kstring.c']]],
   ['memmove_2',['memmove',['../d7/d63/kstring_8h.html#a340d11725e5c81a874f508fbcdf1c5ef',1,'memmove(void *dest, const void *src, size_t n):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef',1,'memmove(void *dest, const void *src, size_t n):&#160;kstring.c']]],
   ['memory_5finit_3',['memory_init',['../d0/d29/main_8c.html#a4ca1475157d8c041b9c55b1fbc46ada1',1,'main.c']]],
-  ['memset_4',['memset',['../d7/d63/kstring_8h.html#a1dfdc55c5334154353963674598faf1b',1,'memset(void *dest, int c, size_t n):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a1dfdc55c5334154353963674598faf1b',1,'memset(void *dest, int c, size_t n):&#160;kstring.c']]]
+  ['memset_4',['memset',['../d7/d63/kstring_8h.html#a1dfdc55c5334154353963674598faf1b',1,'memset(void *dest, int c, size_t n):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a1dfdc55c5334154353963674598faf1b',1,'memset(void *dest, int c, size_t n):&#160;kstring.c']]],
+  ['mmio_5fmap_5',['mmio_map',['../df/d42/mmio_8h.html#a460c05fd787360725bc6f1474614ce13',1,'mmio_map(uint64_t phys, size_t size):&#160;mmio.c'],['../d3/d7f/mmio_8c.html#a460c05fd787360725bc6f1474614ce13',1,'mmio_map(uint64_t phys, size_t size):&#160;mmio.c']]]
 ];

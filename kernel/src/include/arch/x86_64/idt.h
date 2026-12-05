@@ -44,7 +44,7 @@ struct __attribute__((packed)) idtr {
 _Static_assert(sizeof(struct idtr) == 10, "IDTR must be 10 bytes");
 
 extern const char *idt_exception_table[];
-extern uint64_t isr_stub_table[48];
+extern uint64_t isr_stub_table[256];
 
 /**
  * Prints information about an exception

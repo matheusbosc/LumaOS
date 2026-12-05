@@ -10,6 +10,7 @@
 #include <arch/x86_64/pit.h>
 
 #include "arch/x86_64/io.h"
+#include <kernel/kprintf.h> 
 #include "arch/x86_64/irq.h"
 #include "arch/x86_64/pic.h"
 

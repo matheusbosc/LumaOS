@@ -181,7 +181,7 @@ void console_putc(char c) {
         main_console.cursor_col = 0;
 
     if (c == '\t') // If its a \t, indent by 4 spaces (tab)
-        main_console.cursor_col += 4;
+        main_console.cursor_col = (main_console.cursor_col / 4 + 1) * 4;
 
     if (c == '\b') { // If its a backspace character
         if (main_console.cursor_col == 0) { //      If its already in the first column, go to the end of the previous line

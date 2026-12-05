@@ -8,5 +8,8 @@ var searchData=
   ['memmove_5',['memmove',['../d7/d63/kstring_8h.html#a340d11725e5c81a874f508fbcdf1c5ef',1,'memmove(void *dest, const void *src, size_t n):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef',1,'memmove(void *dest, const void *src, size_t n):&#160;kstring.c']]],
   ['memory_5finit_6',['memory_init',['../d0/d29/main_8c.html#a4ca1475157d8c041b9c55b1fbc46ada1',1,'main.c']]],
   ['memset_7',['memset',['../d7/d63/kstring_8h.html#a1dfdc55c5334154353963674598faf1b',1,'memset(void *dest, int c, size_t n):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a1dfdc55c5334154353963674598faf1b',1,'memset(void *dest, int c, size_t n):&#160;kstring.c']]],
-  ['my_20vision_8',['My Vision',['../index.html#autotoc_md16',1,'']]]
+  ['mmio_2ec_8',['mmio.c',['../d3/d7f/mmio_8c.html',1,'']]],
+  ['mmio_2eh_9',['mmio.h',['../df/d42/mmio_8h.html',1,'']]],
+  ['mmio_5fmap_10',['mmio_map',['../df/d42/mmio_8h.html#a460c05fd787360725bc6f1474614ce13',1,'mmio_map(uint64_t phys, size_t size):&#160;mmio.c'],['../d3/d7f/mmio_8c.html#a460c05fd787360725bc6f1474614ce13',1,'mmio_map(uint64_t phys, size_t size):&#160;mmio.c']]],
+  ['my_20vision_11',['My Vision',['../index.html#autotoc_md16',1,'']]]
 ];

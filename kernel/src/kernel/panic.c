@@ -24,7 +24,10 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
 
     asm volatile ("cli");  // 1. Disable Interrupts
 
-    kprintf("\n\n================\n= KERNEL PANIC =\n================\n");  // 2. Print Banner
+    set_bg_color(COLOR_BLUE_BRIGHT);
+    console_clear();
+
+    kprintf("================\n= KERNEL PANIC =\n================\n");  // 2. Print Banner
 
     va_list ap;
     va_start(ap, func);
@@ -56,7 +59,7 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
     strcat(txt, ": ");
     strcat(txt, fmt);
 
-
+    set_bg_color(COLOR_BLUE_BRIGHT);
     kvprintf(txt, ap);  // 3. Print location and message
 
     // 4. Print control registers, and stack and frame pointers
@@ -78,10 +81,12 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
     uintptr_t stack_pointer;
     asm volatile ("mov %%rsp, %0" : "=r"(stack_pointer));
 
+    set_bg_color(COLOR_BLUE_BRIGHT);
     kprintf("\n\nCR0: 0x%x\nCR2: 0x%x\nCR3: 0x%x\nCR4: 0x%x\n\nFP: %p\nSP: %p\n\n", cr0, cr2, cr3, cr4, rbp, (void *) stack_pointer);
 
     // 5. Backtrace
 
+    set_bg_color(COLOR_BLUE_BRIGHT);
     kprintf("Stack Backtrace:\n");
 
     #define MAX_DEPTH 16
@@ -104,6 +109,7 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
         if (return_addr == 0)
             break;
 
+        set_bg_color(COLOR_BLUE_BRIGHT);
         kprintf("%16p: Return Addr %16p\n",
                 (void *) stack_frame,
                 (void *) return_addr);
@@ -116,6 +122,7 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
         rbp = (uint64_t *) previous_rbp;
     }
 
+    set_bg_color(COLOR_BLUE_BRIGHT);
     kprintf("\n==========================\n=       END OF LOG       =\n==========================\n");
 
     va_end(ap);

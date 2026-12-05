@@ -12,19 +12,19 @@
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title="Kernel wide variables.">
-<polygon fill="#999999" stroke="#666666" points="752,-239.75 652.75,-239.75 652.75,-203.25 752,-203.25 752,-239.75"/>
-<text xml:space="preserve" text-anchor="start" x="660.75" y="-226.25" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/include</text>
-<text xml:space="preserve" text-anchor="middle" x="702.38" y="-212" font-family="Helvetica,sans-Serif" font-size="10.00">/kernel/vars.h</text>
+<polygon fill="#999999" stroke="#666666" points="609,-239.75 509.75,-239.75 509.75,-203.25 609,-203.25 609,-239.75"/>
+<text xml:space="preserve" text-anchor="start" x="517.75" y="-226.25" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/include</text>
+<text xml:space="preserve" text-anchor="middle" x="559.38" y="-212" font-family="Helvetica,sans-Serif" font-size="10.00">/kernel/vars.h</text>
 </a>
 </g>
 </g>
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="../../d5/d05/idt_8c.html" target="_top" xlink:title="Initializes and holds the IDT for the kernel.">
-<polygon fill="white" stroke="#666666" points="352.75,-167.25 246,-167.25 246,-130.75 352.75,-130.75 352.75,-167.25"/>
-<text xml:space="preserve" text-anchor="start" x="254" y="-153.75" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/arch/x86</text>
-<text xml:space="preserve" text-anchor="middle" x="299.38" y="-139.5" font-family="Helvetica,sans-Serif" font-size="10.00">_64/interrupts/idt.c</text>
+<g id="a_Node000002"><a xlink:href="../../d7/d00/apic_8c.html" target="_top" xlink:title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer.">
+<polygon fill="white" stroke="#666666" points="186.75,-167.25 74,-167.25 74,-130.75 186.75,-130.75 186.75,-167.25"/>
+<text xml:space="preserve" text-anchor="start" x="82" y="-153.75" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/arch/x86</text>
+<text xml:space="preserve" text-anchor="middle" x="130.38" y="-139.5" font-family="Helvetica,sans-Serif" font-size="10.00">_64/interrupts/apic.c</text>
 </a>
 </g>
 </g>
@@ -32,18 +32,18 @@
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M641.33,-213.15C572.79,-204.39 458.46,-188.26 361.38,-167.25 358.65,-166.66 355.86,-166.02 353.05,-165.35"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="640.48,-216.57 650.84,-214.35 641.36,-209.62 640.48,-216.57"/>
+<path fill="none" stroke="#63b8ff" d="M498.29,-213.62C425.86,-204.99 301.69,-188.67 196.38,-167.25 193.36,-166.64 190.27,-165.97 187.16,-165.27"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="497.62,-217.07 507.96,-214.76 498.44,-210.11 497.62,-217.07"/>
 </a>
 </g>
 </g>
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="../../df/d1f/panic_8h.html" target="_top" xlink:title="Handler for kernel panics.">
-<polygon fill="white" stroke="#666666" points="470,-167.25 370.75,-167.25 370.75,-130.75 470,-130.75 470,-167.25"/>
-<text xml:space="preserve" text-anchor="start" x="378.75" y="-153.75" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/include</text>
-<text xml:space="preserve" text-anchor="middle" x="420.38" y="-139.5" font-family="Helvetica,sans-Serif" font-size="10.00">/kernel/panic.h</text>
+<g id="a_Node000003"><a xlink:href="../../d5/d05/idt_8c.html" target="_top" xlink:title="Initializes and holds the IDT for the kernel.">
+<polygon fill="white" stroke="#666666" points="311.75,-167.25 205,-167.25 205,-130.75 311.75,-130.75 311.75,-167.25"/>
+<text xml:space="preserve" text-anchor="start" x="213" y="-153.75" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/arch/x86</text>
+<text xml:space="preserve" text-anchor="middle" x="258.38" y="-139.5" font-family="Helvetica,sans-Serif" font-size="10.00">_64/interrupts/idt.c</text>
 </a>
 </g>
 </g>
@@ -51,172 +51,128 @@
 <g id="edge2_Node000001_Node000003" class="edge">
 <title>Node1&#45;&gt;Node3</title>
 <g id="a_edge2_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M641.39,-205.25C590.3,-192.48 518.25,-174.47 470.47,-162.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="640.27,-208.58 650.82,-207.61 641.96,-201.79 640.27,-208.58"/>
-</a>
-</g>
-</g>
-<!-- Node6 -->
-<g id="Node000006" class="node">
-<title>Node6</title>
-<g id="a_Node000006"><a xlink:href="../../d0/d29/main_8c.html" target="_top" xlink:title="Main File for the experimental kernel &amp; OS.">
-<polygon fill="white" stroke="#666666" points="329.38,-22.25 199.38,-22.25 199.38,0 329.38,0 329.38,-22.25"/>
-<text xml:space="preserve" text-anchor="middle" x="264.38" y="-8.75" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/kernel/main.c</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node6 -->
-<g id="edge10_Node000001_Node000006" class="edge">
-<title>Node1&#45;&gt;Node6</title>
-<g id="a_edge10_Node000001_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M713.75,-192.25C726.14,-156.33 740.15,-94.61 707.38,-58.25 682.59,-30.75 446.99,-18.58 329.85,-14.2"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="710.51,-190.93 710.37,-201.52 717.09,-193.33 710.51,-190.93"/>
-</a>
-</g>
-</g>
-<!-- Node7 -->
-<g id="Node000007" class="node">
-<title>Node7</title>
-<g id="a_Node000007"><a xlink:href="../../d2/daf/panic_8c.html" target="_top" xlink:title="Handler for kernel panics.">
-<polygon fill="white" stroke="#666666" points="698.12,-87.62 566.62,-87.62 566.62,-65.38 698.12,-65.38 698.12,-87.62"/>
-<text xml:space="preserve" text-anchor="middle" x="632.38" y="-74.12" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/kernel/panic.c</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node7 -->
-<g id="edge11_Node000001_Node000007" class="edge">
-<title>Node1&#45;&gt;Node7</title>
-<g id="a_edge11_Node000001_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M688.87,-192.91C673.19,-160.88 648.12,-109.67 637.45,-87.87"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="685.59,-194.16 693.13,-201.61 691.87,-191.09 685.59,-194.16"/>
-</a>
-</g>
-</g>
-<!-- Node10 -->
-<g id="Node000010" class="node">
-<title>Node10</title>
-<g id="a_Node000010"><a xlink:href="../../da/d15/vars_8c.html" target="_top" xlink:title="Kernel wide variables.">
-<polygon fill="white" stroke="#666666" points="881.88,-160.12 754.88,-160.12 754.88,-137.88 881.88,-137.88 881.88,-160.12"/>
-<text xml:space="preserve" text-anchor="middle" x="818.38" y="-146.62" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/kernel/vars.c</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node10 -->
-<g id="edge12_Node000001_Node000010" class="edge">
-<title>Node1&#45;&gt;Node10</title>
-<g id="a_edge12_Node000001_Node000010"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M740.97,-197.05C761.25,-184.72 785.11,-170.22 800.93,-160.61"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="739.37,-193.92 732.64,-202.11 743,-199.9 739.37,-193.92"/>
-</a>
-</g>
-</g>
-<!-- Node11 -->
-<g id="Node000011" class="node">
-<title>Node11</title>
-<g id="a_Node000011"><a xlink:href="../../db/d43/vmm_8c.html" target="_top" xlink:title="Virtual memory manager.">
-<polygon fill="white" stroke="#666666" points="1018.75,-160.12 900,-160.12 900,-137.88 1018.75,-137.88 1018.75,-160.12"/>
-<text xml:space="preserve" text-anchor="middle" x="959.38" y="-146.62" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/mm/vmm.c</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node11 -->
-<g id="edge13_Node000001_Node000011" class="edge">
-<title>Node1&#45;&gt;Node11</title>
-<g id="a_edge13_Node000001_Node000011"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M763.3,-203.79C812.18,-190.38 879.29,-171.97 920.96,-160.54"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="762.41,-200.4 753.69,-206.42 764.26,-207.15 762.41,-200.4"/>
+<path fill="none" stroke="#63b8ff" d="M498.35,-207.68C450.16,-197.35 381.29,-182.15 321.38,-167.25 318.29,-166.48 315.13,-165.68 311.95,-164.85"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="497.54,-211.08 508.05,-209.75 499,-204.23 497.54,-211.08"/>
 </a>
 </g>
 </g>
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="../../de/d38/paging_8c.html" target="_top" xlink:title="Handles memory paging and translation.">
-<polygon fill="white" stroke="#666666" points="118.75,-94.75 0,-94.75 0,-58.25 118.75,-58.25 118.75,-94.75"/>
-<text xml:space="preserve" text-anchor="start" x="8" y="-81.25" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/arch/x86</text>
-<text xml:space="preserve" text-anchor="middle" x="59.38" y="-67" font-family="Helvetica,sans-Serif" font-size="10.00">_64/memory/paging.c</text>
+<g id="a_Node000004"><a xlink:href="../../dd/de7/irq_8c.html" target="_top" xlink:title="IRQ Handler and utilities.">
+<polygon fill="white" stroke="#666666" points="436.75,-167.25 330,-167.25 330,-130.75 436.75,-130.75 436.75,-167.25"/>
+<text xml:space="preserve" text-anchor="start" x="338" y="-153.75" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/arch/x86</text>
+<text xml:space="preserve" text-anchor="middle" x="383.38" y="-139.5" font-family="Helvetica,sans-Serif" font-size="10.00">_64/interrupts/irq.c</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node4 -->
-<g id="edge3_Node000003_Node000004" class="edge">
-<title>Node3&#45;&gt;Node4</title>
-<g id="a_edge3_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M359.12,-130.42C256.64,-108.43 226.97,-114.99 127.38,-94.75 124.63,-94.19 121.83,-93.59 119,-92.97"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="358.28,-133.82 368.8,-132.54 359.78,-126.98 358.28,-133.82"/>
+<!-- Node1&#45;&gt;Node4 -->
+<g id="edge3_Node000001_Node000004" class="edge">
+<title>Node1&#45;&gt;Node4</title>
+<g id="a_edge3_Node000001_Node000004"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M505.02,-198.73C480.09,-188.74 450.91,-177.05 427.38,-167.63"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="503.43,-201.86 514.01,-202.33 506.03,-195.36 503.43,-201.86"/>
 </a>
 </g>
 </g>
 <!-- Node5 -->
 <g id="Node000005" class="node">
 <title>Node5</title>
-<g id="a_Node000005"><a xlink:href="../../dc/da7/assert_8h.html" target="_top" xlink:title="Runtime assertion.">
-<polygon fill="white" stroke="#666666" points="236,-94.75 136.75,-94.75 136.75,-58.25 236,-58.25 236,-94.75"/>
-<text xml:space="preserve" text-anchor="start" x="144.75" y="-81.25" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/include</text>
-<text xml:space="preserve" text-anchor="middle" x="186.38" y="-67" font-family="Helvetica,sans-Serif" font-size="10.00">/kernel/assert.h</text>
+<g id="a_Node000005"><a xlink:href="../../df/d1f/panic_8h.html" target="_top" xlink:title="Handler for kernel panics.">
+<polygon fill="white" stroke="#666666" points="554,-167.25 454.75,-167.25 454.75,-130.75 554,-130.75 554,-167.25"/>
+<text xml:space="preserve" text-anchor="start" x="462.75" y="-153.75" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/include</text>
+<text xml:space="preserve" text-anchor="middle" x="504.38" y="-139.5" font-family="Helvetica,sans-Serif" font-size="10.00">/kernel/panic.h</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node5 -->
-<g id="edge4_Node000003_Node000005" class="edge">
-<title>Node3&#45;&gt;Node5</title>
-<g id="a_edge4_Node000003_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M359.93,-129.79C321.51,-118.22 272.39,-103.41 236.21,-92.51"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="358.43,-132.99 369.01,-132.53 360.45,-126.29 358.43,-132.99"/>
-</a>
-</g>
-</g>
-<!-- Node3&#45;&gt;Node6 -->
-<g id="edge6_Node000003_Node000006" class="edge">
-<title>Node3&#45;&gt;Node6</title>
-<g id="a_edge6_Node000003_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M359.9,-127.44C325.81,-115.34 288.93,-101.18 283.38,-94.75 265.47,-74.04 263.55,-39.81 263.84,-22.63"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="358.33,-130.6 368.92,-130.61 360.65,-123.99 358.33,-130.6"/>
-</a>
-</g>
-</g>
-<!-- Node3&#45;&gt;Node7 -->
-<g id="edge7_Node000003_Node000007" class="edge">
-<title>Node3&#45;&gt;Node7</title>
-<g id="a_edge7_Node000003_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M481.04,-127.82C519.99,-114.87 569,-98.57 600.51,-88.1"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="480.17,-124.43 471.78,-130.9 482.38,-131.07 480.17,-124.43"/>
+<!-- Node1&#45;&gt;Node5 -->
+<g id="edge4_Node000001_Node000005" class="edge">
+<title>Node1&#45;&gt;Node5</title>
+<g id="a_edge4_Node000001_Node000005"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M538.9,-194.25C531.99,-185.4 524.46,-175.75 518.2,-167.72"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="535.94,-196.15 544.85,-201.88 541.46,-191.84 535.94,-196.15"/>
 </a>
 </g>
 </g>
 <!-- Node8 -->
 <g id="Node000008" class="node">
 <title>Node8</title>
-<g id="a_Node000008"><a xlink:href="../../d2/d29/heap_8c.html" target="_top" xlink:title="Heap memory manager.">
-<polygon fill="white" stroke="#666666" points="410.75,-87.62 292,-87.62 292,-65.38 410.75,-65.38 410.75,-87.62"/>
-<text xml:space="preserve" text-anchor="middle" x="351.38" y="-74.12" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/mm/heap.c</text>
+<g id="a_Node000008"><a xlink:href="../../d0/d29/main_8c.html" target="_top" xlink:title="Main File for the experimental kernel &amp; OS.">
+<polygon fill="white" stroke="#666666" points="329.38,-22.25 199.38,-22.25 199.38,0 329.38,0 329.38,-22.25"/>
+<text xml:space="preserve" text-anchor="middle" x="264.38" y="-8.75" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/kernel/main.c</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node8 -->
-<g id="edge8_Node000003_Node000008" class="edge">
-<title>Node3&#45;&gt;Node8</title>
-<g id="a_edge8_Node000003_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M395.55,-122.64C383.85,-110.68 370.53,-97.07 361.61,-87.95"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="392.76,-124.79 402.26,-129.49 397.77,-119.9 392.76,-124.79"/>
+<!-- Node1&#45;&gt;Node8 -->
+<g id="edge12_Node000001_Node000008" class="edge">
+<title>Node1&#45;&gt;Node8</title>
+<g id="a_edge12_Node000001_Node000008"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M606.56,-197.63C665.2,-166.29 752.38,-108.18 707.38,-58.25 682.59,-30.75 446.99,-18.58 329.85,-14.2"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="605.28,-194.35 598.04,-202.09 608.53,-200.56 605.28,-194.35"/>
 </a>
 </g>
 </g>
 <!-- Node9 -->
 <g id="Node000009" class="node">
 <title>Node9</title>
-<g id="a_Node000009"><a xlink:href="../../d7/ddc/pmm_8c.html" target="_top" xlink:title="Physical memory manager.">
-<polygon fill="white" stroke="#666666" points="548.12,-87.62 428.62,-87.62 428.62,-65.38 548.12,-65.38 548.12,-87.62"/>
-<text xml:space="preserve" text-anchor="middle" x="488.38" y="-74.12" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/mm/pmm.c</text>
+<g id="a_Node000009"><a xlink:href="../../d2/daf/panic_8c.html" target="_top" xlink:title="Handler for kernel panics.">
+<polygon fill="white" stroke="#666666" points="698.12,-87.62 566.62,-87.62 566.62,-65.38 698.12,-65.38 698.12,-87.62"/>
+<text xml:space="preserve" text-anchor="middle" x="632.38" y="-74.12" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/kernel/panic.c</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node9 -->
-<g id="edge9_Node000003_Node000009" class="edge">
-<title>Node3&#45;&gt;Node9</title>
-<g id="a_edge9_Node000003_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M445.17,-122.29C456.62,-110.42 469.58,-96.99 478.29,-87.95"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="442.66,-119.86 438.23,-129.48 447.7,-124.72 442.66,-119.86"/>
+<!-- Node1&#45;&gt;Node9 -->
+<g id="edge13_Node000001_Node000009" class="edge">
+<title>Node1&#45;&gt;Node9</title>
+<g id="a_edge13_Node000001_Node000009"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M573.46,-192.91C589.81,-160.88 615.95,-109.67 627.08,-87.87"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="570.44,-191.12 569.01,-201.62 576.68,-194.3 570.44,-191.12"/>
+</a>
+</g>
+</g>
+<!-- Node12 -->
+<g id="Node000012" class="node">
+<title>Node12</title>
+<g id="a_Node000012"><a xlink:href="../../da/d15/vars_8c.html" target="_top" xlink:title="Kernel wide variables.">
+<polygon fill="white" stroke="#666666" points="881.88,-160.12 754.88,-160.12 754.88,-137.88 881.88,-137.88 881.88,-160.12"/>
+<text xml:space="preserve" text-anchor="middle" x="818.38" y="-146.62" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/kernel/vars.c</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node12 -->
+<g id="edge14_Node000001_Node000012" class="edge">
+<title>Node1&#45;&gt;Node12</title>
+<g id="a_edge14_Node000001_Node000012"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M620.15,-203.96C669.42,-190.54 737.38,-172.05 779.57,-160.56"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="619.5,-200.51 610.77,-206.51 621.34,-207.26 619.5,-200.51"/>
+</a>
+</g>
+</g>
+<!-- Node13 -->
+<g id="Node000013" class="node">
+<title>Node13</title>
+<g id="a_Node000013"><a xlink:href="../../db/d43/vmm_8c.html" target="_top" xlink:title="Virtual memory manager.">
+<polygon fill="white" stroke="#666666" points="1018.75,-160.12 900,-160.12 900,-137.88 1018.75,-137.88 1018.75,-160.12"/>
+<text xml:space="preserve" text-anchor="middle" x="959.38" y="-146.62" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/mm/vmm.c</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node13 -->
+<g id="edge15_Node000001_Node000013" class="edge">
+<title>Node1&#45;&gt;Node13</title>
+<g id="a_edge15_Node000001_Node000013"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M620.56,-212.36C687.4,-203.08 797.48,-186.65 891.38,-167.25 900.8,-165.3 910.88,-162.92 920.32,-160.54"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="620.33,-208.86 610.91,-213.69 621.29,-215.79 620.33,-208.86"/>
+</a>
+</g>
+</g>
+<!-- Node6 -->
+<g id="Node000006" class="node">
+<title>Node6</title>
+<g id="a_Node000006"><a xlink:href="../../de/d38/paging_8c.html" target="_top" xlink:title="Handles memory paging and translation.">
+<polygon fill="white" stroke="#666666" points="118.75,-94.75 0,-94.75 0,-58.25 118.75,-58.25 118.75,-94.75"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-81.25" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/arch/x86</text>
+<text xml:space="preserve" text-anchor="middle" x="59.38" y="-67" font-family="Helvetica,sans-Serif" font-size="10.00">_64/memory/paging.c</text>
 </a>
 </g>
 </g>
@@ -224,6 +180,88 @@
 <g id="edge5_Node000005_Node000006" class="edge">
 <title>Node5&#45;&gt;Node6</title>
 <g id="a_edge5_Node000005_Node000006"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M443.22,-130.53C303.91,-103.56 263.75,-119.65 127.38,-94.75 124.62,-94.25 121.81,-93.69 118.98,-93.11"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="442.33,-133.92 452.82,-132.43 443.69,-127.06 442.33,-133.92"/>
+</a>
+</g>
+</g>
+<!-- Node7 -->
+<g id="Node000007" class="node">
+<title>Node7</title>
+<g id="a_Node000007"><a xlink:href="../../dc/da7/assert_8h.html" target="_top" xlink:title="Runtime assertion.">
+<polygon fill="white" stroke="#666666" points="236,-94.75 136.75,-94.75 136.75,-58.25 236,-58.25 236,-94.75"/>
+<text xml:space="preserve" text-anchor="start" x="144.75" y="-81.25" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/include</text>
+<text xml:space="preserve" text-anchor="middle" x="186.38" y="-67" font-family="Helvetica,sans-Serif" font-size="10.00">/kernel/assert.h</text>
+</a>
+</g>
+</g>
+<!-- Node5&#45;&gt;Node7 -->
+<g id="edge6_Node000005_Node000007" class="edge">
+<title>Node5&#45;&gt;Node7</title>
+<g id="a_edge6_Node000005_Node000007"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M443.22,-130.38C357.67,-110.63 332.88,-113.45 250.38,-94.75 245.77,-93.71 241,-92.56 236.24,-91.36"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="442.25,-133.74 452.78,-132.62 443.85,-126.93 442.25,-133.74"/>
+</a>
+</g>
+</g>
+<!-- Node5&#45;&gt;Node8 -->
+<g id="edge8_Node000005_Node000008" class="edge">
+<title>Node5&#45;&gt;Node8</title>
+<g id="a_edge8_Node000005_Node000008"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M443.48,-130.61C370.33,-115.42 333.27,-144.28 283.38,-94.75 263.84,-75.36 262.71,-40.21 263.51,-22.67"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="442.54,-133.98 453.07,-132.84 444.13,-127.16 442.54,-133.98"/>
+</a>
+</g>
+</g>
+<!-- Node5&#45;&gt;Node9 -->
+<g id="edge9_Node000005_Node000009" class="edge">
+<title>Node5&#45;&gt;Node9</title>
+<g id="a_edge9_Node000005_Node000009"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M546.35,-124.88C568.86,-112.48 595.51,-97.8 613.12,-88.11"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="544.74,-121.77 537.67,-129.66 548.12,-127.9 544.74,-121.77"/>
+</a>
+</g>
+</g>
+<!-- Node10 -->
+<g id="Node000010" class="node">
+<title>Node10</title>
+<g id="a_Node000010"><a xlink:href="../../d2/d29/heap_8c.html" target="_top" xlink:title="Heap memory manager.">
+<polygon fill="white" stroke="#666666" points="410.75,-87.62 292,-87.62 292,-65.38 410.75,-65.38 410.75,-87.62"/>
+<text xml:space="preserve" text-anchor="middle" x="351.38" y="-74.12" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/mm/heap.c</text>
+</a>
+</g>
+</g>
+<!-- Node5&#45;&gt;Node10 -->
+<g id="edge10_Node000005_Node000010" class="edge">
+<title>Node5&#45;&gt;Node10</title>
+<g id="a_edge10_Node000005_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M456.01,-125.72C428.74,-113.15 395.91,-98.02 374.39,-88.11"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="454.24,-128.75 464.79,-129.76 457.17,-122.39 454.24,-128.75"/>
+</a>
+</g>
+</g>
+<!-- Node11 -->
+<g id="Node000011" class="node">
+<title>Node11</title>
+<g id="a_Node000011"><a xlink:href="../../d7/ddc/pmm_8c.html" target="_top" xlink:title="Physical memory manager.">
+<polygon fill="white" stroke="#666666" points="548.12,-87.62 428.62,-87.62 428.62,-65.38 548.12,-65.38 548.12,-87.62"/>
+<text xml:space="preserve" text-anchor="middle" x="488.38" y="-74.12" font-family="Helvetica,sans-Serif" font-size="10.00">kernel/src/mm/pmm.c</text>
+</a>
+</g>
+</g>
+<!-- Node5&#45;&gt;Node11 -->
+<g id="edge11_Node000005_Node000011" class="edge">
+<title>Node5&#45;&gt;Node11</title>
+<g id="a_edge11_Node000005_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M497.91,-119.5C495.38,-108.36 492.64,-96.29 490.75,-87.95"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="494.46,-120.12 500.08,-129.1 501.28,-118.57 494.46,-120.12"/>
+</a>
+</g>
+</g>
+<!-- Node7&#45;&gt;Node8 -->
+<g id="edge7_Node000007_Node000008" class="edge">
+<title>Node7&#45;&gt;Node8</title>
+<g id="a_edge7_Node000007_Node000008"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M216.94,-50.67C228.88,-40.97 241.92,-30.37 251.31,-22.74"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="214.83,-47.87 209.28,-56.89 219.25,-53.3 214.83,-47.87"/>
 </a>

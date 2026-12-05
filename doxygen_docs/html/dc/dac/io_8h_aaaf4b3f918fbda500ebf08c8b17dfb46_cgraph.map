@@ -1,5 +1,7 @@
 <map id="io_wait" name="io_wait">
-<area shape="rect" id="Node000001" title="Write 0 to unused port 0x80 to perform a short pause." alt="" coords="5,5,74,33"/>
-<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="122,5,172,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,17,109,19,103,20,74,22"/>
+<area shape="rect" id="Node000001" title="Write 0 to unused port 0x80 to perform a short pause." alt="" coords="5,29,69,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="17,29,15,20,17,11,25,5,37,3,50,5,58,14,53,14,48,10,37,8,27,10,22,14,20,20,23,29"/>
+<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="117,29,167,59"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="69,42,103,44,98,45,69,47"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="122,28,120,20,122,11,130,5,142,3,155,5,163,15,158,14,152,10,142,8,132,10,126,14,125,20,127,30"/>
 </map>

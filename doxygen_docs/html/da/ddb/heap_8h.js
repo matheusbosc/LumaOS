@@ -1,7 +1,6 @@
 var heap_8h =
 [
     [ "heap_block", "d4/db9/structheap__block.html", "d4/db9/structheap__block" ],
-    [ "heap_test_info", "d7/d30/structheap__test__info.html", null ],
     [ "coalesce", "da/ddb/heap_8h.html#aa55dd99343c2d9046a7449f8a17e416b", null ],
     [ "heap_dump", "da/ddb/heap_8h.html#ab342bc87e576901dc14924fd196c3f0f", null ],
     [ "heap_grow", "da/ddb/heap_8h.html#adc1ee154cd8300e4633c60de0374e4a2", null ],

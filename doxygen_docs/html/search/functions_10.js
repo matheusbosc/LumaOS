@@ -12,6 +12,6 @@ var searchData=
   ['test_5fpf_5fread_5ffault_9',['test_pf_read_fault',['../dc/d20/tests_8h.html#a3a3e9e90d20cd827182567527f8449a7',1,'test_pf_read_fault(void):&#160;tests.c'],['../d5/d7f/tests_8c.html#a3a3e9e90d20cd827182567527f8449a7',1,'test_pf_read_fault(void):&#160;tests.c']]],
   ['test_5fpf_5fwrite_5ffault_10',['test_pf_write_fault',['../dc/d20/tests_8h.html#a08d2625410f061e17a5e42f2677ab8df',1,'test_pf_write_fault(void):&#160;tests.c'],['../d5/d7f/tests_8c.html#a08d2625410f061e17a5e42f2677ab8df',1,'test_pf_write_fault(void):&#160;tests.c']]],
   ['test_5fstrlen_11',['test_strlen',['../dc/d20/tests_8h.html#a5df1c613dae176b8b4a87b6d250b0fa8',1,'test_strlen(const char *str, uint8_t expected_value):&#160;tests.c'],['../d5/d7f/tests_8c.html#a5df1c613dae176b8b4a87b6d250b0fa8',1,'test_strlen(const char *str, uint8_t expected_value):&#160;tests.c']]],
-  ['timer_5firq_12',['timer_irq',['../d6/dbf/pit_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c',1,'pit.c']]],
+  ['timer_5firq_12',['timer_irq',['../d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c',1,'timer_irq(struct interrupt_frame *frame):&#160;apic.c'],['../d6/dbf/pit_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c',1,'timer_irq(struct interrupt_frame *frame):&#160;pit.c']]],
   ['translate_13',['translate',['../de/d38/paging_8c.html#a099f071d3fa1cbc0a9defec13a73107e',1,'translate(uint64_t virtual_address):&#160;paging.c'],['../d4/df4/paging_8h.html#a099f071d3fa1cbc0a9defec13a73107e',1,'translate(uint64_t virtual_address):&#160;paging.c']]]
 ];

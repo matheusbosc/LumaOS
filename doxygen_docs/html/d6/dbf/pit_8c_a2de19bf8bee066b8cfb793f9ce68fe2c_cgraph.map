@@ -1,4 +1,6 @@
 <map id="timer_irq" name="timer_irq">
 <area shape="rect" id="Node000001" title="Handles the timer." alt="" coords="5,29,83,59"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="29,29,28,12,34,5,44,3,54,6,60,14,55,14,51,10,44,8,37,10,33,14,34,29"/>
+<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c" title="Handles the timer." alt="" coords="131,29,208,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,42,117,44,112,45,83,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="146,28,143,20,146,11,155,5,169,3,185,5,194,15,189,14,182,10,169,8,157,10,150,14,149,20,151,30"/>
 </map>
