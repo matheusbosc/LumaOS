@@ -1,113 +1,3 @@
 [2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;056;240t[2J[001;001H[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;042;160t[2J[001;001HBdsDxe: loading Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1,0x1)/Ata(Secondary,Master,0x0)
 BdsDxe: starting Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1,0x1)/Ata(Secondary,Master,0x0)
-[001;001H[001;001H[INFO]  Limine Request Section.................[INFO]  Initializing Serial Output.............PASS
-[INFO]  Initializing Console...................PASS
-[INFO]  BOOTLOADER INFO:
-[INFO]  Name: Limine
-[INFO]  Version: 11.4.1
-[INFO]  Initializing GDT & IST.................PASS
-[INFO]  Getting Base Memory Data...............PASS
-[INFO]  Initializing Physical Memory Manager...PASS
-[INFO]  Initializing Virtual Memory Manager...PASS
-[INFO]  Initializing Heap Memory Manager...PASS
-[INFO]  Initializing IRQ and PIC Handlers......LVT_LINT0: 0b10000011100000000
-PASS
-[INFO]  LumaOS Initialization Complete!
-Press any key to continue...Uptime 0s  0sUptime 1s  1s
-
-
-
-
-asfUptime 2s  2s
-asd
-f
-asdf
-asd
-f
-asd
-f
-Uptime 3s  3sasf
-
-df
-
-sad
-f
-asdf
-
-asdfUptime 4s  4s
-as
-df
-
-asdf
-
-asdf
-
-asdf
-Uptime 5s  5sas
-df
-
-sad
-f
-asd
-Uptime 5s  5sfa
-Uptime 5s  5ss
-Uptime 5s  5sf
-Uptime 5s  5sasd
-Uptime 5s  5sUptime 6s  6sf
-Uptime 6s  6sas
-Uptime 6s  6sf
-Uptime 6s  6sasd
-Uptime 6s  6sf
-Uptime 6s  6sas
-Uptime 6s  6sf
-Uptime 6s  6ss
-Uptime 6s  6sfUptime 7s  7s
-Uptime 7s  7sasd
-Uptime 7s  7sfas
-Uptime 7s  7sf
-Uptime 7s  7sas
-Uptime 7s  7sdf
-Uptime 7s  7sas
-Uptime 7s  7sf
-Uptime 7s  7sasfUptime 8s  8s
-Uptime 8s  8sa
-Uptime 8s  8ssf
-Uptime 8s  8sas
-Uptime 8s  8sf
-Uptime 8s  8sasd
-Uptime 8s  8sf
-Uptime 8s  8sasf
-Uptime 8s  8sasUptime 9s  9s
-Uptime 9s  9sf
-Uptime 9s  9sas
-Uptime 9s  9sdf
-Uptime 9s  9sas
-Uptime 9s  9sf
-Uptime 9s  9sas
-Uptime 9s  9sdf
-Uptime 9s  9sasd
-Uptime 9s  9sf
-Uptime 10s  9sUptime 10s  10s
-Uptime 10s  10sasdUptime 10s  10sUptime 11s  11sUptime 11s  11sUptime 11s  11sUptime 12s  12sasdf
-asd
-fasdf
-Uptime 13s  13sasd
-f
-s
-f
-as
-f
-asd
-f
-Uptime 14s  14sUptime 14s  14sUptime 15s  15sHelloUptime 16s  16s , wUptime 17s  17sorld Uptime 18s  18s!~  Uptime 19s  19s
-Uptime 20s  20s
-aUptime 21s  21s
-aUptime 22s  22sUptime 23s  23sUptime 24s  24sUptime 25s  25sUptime 26s  26sUptime 27s  27sif Uptime 28s  28s{Uptime 29s  29s
-	Uptime 30s  30sUptime 31s  31sAUptime 32s  32sUptime 33s  33sUptime 34s  34skprinUptime 35s  35stf(Uptime 36s  36s)Uptime 37s  37s"Uptime 38s  38sUptime 39s  39s"HellUptime 40s  40so, worldUptime 41s  41s!Uptime 42s  42s"Uptime 43s  43s)Uptime 44s  44sUptime 45s  45s;
-Uptime 46s  46s}Uptime 47s  47s
-
-Uptime 48s  48sUptime 49s  49sUptime 50s  50saUptime 51s  51s
-Uptime 52s  52saUptime 53s  53saUptime 54s  54sUptime 55s  55sUptime 56s  56saUptime 57s  57s
-Uptime 58s  58saUptime 59s  59saUptime 60s  60s
-Uptime 61s  61s
-Uptime 62s  62saUptime 63s  63sUptime 64s  64sUptime 65s  65sUptime 66s  66sUptime 67s  67sUptime 68s  68s
+[001;001H[001;001H

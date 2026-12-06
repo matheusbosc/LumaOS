@@ -1,0 +1,7 @@
+<map id="kernel/src/include/mm/mmio.h" name="kernel/src/include/mm/mmio.h">
+<area shape="rect" id="Node000001" title="Memory&#45;mapped I/O (MMIO) management for the kernel." alt="" coords="20,5,152,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,74,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,53,57,90,52,87,71,56"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="98,102,170,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="101,52,121,88,116,88,98,57"/>
+</map>

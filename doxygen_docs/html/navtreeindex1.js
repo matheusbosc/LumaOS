@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"d7/ddc/pmm_8c.html#aca11b19941b4f57ae698ca69d660f0d7":[6,0,0,0,5,2,4],
 "d7/ddc/pmm_8c.html#af7ee6e16fe2e5c000d6f79802cc01274":[6,0,0,0,5,2,0],
 "d7/ddc/pmm_8c.html#afe9be6f81032dcdcb60fefd275c2c766":[6,0,0,0,5,2,3],
 "d7/ddc/pmm_8c_source.html":[6,0,0,0,5,2],
@@ -118,6 +119,7 @@ var NAVTREEINDEX1 =
 "db/d43/vmm_8c.html#afbc53a687bf06f6d8091efea269ef75a":[6,0,0,0,5,3,3],
 "db/d43/vmm_8c_source.html":[6,0,0,0,5,3],
 "db/d62/bootloader.html":[1,0],
+"db/da4/task_8h.html":[6,0,0,0,2,2,5],
 "db/da4/task_8h_source.html":[6,0,0,0,2,2,5],
 "db/da9/hexdump_8c.html":[6,0,0,0,3,0],
 "db/da9/hexdump_8c.html#a989630de6f404ac81716bd59035c7842":[6,0,0,0,3,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX1 =
 "dir_5b3aa51974e4a4b79bde998cacaa7abf.html":[6,0,0,0,5],
 "dir_5cff5c2fb8d3e6aedb673125b303b382.html":[6,0,0,0,2,4],
 "dir_61787e3d0e900058fede9b6b7a859ccf.html":[6,0,0,0,3],
-"dir_6d2106ec1a769af913c72c36be0ef682.html":[6,0,0,0,2,1],
-"dir_79cdf04718782f286da113044bf76c98.html":[6,0,0,0,1],
-"dir_89e6a7079fe3c33d1d5a968bcb71e26a.html":[6,0,0,0,2,0,0]
+"dir_6d2106ec1a769af913c72c36be0ef682.html":[6,0,0,0,2,1]
 };

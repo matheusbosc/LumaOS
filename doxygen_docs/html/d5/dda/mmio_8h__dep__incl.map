@@ -1,0 +1,7 @@
+<map id="kernel/src/include/mm/mmio.h" name="kernel/src/include/mm/mmio.h">
+<area shape="rect" id="Node000001" title="Memory&#45;mapped I/O (MMIO) management for the kernel." alt="" coords="104,5,236,54"/>
+<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html" title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer." alt="" coords="5,102,156,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,64,105,103,101,99,135,67"/>
+<area shape="rect" id="Node000003" href="$d3/d7f/mmio_8c.html" title="Memory&#45;mapped I/O (MMIO) management for the kernel." alt="" coords="179,112,342,141"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,63,250,111,244,111,202,68"/>
+</map>

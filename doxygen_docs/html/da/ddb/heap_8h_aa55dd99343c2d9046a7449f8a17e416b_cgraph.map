@@ -1,0 +1,4 @@
+<map id="coalesce" name="coalesce">
+<area shape="rect" id="Node000001" title="Coalesces adjacent free blocks into a single block." alt="" coords="5,29,79,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="27,29,27,12,33,5,42,3,52,6,58,14,52,14,49,10,42,8,36,10,32,14,33,29"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="kernel/src/include/arch/x86_64/cpuid.h" name="kernel/src/include/arch/x86_64/cpuid.h">
+<area shape="rect" id="Node000001" title="CPUID instruction for the kernel." alt="" coords="5,5,158,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="47,102,116,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,52,84,87,79,85,80,57"/>
+</map>

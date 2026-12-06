@@ -1,8 +1,13 @@
-//
-// Created by matheus on 2026-12-05.
-//
+/**
+ * @file task.h
+ * @brief Thread management and scheduling for the kernel
+ *
+ * @author Matheus Boscariol
+ * @since 05/12/2026
+ * @copyright (c) 2026 Matheus Boscariol. Licensed under GNU AGPL-3.0.
+ */
 
-#ifndef OS_DEV_TASK_H
-#define OS_DEV_TASK_H
+#ifndef KERNEL_TASK_H
+#define KERNEL_TASK_H
 
 #endif //OS_DEV_TASK_H
