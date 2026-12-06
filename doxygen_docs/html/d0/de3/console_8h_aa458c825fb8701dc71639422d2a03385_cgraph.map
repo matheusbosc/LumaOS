@@ -1,7 +1,7 @@
 <map id="console_clear" name="console_clear">
 <area shape="rect" id="Node000001" title="Clears the console (fills with bg color)." alt="" coords="5,29,110,59"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="32,29,28,20,31,11,42,5,58,3,75,5,85,14,80,14,73,10,57,8,43,10,36,14,33,20,37,29"/>
-<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="158,29,242,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="34,29,31,20,34,11,43,5,58,3,73,5,82,14,77,14,71,10,57,8,45,10,38,14,37,20,40,29"/>
+<area shape="rect" id="Node000002" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="158,29,209,59"/>
 <area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="110,42,145,44,140,44,110,47"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="174,28,170,20,174,11,184,5,200,3,217,5,227,15,222,14,215,10,200,8,186,10,178,14,176,20,179,30"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="160,28,157,20,160,11,169,5,183,3,199,5,208,15,203,14,197,10,183,8,171,10,164,14,162,20,165,30"/>
 </map>

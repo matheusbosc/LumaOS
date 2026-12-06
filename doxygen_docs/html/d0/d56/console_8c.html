@@ -180,6 +180,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a694561e6566ecd06867591e5523a3329"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the status of the console (initialized or uninitialized).  <br /></td></tr>
 <tr class="memitem:a594f1f31ef96bcf4e7e3494fa5ab02f6" id="r_a594f1f31ef96bcf4e7e3494fa5ab02f6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a594f1f31ef96bcf4e7e3494fa5ab02f6">scroll_up</a> (void)</td></tr>
 <tr class="memdesc:a594f1f31ef96bcf4e7e3494fa5ab02f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scrolls the whole console up.  <br /></td></tr>
+<tr class="memitem:aa458c825fb8701dc71639422d2a03385" id="r_aa458c825fb8701dc71639422d2a03385"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa458c825fb8701dc71639422d2a03385">console_clear</a> (void)</td></tr>
+<tr class="memdesc:aa458c825fb8701dc71639422d2a03385"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the console (fills with bg color).  <br /></td></tr>
 <tr class="memitem:acadd2a5d99d952e55a4580dbc8f8739d" id="r_acadd2a5d99d952e55a4580dbc8f8739d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acadd2a5d99d952e55a4580dbc8f8739d">console_init</a> (void)</td></tr>
 <tr class="memdesc:acadd2a5d99d952e55a4580dbc8f8739d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the console struct and fills all the properties.  <br /></td></tr>
 <tr class="memitem:a2161ea6995542b14e950c40e1209c9a7" id="r_a2161ea6995542b14e950c40e1209c9a7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2161ea6995542b14e950c40e1209c9a7">set_bg_color</a> (struct <a class="el" href="../../df/d80/structrgb.html">rgb</a> color)</td></tr>
@@ -196,14 +198,13 @@ Functions</h2></td></tr>
 <tr class="memdesc:aa7bad8b4f3e82244e2018351c8210fb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the default fg colour.  <br /></td></tr>
 <tr class="memitem:afd4e0293e3ce864fc90251b8200bd8ce" id="r_afd4e0293e3ce864fc90251b8200bd8ce"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afd4e0293e3ce864fc90251b8200bd8ce">draw_char</a> (const char c, const uint8_t col, const uint8_t row)</td></tr>
 <tr class="memdesc:afd4e0293e3ce864fc90251b8200bd8ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws a character to the console.  <br /></td></tr>
+<tr class="memitem:ae66804e0c5b2f977aedf5a5d84488844" id="r_ae66804e0c5b2f977aedf5a5d84488844"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae66804e0c5b2f977aedf5a5d84488844">draw_pixel</a> (struct <a class="el" href="../../de/d6b/structlimine__framebuffer.html">limine_framebuffer</a> *fb, uint64_t x, uint64_t y, struct <a class="el" href="../../df/d80/structrgb.html">rgb</a> color)</td></tr>
 <tr class="memitem:a00638552597f10994dcb3cad7c1ae943" id="r_a00638552597f10994dcb3cad7c1ae943"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a00638552597f10994dcb3cad7c1ae943">fill32</a> (uint32_t *dest, uint32_t value, size_t count)</td></tr>
 <tr class="memdesc:a00638552597f10994dcb3cad7c1ae943"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills 32 bytes count times starting at dest with value.  <br /></td></tr>
 <tr class="memitem:a2cc63b35773608752e7c1185616acddd" id="r_a2cc63b35773608752e7c1185616acddd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2cc63b35773608752e7c1185616acddd">console_putc</a> (char c)</td></tr>
 <tr class="memdesc:a2cc63b35773608752e7c1185616acddd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Arranges the cursor and prints characters.  <br /></td></tr>
 <tr class="memitem:a69a449860e077526c59e7159cdc3bd4c" id="r_a69a449860e077526c59e7159cdc3bd4c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a69a449860e077526c59e7159cdc3bd4c">console_puts</a> (char *str)</td></tr>
 <tr class="memdesc:a69a449860e077526c59e7159cdc3bd4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints a non-formatted string.  <br /></td></tr>
-<tr class="memitem:aa458c825fb8701dc71639422d2a03385" id="r_aa458c825fb8701dc71639422d2a03385"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa458c825fb8701dc71639422d2a03385">console_clear</a> (void)</td></tr>
-<tr class="memdesc:aa458c825fb8701dc71639422d2a03385"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the console (fills with bg color).  <br /></td></tr>
 <tr class="memitem:ab0d493fb2edb3a73b47fb1f01d1562b4" id="r_ab0d493fb2edb3a73b47fb1f01d1562b4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab0d493fb2edb3a73b47fb1f01d1562b4">console_print_int</a> (uint64_t value)</td></tr>
 <tr class="memdesc:ab0d493fb2edb3a73b47fb1f01d1562b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints an int to the console.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -239,11 +240,11 @@ Variables</h2></td></tr>
 
 <p>Clears the console (fills with bg color). </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00235">235</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00068">68</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d0/d56/console_8c_aa458c825fb8701dc71639422d2a03385_cgraph.svg" width="248" height="64"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d0/d56/console_8c_aa458c825fb8701dc71639422d2a03385_cgraph.svg" width="215" height="64"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -265,7 +266,7 @@ Here is the call graph for this function:</div>
 
 <p>Initializes the console struct and fills all the properties. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00068">68</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00100">100</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -298,7 +299,7 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000002">Deprecated</a></b></dt><dd>Use <a class="el" href="../../da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d" title="Wrapper for a standard print.">kprintf()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00246">246</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00286">286</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -330,7 +331,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00178">178</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00227">227</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -363,7 +364,7 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000001">Deprecated</a></b></dt><dd>Use <a class="el" href="../../da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d" title="Wrapper for a standard print.">kprintf()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00219">219</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00268">268</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -406,12 +407,53 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00111">111</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00143">143</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d0/d56/console_8c_afd4e0293e3ce864fc90251b8200bd8ce_cgraph.svg" width="95" height="64"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
+
+</div>
+</div>
+<a id="ae66804e0c5b2f977aedf5a5d84488844" name="ae66804e0c5b2f977aedf5a5d84488844"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66804e0c5b2f977aedf5a5d84488844">&#9670;&#160;</a></span>draw_pixel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void draw_pixel </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="../../de/d6b/structlimine__framebuffer.html">limine_framebuffer</a> *</td>          <td class="paramname"><span class="paramname"><em>fb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="../../df/d80/structrgb.html">rgb</a></td>          <td class="paramname"><span class="paramname"><em>color</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00204">204</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 
 </div>
 </div>
@@ -449,7 +491,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00172">172</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00221">221</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -476,7 +518,7 @@ Here is the call graph for this function:</div>
 <p>Gets the current bg colour. </p>
 <dl class="section return"><dt>Returns</dt><dd>The current bg colour </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00105">105</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00137">137</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -530,7 +572,7 @@ Here is the call graph for this function:</div>
 <p>Gets the default bg colour. </p>
 <dl class="section return"><dt>Returns</dt><dd>The default bg colour </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00108">108</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00140">140</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -557,7 +599,7 @@ Here is the call graph for this function:</div>
 <p>Gets the default fg colour. </p>
 <dl class="section return"><dt>Returns</dt><dd>The default fg colour </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00109">109</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00141">141</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -584,7 +626,7 @@ Here is the call graph for this function:</div>
 <p>Gets the current fg colour. </p>
 <dl class="section return"><dt>Returns</dt><dd>The current fg colour </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00106">106</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00138">138</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -642,7 +684,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00102">102</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00134">134</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -674,7 +716,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00103">103</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d56/console_8c_source.html#l00135">135</a> of file <a class="el" href="../../d0/d56/console_8c_source.html">console.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

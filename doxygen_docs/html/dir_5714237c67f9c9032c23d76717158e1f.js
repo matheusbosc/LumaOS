@@ -5,6 +5,7 @@ var dir_5714237c67f9c9032c23d76717158e1f =
     [ "kprintf.h", "da/d28/kprintf_8h.html", "da/d28/kprintf_8h" ],
     [ "log.h", "d7/d7f/log_8h.html", "d7/d7f/log_8h" ],
     [ "panic.h", "df/d1f/panic_8h.html", "df/d1f/panic_8h" ],
+    [ "task.h", "db/da4/task_8h_source.html", null ],
     [ "tests.h", "dc/d20/tests_8h.html", "dc/d20/tests_8h" ],
     [ "tools.h", "d5/da5/tools_8h.html", "d5/da5/tools_8h" ],
     [ "vars.h", "d5/d71/vars_8h.html", "d5/d71/vars_8h" ]

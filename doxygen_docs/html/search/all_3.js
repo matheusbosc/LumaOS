@@ -20,7 +20,8 @@ var searchData=
   ['console_5fputs_17',['console_puts',['../d0/d56/console_8c.html#a69a449860e077526c59e7159cdc3bd4c',1,'console_puts(char *str):&#160;console.c'],['../d0/de3/console_8h.html#a69a449860e077526c59e7159cdc3bd4c',1,'console_puts(char *str):&#160;console.c']]],
   ['contents_18',['Contents',['../index.html#autotoc_md12',1,'']]],
   ['contributing_19',['Contributing',['../index.html#autotoc_md39',1,'']]],
-  ['cpuid_2ec_20',['cpuid.c',['../d8/d8d/cpuid_8c.html',1,'']]],
-  ['cpuid_2eh_21',['cpuid.h',['../da/ddd/cpuid_8h.html',1,'']]],
-  ['cursor_5frow_22',['cursor_row',['../df/d87/structconsole.html#aef94717277dae25eb2c95df6a371a37f',1,'console']]]
+  ['cpuid_20',['cpuid',['../da/ddd/cpuid_8h.html#ae4d8799a4b9414f2953fd01f87c79944',1,'cpuid.h']]],
+  ['cpuid_2ec_21',['cpuid.c',['../d8/d8d/cpuid_8c.html',1,'']]],
+  ['cpuid_2eh_22',['cpuid.h',['../da/ddd/cpuid_8h.html',1,'']]],
+  ['cursor_5frow_23',['cursor_row',['../df/d87/structconsole.html#aef94717277dae25eb2c95df6a371a37f',1,'console']]]
 ];

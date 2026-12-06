@@ -65,6 +65,38 @@ void scroll_up(void) {
     }
 }
 
+void console_clear(void) {
+    uint8_t height;  // Hold character height
+    uint8_t width = 8;  // Hold character width
+
+    // Get character height and width based on font header
+    if (font_type == FONT_PSF1) {
+        height = main_console.font_psf1_info.charsize;
+    } else {
+        height = main_console.font_psf2_info.height;
+        width = main_console.font_psf2_info.width;
+    }
+
+    uint32_t pixel = ((uint32_t)main_console.bg_color.r   << main_console.fb->red_mask_shift) |
+                     ((uint32_t)main_console.bg_color.g << main_console.fb->green_mask_shift) |
+                     ((uint32_t)main_console.bg_color.b  << main_console.fb->blue_mask_shift);
+
+    size_t pixel_count = height * width * main_console.cols * main_console.rows;
+
+    uint32_t *pixel_addr = main_console.fb->address;
+
+    for (size_t y = 0; y < height * main_console.rows; y++) {
+        uint32_t *dest = (uint32_t *)(
+            (uint8_t *)pixel_addr + y * main_console.fb->pitch
+        );
+
+        fill32(dest, pixel, width * main_console.cols);
+    }
+
+    main_console.cursor_col = 0;
+    main_console.cursor_row = 0;
+}
+
 void console_init(void) {  // Initialize all the values in the main console
     if (console_enabled) return;
 
@@ -169,6 +201,23 @@ void draw_char(const char c, const uint8_t col, const uint8_t row) {
     
 }
 
+static void draw_pixel(struct limine_framebuffer *fb, uint64_t x, uint64_t y, struct rgb color) {
+    if (x >= fb->width || y >= fb->height) { // Return if its outside the bounds of the screen
+        return;
+    }
+
+    uint32_t *pixel_addr = (uint32_t *)(  // Get the address of the pixel
+        (uint8_t *)fb->address + (y * fb->pitch) + (x * 4)
+    );
+
+    uint32_t pixel =  // Store the pixel as one int
+        ((uint32_t)color.r   << fb->red_mask_shift) |
+        ((uint32_t)color.g << fb->green_mask_shift) |
+        ((uint32_t)color.b << fb->blue_mask_shift);
+
+    *pixel_addr = pixel; // Set the value at the pixel address to the pixel int
+}
+
 void fill32(uint32_t *dest, uint32_t value, size_t count) {
     for (size_t i = 0; i < count; i++) {
         dest[i] = value;
@@ -232,16 +281,7 @@ void console_puts(char* str) {
     }
 }
 
-void console_clear(void) {
-    for (int r = 0; r < main_console.rows; r++) {
-        for (int c = 0; c < main_console.cols; c++) {
-            draw_char(' ', c, r);  // Display a blank character at each column and row
-        }
-    }
 
-    main_console.cursor_col = 0;
-    main_console.cursor_row = 0;
-}
 
 void console_print_int(uint64_t value) {
     uint64_t next = value;  // Holds the next value to calculate

@@ -203,13 +203,9 @@ Kernel Command-Line Arguments</h3>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><a class="el" href="../../d7/d7f/log_8h.html#ac91d55174d383848b976a34de843748e" title="The logging levels for the log utility.">log_level</a>  </td><td class="markdownTableBodyNone">What logging level the kernel will display. Accepts either an integer or string.  </td><td class="markdownTableBodyNone">0/error, 1/warn, 2/info, 3/debug  </td><td class="markdownTableBodyNone">2/info  </td></tr>
 <tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">int.use_apic  </td><td class="markdownTableBodyNone">Enable the APIC or continue with the legacy PIC  </td><td class="markdownTableBodyNone">true, false  </td><td class="markdownTableBodyNone">true  </td></tr>
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">debug  </td><td class="markdownTableBodyNone">Should the kernel display debug statements. All the following arguments require the debug tag to be <span class="tt">true</span>  </td><td class="markdownTableBodyNone">true, false  </td><td class="markdownTableBodyNone">false  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">mem.oom_test_1  </td><td class="markdownTableBodyNone">Test the physical memory manager out of memory handler (test v1). If <span class="tt">true</span>, boot ends early and cannot continue. <b>REQUIRES DEBUG</b>  </td><td class="markdownTableBodyNone">true, false  </td><td class="markdownTableBodyNone">false  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">mem.oom_test_2  </td><td class="markdownTableBodyNone">Test the physical memory manager out of memory handler (test v2). If <span class="tt">true</span>, boot ends early and cannot continue. <b>REQUIRES DEBUG</b>  </td><td class="markdownTableBodyNone">true, false  </td><td class="markdownTableBodyNone">false  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">mem.double_free_test  </td><td class="markdownTableBodyNone">Test the physical memory manager double free handler. If <span class="tt">true</span>, boot ends early and cannot continue. <b>REQUIRES DEBUG</b>  </td><td class="markdownTableBodyNone">true, false  </td><td class="markdownTableBodyNone">false  </td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
 Build and Boot Integration</h2>

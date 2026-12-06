@@ -66,6 +66,7 @@ bool kbd_decode(uint8_t raw, struct key_event *ev);
 
 /**
  * Waits for a key to be pressed and returns the character
+ * @return The next raw keyboard byte from the buffer
  */
 int kbd_getchar(void);
 

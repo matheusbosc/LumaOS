@@ -9,6 +9,7 @@ var console_8h =
     [ "console_putc", "d0/de3/console_8h.html#a2cc63b35773608752e7c1185616acddd", null ],
     [ "console_puts", "d0/de3/console_8h.html#a69a449860e077526c59e7159cdc3bd4c", null ],
     [ "draw_char", "d0/de3/console_8h.html#a3d2c2377f9fb902ecaf7641fd915a3b6", null ],
+    [ "draw_pixel", "d0/de3/console_8h.html#ae66804e0c5b2f977aedf5a5d84488844", null ],
     [ "fill32", "d0/de3/console_8h.html#a00638552597f10994dcb3cad7c1ae943", null ],
     [ "get_bg_color", "d0/de3/console_8h.html#a9f490660e540be2b858afa272c321178", null ],
     [ "get_console_status", "d0/de3/console_8h.html#a694561e6566ecd06867591e5523a3329", null ],

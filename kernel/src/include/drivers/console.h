@@ -97,6 +97,15 @@ void console_clear(void);
 void draw_char(char c, uint8_t col, uint8_t row);
 
 /**
+ * Draws a pixel to the screen
+ * @param fb Reference to the framebuffer
+ * @param x The x pixel coordinate starting at 0
+ * @param y The y pixel coordinate starting at 0
+ * @param color The color of the pixel
+ */
+static void draw_pixel(struct limine_framebuffer *fb, uint64_t x, uint64_t y, struct rgb color);
+
+/**
  * Arranges the cursor and prints characters
  * @param c The character to put
  */
