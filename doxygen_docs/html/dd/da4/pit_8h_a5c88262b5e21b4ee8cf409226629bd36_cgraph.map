@@ -1,12 +1,17 @@
 <map id="pit_init" name="pit_init">
-<area shape="rect" id="Node000001" title="Initialize the PIT timer." alt="" coords="5,81,72,109"/>
-<area shape="rect" id="Node000002" href="$dd/de7/irq_8c.html#ad3fe635e60f95aa1427d16f7d2b8d113" title="Registers a handler function for the specified IRQ number." alt="" coords="133,5,228,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,79,118,49,141,39,137,42,121,54,67,83"/>
-<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="290,81,340,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="72,93,275,93,274,98,72,98"/>
-<area shape="rect" id="Node000004" href="$da/dde/pic_8c.html#affbfc21db07210f4036fa3b8c5e67b32" title="Unmasks (Enables) a line." alt="" coords="120,107,242,134"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="72,98,107,106,102,108,73,104"/>
-<area shape="rect" id="Node000005" href="$d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c" title="Handles the timer." alt="" coords="141,159,221,186"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="61,107,121,144,134,152,129,152,118,148,60,112"/>
-<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="242,106,278,102,272,103,243,111"/>
+<area shape="rect" id="Node000001" title="Initialize the PIT timer." alt="" coords="5,120,68,150"/>
+<area shape="poly" id="edge8_Node000001_Node000001" title=" " alt="" coords="12,120,8,111,12,102,21,96,37,93,53,96,63,104,58,106,51,101,36,99,23,101,16,105,14,111,17,119"/>
+<area shape="rect" id="Node000002" href="$dd/de7/irq_8c.html#ad3fe635e60f95aa1427d16f7d2b8d113" title="Registers a handler function for the specified IRQ number." alt="" coords="126,29,218,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="55,118,114,75,133,66,129,69,117,80,59,122"/>
+<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="276,120,326,150"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="67,126,115,119,172,116,228,119,263,125,258,127,228,124,172,121,116,124,69,131"/>
+<area shape="rect" id="Node000004" href="$da/dde/pic_8c.html#affbfc21db07210f4036fa3b8c5e67b32" title="Unmasks (Enables) a line." alt="" coords="116,157,228,187"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="67,141,103,151,99,154,68,146"/>
+<area shape="rect" id="Node000005" href="$d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c" title="Handles the timer." alt="" coords="133,235,210,264"/>
+<area shape="poly" id="edge9_Node000001_Node000005" title=" " alt="" coords="57,148,144,223,139,226,55,153"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="148,29,145,20,148,11,157,5,172,3,188,5,197,14,192,14,185,10,172,8,159,10,152,14,150,20,153,29"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="278,119,274,111,277,102,287,96,301,93,317,96,326,105,321,105,315,101,301,99,288,101,282,105,280,111,283,121"/>
+<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="225,154,263,145,259,147,226,159"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="148,156,145,148,148,139,157,133,172,131,188,133,197,142,192,142,185,138,172,136,159,138,152,142,150,148,153,158"/>
+<area shape="poly" id="edge10_Node000005_Node000005" title=" " alt="" coords="148,233,145,226,148,217,157,210,172,208,188,211,197,220,192,219,185,216,172,213,159,215,152,220,150,226,153,236"/>
 </map>

@@ -67,6 +67,7 @@ var annotated_dup =
     [ "psf1_header", "d4/d4f/structpsf1__header.html", null ],
     [ "psf2_header", "df/ded/structpsf2__header.html", null ],
     [ "rgb", "df/d80/structrgb.html", null ],
+    [ "task", "db/da2/structtask.html", null ],
     [ "vmm_region", "d8/db8/structvmm__region.html", "d8/db8/structvmm__region" ],
     [ "xoshiro256ss_t", "dd/db2/structxoshiro256ss__t.html", null ]
 ];

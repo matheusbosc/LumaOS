@@ -1,5 +1,7 @@
 <map id="lapic_send_eoi" name="lapic_send_eoi">
-<area shape="rect" id="Node000001" title="Sends an End of Interrupt (EOI) signal to the local APIC." alt="" coords="5,5,123,33"/>
-<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="171,5,263,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,17,158,19,153,19,123,22"/>
+<area shape="rect" id="Node000001" title="Sends an End of Interrupt (EOI) signal to the local APIC." alt="" coords="5,29,115,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="34,29,30,20,33,11,44,5,60,3,78,5,88,14,83,14,76,10,60,8,45,10,38,14,35,20,39,29"/>
+<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="163,29,249,59"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="115,42,150,44,144,44,115,47"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="180,28,176,20,179,11,190,5,206,3,223,5,234,15,229,14,221,10,206,8,191,10,183,14,181,20,184,30"/>
 </map>

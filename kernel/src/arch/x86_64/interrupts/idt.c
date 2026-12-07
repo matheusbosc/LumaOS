@@ -13,6 +13,7 @@
 #include <kernel/vars.h>
 #include <stdint.h>
 
+#include "kernel/task.h"
 #include "mm/vmm.h"
 
 /**
@@ -100,6 +101,8 @@ void exception_handler(struct interrupt_frame *frame) {
         _vector == 30) {
         kprintf("Error Code: %ld\n\n", _error_code);
     }
+
+    kprintf("Thread: %lu  %s\n", current->id, current->name);
 
     // Registers
     kprintf("RIP: %8lx  CS: %4lx  RFLAGS: %lb  RSP: %8lx  SS: %4lx\n\n", frame->rip, frame->cs, frame->rflags,

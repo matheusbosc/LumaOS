@@ -1,0 +1,11 @@
+<map id="kernel/src/include/kernel/task.h" name="kernel/src/include/kernel/task.h">
+<area shape="rect" id="Node000001" title="Thread management and scheduling for the kernel." alt="" coords="290,5,423,54"/>
+<area shape="rect" id="Node000002" href="$d5/d05/idt_8c.html" title="Initializes and holds the IDT for the kernel." alt="" coords="5,102,148,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,59,147,104,146,99,278,57"/>
+<area shape="rect" id="Node000003" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="171,112,344,141"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="323,64,274,113,271,109,319,66"/>
+<area shape="rect" id="Node000004" href="$d2/daf/panic_8c.html" title="Handler for kernel panics." alt="" coords="369,112,544,141"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="393,62,444,112,439,111,391,67"/>
+<area shape="rect" id="Node000005" href="$d3/d3f/task_8c.html" title="Thread management and scheduling for the kernel." alt="" coords="568,112,737,141"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="438,54,611,111,605,111,437,59"/>
+</map>

@@ -1,8 +1,11 @@
 <map id="pic_remap" name="pic_remap">
-<area shape="rect" id="Node000001" title="Initializes the PIC using ICWs and mask all lines." alt="" coords="5,31,95,58"/>
-<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#aaaf4b3f918fbda500ebf08c8b17dfb46" title="Write 0 to unused port 0x80 to perform a short pause." alt="" coords="143,5,211,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,33,130,28,125,30,96,38"/>
-<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="259,31,309,58"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="95,42,244,42,243,47,95,47"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="212,25,246,35,241,35,211,30"/>
+<area shape="rect" id="Node000001" title="Initializes the PIC using ICWs and mask all lines." alt="" coords="5,56,90,86"/>
+<area shape="poly" id="edge6_Node000001_Node000001" title=" " alt="" coords="25,56,22,47,25,38,34,32,48,29,62,32,71,41,66,41,60,37,47,35,36,37,29,41,27,47,30,56"/>
+<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#aaaf4b3f918fbda500ebf08c8b17dfb46" title="Write 0 to unused port 0x80 to perform a short pause." alt="" coords="138,29,201,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,59,125,54,120,55,91,64"/>
+<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="249,56,299,86"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="90,68,234,68,233,73,90,73"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="150,28,147,20,149,11,157,5,169,3,182,5,190,14,185,14,180,10,169,8,159,10,154,14,152,20,155,30"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="202,50,237,61,231,61,201,55"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="255,54,252,47,254,38,262,32,274,29,287,32,295,41,290,40,285,37,274,35,264,36,259,41,257,47,259,57"/>
 </map>

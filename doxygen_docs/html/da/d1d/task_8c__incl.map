@@ -1,0 +1,23 @@
+<map id="kernel/src/kernel/task.c" name="kernel/src/kernel/task.c">
+<area shape="rect" id="Node000001" title="Thread management and scheduling for the kernel." alt="" coords="200,5,368,35"/>
+<area shape="rect" id="Node000002" href="$db/da4/task_8h.html" title="Thread management and scheduling for the kernel." alt="" coords="5,161,109,190"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,37,177,57,128,85,97,116,74,149,70,146,93,112,125,81,174,52,228,34"/>
+<area shape="rect" id="Node000004" href="$d2/de7/irq_8h.html" title="IRQ Handler and utilities." alt="" coords="138,83,269,113"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="271,34,231,74,228,70,267,37"/>
+<area shape="rect" id="Node000006" href="$d7/d63/kstring_8h.html" title="Utilities for memory and string operations." alt="" coords="300,83,395,113"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="296,33,329,71,323,71,295,38"/>
+<area shape="rect" id="Node000009" href="$da/ddb/heap_8h.html" title="Heap memory manager." alt="" coords="432,83,525,113"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="320,33,430,76,425,78,320,38"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="215,238,283,268"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,188,202,231,198,234,93,194"/>
+<area shape="rect" id="Node000005" href="$d4/d35/idt_8h.html" title="Initializes and holds the IDT for the kernel." alt="" coords="133,161,264,190"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="204,111,203,146,198,144,201,115"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="209,189,234,226,228,225,207,193"/>
+<area shape="poly" id="edge9_Node000006_Node000003" title=" " alt="" coords="341,112,268,227,264,223,336,114"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="442,161,514,190"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="373,111,444,153,438,153,372,116"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="339,161,418,190"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="355,111,369,147,364,145,352,116"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="496,111,514,128,528,148,535,170,534,182,528,192,513,205,490,216,429,232,361,244,299,251,298,245,360,239,428,227,488,211,510,200,524,189,529,180,530,171,524,151,510,131,495,116"/>
+<area shape="poly" id="edge12_Node000009_Node000007" title=" " alt="" coords="480,111,481,146,476,143,477,115"/>
+</map>

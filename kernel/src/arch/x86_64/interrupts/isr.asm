@@ -1,10 +1,10 @@
 ;;
-; @file isr.asm
-; @brief Handler for the idt (the isr). Gets data ready for and calls the C exception handler
+; \file isr.asm
+; \brief Handler for the idt (the isr). Gets data ready for and calls the C exception handler
 ;
-; @author Matheus Boscariol
-; @since 18/11/2026
-; @copyright (c) 2026 Matheus Boscariol. Licensed under GNU AGPL-3.0.
+; \author Matheus Boscariol
+; \since 18/11/2026
+; \copyright (c) 2026 Matheus Boscariol. Licensed under GNU AGPL-3.0.
 ;;
 
 bits 64

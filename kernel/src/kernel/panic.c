@@ -11,6 +11,8 @@
 #include <kernel/kprintf.h>
 #include <kernel/panic.h>
 
+#include "kernel/task.h"
+
 /**
  * Halts the CPU
  */
@@ -61,6 +63,7 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
 
     set_bg_color(COLOR_BLUE_BRIGHT);
     kvprintf(txt, ap);  // 3. Print location and message
+    kprintf("\nThread: %lu  %s\n", current->id, current->name);
 
     // 4. Print control registers, and stack and frame pointers
 
@@ -82,7 +85,7 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
     asm volatile ("mov %%rsp, %0" : "=r"(stack_pointer));
 
     set_bg_color(COLOR_BLUE_BRIGHT);
-    kprintf("\n\nCR0: 0x%x\nCR2: 0x%x\nCR3: 0x%x\nCR4: 0x%x\n\nFP: %p\nSP: %p\n\n", cr0, cr2, cr3, cr4, rbp, (void *) stack_pointer);
+    kprintf("\nCR0: 0x%x\nCR2: 0x%x\nCR3: 0x%x\nCR4: 0x%x\n\nFP: %p\nSP: %p\n\n", cr0, cr2, cr3, cr4, rbp, (void *) stack_pointer);
 
     // 5. Backtrace
 

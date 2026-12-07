@@ -1,3 +1,109 @@
 [2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;056;240t[2J[001;001H[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;042;160t[2J[001;001HBdsDxe: loading Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1,0x1)/Ata(Secondary,Master,0x0)
 BdsDxe: starting Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1,0x1)/Ata(Secondary,Master,0x0)
-[001;001H[001;001H
+[001;001H[001;001H[INFO]  Limine Request Section.................[INFO]  Initializing Serial Output.............PASS
+[INFO]  Initializing Console...................PASS
+[INFO]  BOOTLOADER INFO:
+[INFO]  Name: Limine
+[INFO]  Version: 11.4.1
+[INFO]  Initializing GDT & IST.................PASS
+[INFO]  Getting Base Memory Data...............PASS
+[INFO]  Initializing Physical Memory Manager...PASS
+[INFO]  Initializing Virtual Memory Manager...PASS
+[INFO]  Initializing Heap Memory Manager...PASS
+[INFO]  Initializing IRQ and PIC Handlers......LVT_LINT0: 0b10000011100000000
+PASS
+[INFO]  ========= HEAP STATS =========
+[INFO]  Total bytes mapped: 16384
+[INFO]  Block count: 2
+[INFO]  Bytes used: 96
+[INFO]  Bytes free: 16224
+[INFO]  Largest block: 0xffffc80000000080, size 16224
+[INFO]  ======= HEAP STATS END ========
+
+
+====== Task A ======
+= Run         0000 =
+= ID          0001 =
+====================
+
+====== Task B ======
+= Run         0000 =
+= ID          0002 =
+====================
+
+====== Task A ======
+= Run         0001 =
+= ID          0001 =
+====================
+
+====== Task B ======
+= Run         0001 =
+= ID          0002 =
+====================
+
+====== Task A ======
+= Run         0002 =
+= ID          0001 =
+====================
+
+====== Task B ======
+= Run         0002 =
+= ID          0002 =
+====================
+
+====== Task A ======
+= Run         0003 =
+= ID          0001 =
+====================
+
+====== Task B ======
+= Run         0003 =
+= ID          0002 =
+====================
+
+====== Task A ======
+= Run         0004 =
+= ID          0001 =
+====================
+
+====== Task B ======
+= Run         0004 =
+= ID          0002 =
+====================
+
+Thread end====== Task B ======
+= Run         0005 =
+= ID          0002 =
+====================
+
+====== Task B ======
+= Run         0006 =
+= ID          0002 =
+====================
+
+====== Task B ======
+= Run         0007 =
+= ID          0002 =
+====================
+
+====== Task B ======
+= Run         0008 =
+= ID          0002 =
+====================
+
+====== Task B ======
+= Run         0009 =
+= ID          0002 =
+====================
+
+Thread end[INFO]  ========= HEAP STATS =========
+[INFO]  Total bytes mapped: 36864
+[INFO]  Block count: 2
+[INFO]  Bytes used: 96
+[INFO]  Bytes free: 36704
+[INFO]  Largest block: 0xffffc80000000080, size 36704
+[INFO]  ======= HEAP STATS END ========
+
+
+[INFO]  LumaOS Initialization Complete!
+Press any key to continue...Uptime 0sUptime 1sUptime 2sUptime 3sUptime 4sUptime 5sUptime 6sUptime 7sUptime 8sUptime 9sUptime 10sUptime 11sUptime 12sUptime 13sUptime 14sUptime 15sUptime 16sUptime 17sUptime 18sUptime 19sUptime 20sUptime 21sUptime 22sUptime 23sUptime 24s

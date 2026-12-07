@@ -41,16 +41,16 @@
 #include <mm/vmm.h>
 
 #include "arch/x86_64/apic.h"
+#include "kernel/task.h"
 #include "lib/xoshiro256.h"
 
 // Prototypes
 static void hcf(void);
-static void limine_request_verification(void);
 static bool output_init(void);
 static void interrupt_system_init(void);
 static void memory_init(void);
 static void gdt_idt_init(void);
-static void kernel_self_tests(void);
+static void thread_test(void *arg);
 
 extern int font_type;
 
@@ -148,6 +148,24 @@ void kmain(void) {
     gdt_idt_init();                 // Initialize GDT and IDT
     memory_init();                  // Initialize memory systems
     interrupt_system_init();        // Initialize interrupt system
+    task_init();
+
+    // Thread Testing:
+    heap_stats();
+
+    uint64_t runtimeA = 5;
+    uint64_t runtimeB = 10;
+    struct task *a = thread_create("Task A", thread_test, &runtimeA, false);
+    struct task *b = thread_create("Task B", thread_test, &runtimeB, false);
+
+    while (get_running_tasks() > 1)
+    {
+        thread_yield();
+    }
+
+    reap_dead_tasks();
+
+    heap_stats();
 
     // Initialization successful
     LOG_INFO("LumaOS Initialization Complete!\nPress any key to continue...");
@@ -177,7 +195,7 @@ static void hcf(void) {
     previous_second = timer_ticks / 100;
     // Print uptime
     uint64_t flags = irq_save(); // Save IRQ
-    kprintf("Uptime %lds  %lds\r", pit_ticks / pit_frequency, previous_second); // Print
+    kprintf("Uptime %lds\r", previous_second); // Print
     irq_restore(flags); // Restore IRQ
 
 
@@ -205,7 +223,7 @@ static void hcf(void) {
 
                     // Print uptime
                     uint64_t flags = irq_save(); // Save IRQ
-                    kprintf("Uptime %lds  %lds\r", pit_ticks / pit_frequency, previous_second); // Print
+                    kprintf("Uptime %lds\r", previous_second); // Print
 
                     irq_restore(flags); // Restore IRQ
 
@@ -253,7 +271,7 @@ static void hcf(void) {
 
                 // Print uptime
                 uint64_t flags = irq_save(); // Save IRQ
-                kprintf("Uptime %lds  %lds\r", pit_ticks / pit_frequency, previous_second); // Print
+                kprintf("Uptime %lds\r", previous_second); // Print
 
                 irq_restore(flags); // Restore IRQ
             } else {
@@ -273,10 +291,25 @@ static void hcf(void) {
             previous_second = timer_ticks / 100;
             // Print uptime
             uint64_t flags = irq_save(); // Save IRQ
-            kprintf("Uptime %lds  %lds\r", pit_ticks / pit_frequency, previous_second); // Print
+            kprintf("Uptime %lds\r", previous_second); // Print
 
             irq_restore(flags); // Restore IRQ
         }
+    }
+}
+
+static void thread_test(void *arg)
+{
+    for (uint64_t i = 0; i < *(uint64_t *)arg; i++)
+    {
+        kprintf("====== %16s ======\n"
+                     "= Run         %4lu =\n"
+                     "= ID          %4lu =\n"
+                     "====================\n\n", current->name, i, current->id);
+
+        //ksleep(1000);
+
+        thread_yield();
     }
 }
 
