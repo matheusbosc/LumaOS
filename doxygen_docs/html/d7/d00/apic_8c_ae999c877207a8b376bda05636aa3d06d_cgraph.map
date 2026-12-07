@@ -1,10 +1,7 @@
 <map id="apic_handler" name="apic_handler">
-<area shape="rect" id="Node000001" title="Handles an APIC interrupt." alt="" coords="5,29,105,59"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="27,29,24,20,27,11,38,5,55,3,73,5,84,14,79,14,71,10,55,8,40,10,31,15,29,20,33,29"/>
-<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#af13f62f694d66302df35e8738f3e712e" title="Sends an End of Interrupt (EOI) signal to the local APIC." alt="" coords="153,29,262,59"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="105,42,140,44,135,44,105,47"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="181,28,177,20,181,11,191,5,207,3,225,5,236,15,230,14,223,10,207,8,193,10,185,14,183,20,186,30"/>
-<area shape="rect" id="Node000003" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="310,29,396,59"/>
-<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="262,42,297,44,292,44,262,47"/>
-<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="327,28,323,20,327,11,337,5,353,3,371,5,381,15,376,13,369,10,353,8,339,10,331,14,328,20,332,30"/>
+<area shape="rect" id="Node000001" title="Handles an APIC interrupt." alt="" coords="5,5,110,33"/>
+<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#af13f62f694d66302df35e8738f3e712e" title="Sends an End of Interrupt (EOI) signal to the local APIC." alt="" coords="158,5,275,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,17,145,19,139,19,110,22"/>
+<area shape="rect" id="Node000003" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="323,5,415,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="275,17,310,19,305,19,275,22"/>
 </map>

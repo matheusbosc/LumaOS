@@ -1,19 +1,13 @@
 <map id="irq_handler" name="irq_handler">
-<area shape="rect" id="Node000001" title="Calls the correct handler and returns the interrupt." alt="" coords="5,68,97,98"/>
-<area shape="poly" id="edge7_Node000001_Node000001" title=" " alt="" coords="25,68,21,59,25,50,35,44,51,41,68,44,79,52,74,53,66,49,51,47,37,49,29,53,27,59,30,67"/>
-<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#ae999c877207a8b376bda05636aa3d06d" title="Handles an APIC interrupt." alt="" coords="145,29,244,59"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,68,132,60,127,63,98,73"/>
-<area shape="rect" id="Node000005" href="$da/dde/pic_8c.html#a205a4e8e6be2c849de0d724551a54cf6" title="Sends an EOI to tell the PIC that the interrupt is over." alt="" coords="145,107,244,136"/>
-<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="97,93,132,103,127,105,97,98"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="168,28,165,20,168,11,178,5,194,3,212,5,222,14,217,14,210,10,194,8,180,10,172,14,170,20,174,30"/>
-<area shape="rect" id="Node000003" href="$d7/d00/apic_8c.html#af13f62f694d66302df35e8738f3e712e" title="Sends an End of Interrupt (EOI) signal to the local APIC." alt="" coords="292,29,401,59"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="244,42,279,44,274,45,245,47"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="320,28,317,20,320,11,330,5,347,3,364,5,375,14,370,14,362,10,347,8,332,10,324,14,322,20,325,30"/>
-<area shape="rect" id="Node000004" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="449,29,536,59"/>
-<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="401,42,436,44,431,44,402,47"/>
-<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="466,28,463,20,466,11,476,5,493,3,510,5,521,15,515,14,508,10,492,8,478,10,470,14,468,20,471,30"/>
-<area shape="poly" id="edge11_Node000005_Node000005" title=" " alt="" coords="169,105,165,98,168,88,178,82,194,80,212,83,222,92,217,91,210,88,194,85,180,87,172,92,170,98,173,108"/>
-<area shape="rect" id="Node000006" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="322,107,372,136"/>
-<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="244,119,309,121,303,122,244,124"/>
-<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="321,105,317,98,320,88,330,82,347,80,364,83,375,92,370,91,362,88,347,85,332,87,324,92,322,98,325,108"/>
+<area shape="rect" id="Node000001" title="Calls the correct handler and returns the interrupt." alt="" coords="5,32,100,60"/>
+<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#ae999c877207a8b376bda05636aa3d06d" title="Handles an APIC interrupt." alt="" coords="148,5,252,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,35,135,30,130,32,101,40"/>
+<area shape="rect" id="Node000005" href="$da/dde/pic_8c.html#a205a4e8e6be2c849de0d724551a54cf6" title="Sends an EOI to tell the PIC that the interrupt is over." alt="" coords="148,57,253,85"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="100,51,135,59,129,60,100,57"/>
+<area shape="rect" id="Node000003" href="$d7/d00/apic_8c.html#af13f62f694d66302df35e8738f3e712e" title="Sends an End of Interrupt (EOI) signal to the local APIC." alt="" coords="301,5,418,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="253,17,288,19,283,20,253,22"/>
+<area shape="rect" id="Node000004" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="466,5,559,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="418,17,454,19,448,19,419,22"/>
+<area shape="rect" id="Node000006" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="334,57,385,85"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="253,69,322,71,316,71,253,74"/>
 </map>

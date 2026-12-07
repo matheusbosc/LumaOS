@@ -1,0 +1,20 @@
+<map id="thread_join" name="thread_join">
+<area shape="rect" id="Node000001" title="Wait for a thread to finish and join it." alt="" coords="5,136,100,164"/>
+<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="318,5,409,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,133,147,95,227,62,306,37,301,39,229,67,149,100,79,138"/>
+<area shape="rect" id="Node000003" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="326,161,402,189"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="100,151,311,168,309,173,100,156"/>
+<area shape="rect" id="Node000004" href="$d2/d29/heap_8c.html#aa2037d59a2debf48b97ccb5f2d4ceb11" title="Frees a block of heap memory." alt="" coords="477,135,533,162"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="89,162,154,184,239,204,286,210,334,212,382,208,428,198,454,186,475,173,480,172,456,191,430,203,383,214,334,217,286,215,238,209,152,189,88,167"/>
+<area shape="rect" id="Node000006" href="$d3/d3f/task_8c.html#a8509e036500f28148d973ac73dd9d5d8" title="Yields the current task and moves to the next task." alt="" coords="148,109,250,137"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="99,139,135,134,130,136,101,144"/>
+<area shape="rect" id="Node000005" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="581,135,659,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="533,146,568,148,563,149,533,151"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="214,107,250,76,297,44,311,39,307,41,299,48,253,80,217,111"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="246,135,314,158,308,159,245,140"/>
+<area shape="rect" id="Node000007" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="322,109,406,137"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="250,121,309,123,303,124,251,126"/>
+<area shape="rect" id="Node000008" href="$d3/d3f/task_8c.html#aca6855e541e0936e6b2801f1ea833461" title="Remove all detached, finished tasks from the task list and free their resources." alt="" coords="298,57,429,85"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="244,106,306,89,301,91,246,111"/>
+<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="404,83,431,95,475,126,470,125,428,100,403,88"/>
+</map>

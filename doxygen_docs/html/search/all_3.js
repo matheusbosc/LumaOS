@@ -23,5 +23,7 @@ var searchData=
   ['cpuid_20',['cpuid',['../da/ddd/cpuid_8h.html#ae4d8799a4b9414f2953fd01f87c79944',1,'cpuid.h']]],
   ['cpuid_2ec_21',['cpuid.c',['../d8/d8d/cpuid_8c.html',1,'']]],
   ['cpuid_2eh_22',['cpuid.h',['../da/ddd/cpuid_8h.html',1,'']]],
-  ['cursor_5frow_23',['cursor_row',['../df/d87/structconsole.html#aef94717277dae25eb2c95df6a371a37f',1,'console']]]
+  ['cr3_23',['cr3',['../db/da2/structtask.html#ab7280365751c95258b1b196a7ae2b85b',1,'task']]],
+  ['current_24',['current',['../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60',1,'current:&#160;task.c'],['../d3/d3f/task_8c.html#a760862703276b7327cec8ce3c47ecc60',1,'current:&#160;task.c']]],
+  ['cursor_5frow_25',['cursor_row',['../df/d87/structconsole.html#aef94717277dae25eb2c95df6a371a37f',1,'console']]]
 ];

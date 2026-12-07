@@ -1,13 +1,10 @@
 <map id="serial_print_hex" name="serial_print_hex">
-<area shape="rect" id="Node000001" title="Print a hex number to serial output." alt="" coords="5,68,124,98"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="37,68,34,59,37,50,48,44,65,41,83,44,94,52,88,53,81,49,64,47,49,49,41,53,39,59,43,68"/>
-<area shape="rect" id="Node000002" href="$d8/d90/serial_8c.html#a9c751f48f189bdf68240e476f01ea070" title="Prints a character to serial port." alt="" coords="172,68,259,98"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="124,80,159,82,154,84,124,85"/>
-<area shape="poly" id="edge7_Node000002_Node000002" title=" " alt="" coords="194,67,191,59,193,50,202,44,215,41,230,44,238,53,233,52,227,49,215,47,204,49,198,53,196,59,199,69"/>
-<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="312,29,352,59"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="258,66,295,56,300,55,260,71"/>
-<area shape="rect" id="Node000004" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="307,107,357,136"/>
-<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="260,95,295,109,290,108,259,100"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="311,28,308,20,310,11,319,5,332,3,347,5,355,15,350,14,344,10,332,8,321,10,315,14,313,20,316,30"/>
-<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="311,105,308,98,310,89,319,82,332,80,347,83,355,92,350,91,344,88,332,85,321,87,315,92,313,98,315,108"/>
+<area shape="rect" id="Node000001" title="Print a hex number to serial output." alt="" coords="5,32,131,60"/>
+<area shape="rect" id="Node000002" href="$d8/d90/serial_8c.html#a9c751f48f189bdf68240e476f01ea070" title="Prints a character to serial port." alt="" coords="179,32,271,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,43,166,45,161,46,131,48"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="203,30,200,23,202,14,211,8,225,5,239,8,248,17,243,16,237,13,225,11,213,13,207,17,205,23,208,33"/>
+<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="324,5,365,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="271,33,306,28,311,26,272,38"/>
+<area shape="rect" id="Node000004" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="319,57,369,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="272,53,307,63,301,63,271,58"/>
 </map>

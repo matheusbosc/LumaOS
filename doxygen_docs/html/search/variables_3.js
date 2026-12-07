@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['e0_5fpending_0',['e0_pending',['../de/dbd/keyboard_8c.html#a580daae4b170913821cde5c697af8de5',1,'keyboard.c']]],
-  ['end_1',['end',['../d8/db8/structvmm__region.html#ad10451dbd1505523dcc037acffe7137a',1,'vmm_region']]],
-  ['extended_2',['extended',['../d7/d6c/structkey__event.html#a163fbfa96d3da723cdd1304c8c6c46f6',1,'key_event']]]
+  ['dead_0',['dead',['../d3/d3f/task_8c.html#ae8d472784bea2fdb158c04ca15da11ba',1,'task.c']]],
+  ['dead_5fnext_1',['dead_next',['../db/da2/structtask.html#adea0460ede5bcd879386fe1b035e0e31',1,'task']]]
 ];

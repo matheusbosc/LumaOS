@@ -1,0 +1,15 @@
+<map id="thread_yield" name="thread_yield">
+<area shape="rect" id="Node000001" title="Yields the current task and moves to the next task." alt="" coords="5,84,108,112"/>
+<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="176,5,267,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,81,155,43,172,38,167,41,157,48,85,86"/>
+<area shape="rect" id="Node000003" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="183,57,260,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="107,87,170,78,166,81,109,92"/>
+<area shape="rect" id="Node000004" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="179,109,264,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="108,103,167,113,162,116,108,108"/>
+<area shape="rect" id="Node000005" href="$d3/d3f/task_8c.html#aca6855e541e0936e6b2801f1ea833461" title="Remove all detached, finished tasks from the task list and free their resources." alt="" coords="156,161,287,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="85,110,157,146,172,155,167,155,155,151,84,115"/>
+<area shape="rect" id="Node000006" href="$d2/d29/heap_8c.html#aa2037d59a2debf48b97ccb5f2d4ceb11" title="Frees a block of heap memory." alt="" coords="335,161,390,189"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="287,173,322,175,317,175,288,178"/>
+<area shape="rect" id="Node000007" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="438,161,517,189"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="391,173,426,175,420,175,391,178"/>
+</map>

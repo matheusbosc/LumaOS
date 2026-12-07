@@ -1,0 +1,7 @@
+<map id="thread_exit" name="thread_exit">
+<area shape="rect" id="Node000001" title="Exits the current task and mark it as done." alt="" coords="5,32,101,60"/>
+<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="153,5,229,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,34,139,28,135,31,102,39"/>
+<area shape="rect" id="Node000003" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="149,57,233,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="101,52,136,60,131,61,101,57"/>
+</map>

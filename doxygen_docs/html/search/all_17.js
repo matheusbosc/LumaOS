@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['xoshiro256_2eh_0',['xoshiro256.h',['../df/de7/xoshiro256_8h.html',1,'']]],
-  ['xoshiro256ss_5ft_1',['xoshiro256ss_t',['../dd/db2/structxoshiro256ss__t.html',1,'']]]
+  ['was_20started_0',['Why it was started?',['../index.html#autotoc_md14',1,'']]],
+  ['whats_20next_1',['LumaOS - Built for whats next',['../index.html',1,'']]],
+  ['why_20does_20it_20stand_20out_2',['Why does it stand out?',['../index.html#autotoc_md15',1,'']]],
+  ['why_20it_20was_20started_3',['Why it was started?',['../index.html#autotoc_md14',1,'']]]
 ];
