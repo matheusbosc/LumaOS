@@ -3,6 +3,7 @@ CC := x86_64-elf-gcc
 OBJCOPY := x86_64-elf-objcopy
 NASM := nasm
 MAKE := make
+OVMF := /usr/share/edk2/x64/OVMF.4m.fd
 
 # ---------- flags ----------
 CFLAGS := -std=gnu11 -Wall -Wextra -ffreestanding -fno-stack-protector -fno-PIC \
@@ -95,10 +96,10 @@ run-bios:
 	qemu-system-x86_64 -cdrom $(ISO) -serial file:logs/serial.log -monitor stdio $(QEMU_ARGS)
 
 run:
-	qemu-system-x86_64 -cdrom $(ISO) -bios /usr/share/edk2/x64/OVMF.4m.fd -serial file:logs/serial.log -monitor stdio $(QEMU_ARGS)
+	qemu-system-x86_64 -cdrom $(ISO) -bios $(OVMF) -serial file:logs/serial.log -monitor stdio $(QEMU_ARGS)
 
 run-headless:
-	qemu-system-x86_64 -cdrom $(ISO) -bios /usr/share/edk2/x64/OVMF.4m.fd -display none -vnc 192.168.2.15:0 -monitor stdio -serial file:logs/serial.log $(QEMU_ARGS)
+	qemu-system-x86_64 -cdrom $(ISO) -bios $(OVMF) -display none -vnc 192.168.2.15:0 -monitor stdio -serial file:logs/serial.log $(QEMU_ARGS)
 
 complete:
 	@$(MAKE) all

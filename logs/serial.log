@@ -1,6 +1,4 @@
-[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;056;240t[2J[001;001H[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;042;160t[2J[001;001HBdsDxe: loading Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1,0x1)/Ata(Secondary,Master,0x0)
-BdsDxe: starting Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1,0x1)/Ata(Secondary,Master,0x0)
-[001;001H[001;001H[INFO]  Limine Request Section.................[INFO]  Initializing Serial Output.............PASS
+[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[0m[35m[40m[2J[01;01H[=3h[2J[01;01H[0m[37m[40m[2J[01;01H[=3h[2J[01;01H[2J[01;01H[01;01H[01;01H[INFO]  Limine Request Section.................[INFO]  Initializing Serial Output.............PASS
 [INFO]  Initializing Console...................PASS
 [INFO]  BOOTLOADER INFO:
 [INFO]  Name: Limine
@@ -28,10 +26,10 @@ Thread Task C started
 Thread Task A finished
 Thread Task B finished
 Thread Task C finished
-Total Spread = 1.0%
-Task A Count: 502037238
-Task B Count: 507121947
-Task C Count: 502891730
+Total Spread = 1.85%
+Task A Count: 319925739
+Task B Count: 320786282
+Task C Count: 325914930
 [INFO]  Thread Test 2
 Thread Test 2 Task A started
 Latency: 0 --> 0  (30)
@@ -60,4 +58,5 @@ Thread Test 3 Task B finished
 
 
 [INFO]  LumaOS Initialization Complete!
-Press any key to continue...Uptime 6sUptime 7sUptime 8sUptime 9sUptime 10sUptime 11sUptime 12sUptime 13sUptime 14sUptime 15sUptime 16sUptime 17sUptime 18sUptime 19sUptime 20sUptime 21sUptime 22sUptime 23sUptime 24sUptime 25sUptime 26sUptime 27sUptime 28sUptime 29sUptime 30sUptime 31sUptime 32sUptime 33sUptime 34s
+Press any key to continue...Uptime 9sUptime 10sHUptime 11sello,Uptime 12s worldUptime 13s!
+Uptime 13sUptime 14sUptime 15sUptime 15sUptime 16sHelUptime 17slo, worUptime 18sldUptime 19s!Uptime 20sUptime 21sUptime 21sUptime 22s1234567890Uptime 23s1234567890Uptime 24s1234567Uptime 25s8901234Uptime 26s567890Uptime 27s234567890-Uptime 28sUptime 29sUptime 29sUptime 30sUptime 31s1234567890Uptime 32s1Uptime 33s23456789Uptime 34s0Uptime 35s1234567890Uptime 36s123456789Uptime 37s012345Uptime 38s678901Uptime 39s234567890Uptime 40s123Uptime 41s45678901Uptime 42s2345678901Uptime 43s234567890Uptime 44s1234567890Uptime 45s1234567890Uptime 46sUptime 47sUptime 48sUptime 49s  Uptime 50s      Uptime 51s   2Uptime 52sUptime 53s2Uptime 54s2Uptime 55s    Uptime 56s   Uptime 57s  2Uptime 58sUptime 59s    Uptime 60s Uptime 61sUptime 62s3Uptime 63s  Uptime 64s    Uptime 65s   Uptime 66sUptime 67s4   Uptime 68s     Uptime 69s 5Uptime 70s     Uptime 71s    Uptime 72s6Uptime 73s     Uptime 74s    Uptime 75s7Uptime 76s     Uptime 77s    Uptime 78s8  Uptime 79s    Uptime 80s  9Uptime 81s    Uptime 82s     Uptime 83s1Uptime 84s0Uptime 85sUptime 86sUptime 87sUptime 88sUptime 89s Uptime 90s 9 Uptime 91s    Uptime 92s    Uptime 93s10Uptime 94sUptime 95sUptime 96sUptime 97sUptime 98sUptime 99sUptime 100sUptime 101sUptime 102sUptime 103s
