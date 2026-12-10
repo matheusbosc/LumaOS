@@ -1,16 +1,11 @@
 <map id="apic_handler" name="apic_handler">
-<area shape="rect" id="Node000001" title="Handles an APIC interrupt." alt="" coords="5,68,105,98"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="27,68,24,59,27,50,38,44,55,41,73,44,84,52,79,53,71,49,55,47,40,49,31,53,29,59,33,67"/>
-<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#af13f62f694d66302df35e8738f3e712e" title="Sends an End of Interrupt (EOI) signal to the local APIC." alt="" coords="153,29,262,59"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="104,68,140,61,135,63,106,73"/>
-<area shape="rect" id="Node000004" href="$db/dbe/sched_8c.html#ac48128e72b303ea22d8ec641a9516b15" title="Runs the next task in the schedule." alt="" coords="169,107,246,136"/>
-<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="105,93,156,107,151,109,105,98"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="181,28,177,20,181,11,191,5,207,3,225,5,236,14,230,14,223,10,207,8,193,10,185,14,183,20,186,30"/>
-<area shape="rect" id="Node000003" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="310,29,396,59"/>
-<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="262,42,297,44,292,45,263,47"/>
-<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="327,28,323,20,327,11,337,5,353,3,371,5,381,14,376,14,369,10,353,8,339,10,331,14,328,20,332,30"/>
-<area shape="poly" id="edge9_Node000004_Node000004" title=" " alt="" coords="181,105,177,98,181,88,191,82,207,80,225,83,236,92,230,91,223,88,207,85,193,87,185,92,183,98,186,108"/>
-<area shape="rect" id="Node000005" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="314,107,392,136"/>
-<area shape="poly" id="edge7_Node000004_Node000005" title=" " alt="" coords="246,119,302,121,296,122,246,124"/>
-<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="327,105,323,98,327,88,337,82,353,80,371,83,381,92,376,91,369,88,353,85,339,87,331,92,328,98,332,108"/>
+<area shape="rect" id="Node000001" title="Handles an APIC interrupt." alt="" coords="5,32,110,60"/>
+<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#af13f62f694d66302df35e8738f3e712e" title="Sends an End of Interrupt (EOI) signal to the local APIC." alt="" coords="158,5,275,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,35,145,31,140,32,111,40"/>
+<area shape="rect" id="Node000004" href="$db/dbe/sched_8c.html#ac48128e72b303ea22d8ec641a9516b15" title="Runs the next task in the schedule." alt="" coords="177,57,256,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="110,51,164,62,159,63,110,57"/>
+<area shape="rect" id="Node000003" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="323,5,415,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="275,17,310,19,305,20,276,22"/>
+<area shape="rect" id="Node000005" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="327,57,411,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="256,69,314,71,309,71,256,74"/>
 </map>
