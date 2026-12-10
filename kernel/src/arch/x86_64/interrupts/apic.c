@@ -39,7 +39,7 @@ static void timer_irq(struct interrupt_frame *frame)
     current->total_runtime_ticks++;
     wake_sleepers();
     current->ticks_left--;
-    if (current->ticks_left == 0 || (current == idle && pick_next != idle))
+    if (current->ticks_left == 0 || (current == idle && pick_next(current) != idle))
         needs_resched = true;
 }
 
