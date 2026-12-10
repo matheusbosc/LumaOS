@@ -5,8 +5,6 @@
  * @author Matheus Boscariol
  * @since 02/11/2026
  * @copyright (c) 2026 Matheus Boscariol. Licensed under GNU AGPL-3.0.
- *
- * @todo Move tests to a separate file/group all tests together.
  */
 
 #include <stddef.h>
@@ -51,9 +49,6 @@ static bool output_init(void);
 static void interrupt_system_init(void);
 static void memory_init(void);
 static void gdt_idt_init(void);
-static void thread_test(void *arg);
-static void thread_test2(void *arg);
-static void thread_test3(void *arg);
 
 extern int font_type;
 
@@ -74,55 +69,36 @@ __attribute__((used, section(".limine_requests")))
 static volatile struct limine_bootloader_info_request bootloader_info_request = {
     .id = LIMINE_BOOTLOADER_INFO_REQUEST_ID,
     .revision = 0
-
-    //  RESPONSE FIELDS
-    //  name, version (0-terminated strings)
 };
 
 __attribute__((used, section(".limine_requests")))
 static volatile struct limine_firmware_type_request firmware_type_request = {
     .id = LIMINE_FIRMWARE_TYPE_REQUEST_ID,
     .revision = 0
-
-    //  RESPONSE FIELDS
-    //  firmware_type: LIMINE_FIRMWARE_TYPE_X86BIOS (0), LIMINE_FIRMWARE_TYPE_EFI32 (1), LIMINE_FIRMWARE_TYPE_EFI64 (2)
 };
 
 __attribute__((used, section(".limine_requests")))
 static volatile struct limine_hhdm_request hhdm_request = {
     .id = LIMINE_HHDM_REQUEST_ID,
     .revision = 0
-
-    //  RESPONSE FIELDS
-    //  offset
 };
 
 __attribute__((used, section(".limine_requests")))
 static volatile struct limine_memmap_request memmap_request = {
     .id = LIMINE_MEMMAP_REQUEST_ID,
     .revision = 0
-
-    //  RESPONSE FIELDS
-    //  entry_count, and entries: an array of pointers to structs with base, length, type
 };
 
 __attribute__((used, section(".limine_requests")))
 static volatile struct limine_executable_address_request executable_address_request = {
     .id = LIMINE_EXECUTABLE_ADDRESS_REQUEST_ID,
     .revision = 0
-
-    //  RESPONSE FIELDS
-    //  physical_base, virtual_base
 };
 
 __attribute__((used, section(".limine_requests")))
 static volatile struct limine_framebuffer_request framebuffer_request = {
     .id = LIMINE_FRAMEBUFFER_REQUEST_ID,
     .revision = 0
-
-    //  RESPONSE FIELDS
-    //  framebuffer_count, and framebuffers: an array of pointers to structs with address, width,
-    //  height, pitch, bpp, memory_model, and the color mask sizes and shifts
 };
 
 __attribute__((used, section(".limine_requests")))
@@ -153,162 +129,11 @@ void kmain(void) {
     interrupt_system_init();        // Initialize interrupt system
     task_init();
 
-    // Thread Testing:
-
-    {
-        // #1
-
-        LOG_INFO("Thread Test 1\n");
-
-        uint64_t results[3];
-
-        uint64_t end_time = timer_ticks + (timer_hz * 3);
-
-        results[0] = end_time;
-        results[1] = end_time;
-        results[2] = end_time;
-
-        struct task *a = thread_create("Task A", thread_test, &results[0], true);
-        struct task *b = thread_create("Task B", thread_test, &results[1], true);
-        struct task *c = thread_create("Task C", thread_test, &results[2], true);
-
-        while (a->state != TASK_DEAD &&
-               b->state != TASK_DEAD &&
-               c->state != TASK_DEAD)
-        {
-            thread_yield();
-        }
-
-        uint64_t max = results[0];
-        uint64_t min = results[0];
-        uint64_t average = 0;
-
-        for (int i = 0; i < 3; i++)
-        {
-            if (results[i] > max) max = results[i];
-            if (results[i] < min) min = results[i];
-            average += results[i];
-        }
-
-        average /= 3;
-
-        uint64_t spread = (max - min) * 10000 / average;
-        uint64_t whole_num = spread / 100;
-        uint64_t decimal_num = spread % 100;
-
-        kprintf("Total Spread = %lu.%lu%%\n", whole_num, decimal_num);
-        kprintf("Task A Count: %lu\n", results[0]);
-        kprintf("Task B Count: %lu\n", results[1]);
-        kprintf("Task C Count: %lu\n", results[2]);
-
-        thread_join(a);
-        thread_join(b);
-        thread_join(c);
-    }
-
-    {
-        // #2
-
-        LOG_INFO("Thread Test 2\n");
-
-        struct task *a = thread_create("Test 2 Task A", thread_test2, NULL, true);
-
-        while (a->state != TASK_DEAD)
-        {
-            thread_yield();
-        }
-
-        thread_join(a);
-    }
-
-    {
-        // #3
-
-        LOG_INFO("Thread Test 3\n");
-
-        heap_stats();
-
-        struct task *a = thread_create("Test 3 Task A", thread_test3, NULL, true);
-        struct task *b = thread_create("Test 3 Task B", thread_test3, NULL, true);
-
-        while (a->state != TASK_DEAD &&
-               b->state != TASK_DEAD)
-        {
-            thread_yield();
-        }
-
-        thread_join(a);
-        thread_join(b);
-
-        heap_stats();
-    }
-
     // Initialization successful
     LOG_INFO("LumaOS Initialization Complete!\nPress any key to continue...");
     kbd_getchar();
 
     hcf(); // Halt
-}
-
-static void thread_test(void *arg)
-{
-    kprintf("Thread %s started\n", current->name);
-
-    uint64_t end_time = *(uint64_t *)arg;
-
-    *(uint64_t *)arg = 0;
-
-    while (timer_ticks < end_time)
-    {
-        *(uint64_t *)arg += 1;
-    }
-
-    kprintf("Thread %s finished\n", current->name);
-}
-
-static void thread_test3(void *arg)
-{
-    kprintf("Thread %s started\n", current->name);
-
-    for (int i = 0; i < 1000; i++)
-    {
-        void *alloc = kmalloc(16);
-        kfree(alloc);
-    }
-
-    kprintf("Thread %s finished\n", current->name);
-}
-
-static void thread_test2(void *arg)
-{
-    kprintf("Thread %s started\n", current->name);
-
-    uint64_t end_time = timer_ticks + (timer_hz * 3);
-
-    uint64_t largest_lateness = 0;
-    uint64_t lowest_lateness = UINT64_MAX;
-
-    uint64_t run_count = 0;
-
-    while (timer_ticks < end_time)
-    {
-        thread_sleep(100);
-
-        uint64_t ticks = timer_ticks;
-        uint64_t wake_tick = current->wake_tick;
-
-        if (largest_lateness < ticks - wake_tick)
-            largest_lateness = ticks - wake_tick;
-
-        if (lowest_lateness > ticks - wake_tick)
-            lowest_lateness = ticks - wake_tick;
-
-        run_count++;
-    }
-
-    kprintf("Latency: %ld --> %ld  (%ld)\n", lowest_lateness, largest_lateness, run_count);
-
-    kprintf("Thread %s finished\n", current->name);
 }
 
 /**
