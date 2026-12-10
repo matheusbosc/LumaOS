@@ -69,9 +69,6 @@ create-iso: $(KERNEL) conf/limine.conf
 	mkdir -p iso_root/boot/limine iso_root/EFI/BOOT
 	cp $(KERNEL) $(ISO_KERNEL)
 	cp conf/limine.conf iso_root/boot/limine/
-	cd limine-bin/
-	@$(MAKE) clean && @$(MAKE) all
-	cd ../
 	cp limine-bin/limine-bios.sys limine-bin/limine-bios-cd.bin limine-bin/limine-uefi-cd.bin iso_root/boot/limine/
 	cp limine-bin/BOOTX64.EFI iso_root/EFI/BOOT/
 	xorriso -as mkisofs -R -r -J -b boot/limine/limine-bios-cd.bin \
