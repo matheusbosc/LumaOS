@@ -1,50 +1,35 @@
 <map id="kmalloc" name="kmalloc">
-<area shape="rect" id="Node000001" title="Allocates a block of heap memory of the specified size." alt="" coords="5,312,73,342"/>
-<area shape="poly" id="edge31_Node000001_Node000001" title=" " alt="" coords="16,312,13,303,16,294,25,288,39,285,54,288,64,296,59,298,52,293,39,291,27,293,20,297,18,303,21,311"/>
-<area shape="rect" id="Node000002" href="$d2/d29/heap_8c.html#adc1ee154cd8300e4633c60de0374e4a2" title="Grows the heap by the specified number of bytes." alt="" coords="121,196,210,226"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="49,310,79,274,119,236,126,232,123,237,122,239,83,278,54,313"/>
-<area shape="rect" id="Node000013" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="121,273,210,303"/>
-<area shape="poly" id="edge27_Node000001_Node000013" title=" " alt="" coords="71,314,108,304,104,308,74,319"/>
-<area shape="rect" id="Node000014" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="130,351,201,380"/>
-<area shape="poly" id="edge29_Node000001_Node000014" title=" " alt="" coords="72,334,117,349,113,352,73,340"/>
-<area shape="rect" id="Node000015" href="$d2/d29/heap_8c.html#a95af51aedc7163a44173ba724f1462a7" title="Splits a block of heap memory into two blocks." alt="" coords="142,428,188,458"/>
-<area shape="poly" id="edge32_Node000001_Node000015" title=" " alt="" coords="58,340,139,416,134,419,55,344"/>
-<area shape="poly" id="edge6_Node000002_Node000002" title=" " alt="" coords="142,196,139,187,142,178,151,172,165,169,181,172,190,180,185,181,179,177,165,175,153,177,146,181,144,187,147,196"/>
-<area shape="rect" id="Node000003" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="302,29,375,59"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="170,194,201,134,226,99,256,69,288,54,285,57,260,73,230,102,206,137,175,197"/>
-<area shape="rect" id="Node000004" href="$db/d43/vmm_8c.html#a7d1b0889203b9b5f936bf51ed52a94bd" title="Returns the physical address of the top&#45;level table." alt="" coords="258,107,418,136"/>
-<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="188,193,257,152,285,141,281,145,259,157,191,197"/>
-<area shape="rect" id="Node000005" href="$d7/ddc/pmm_8c.html#a2ed75699a1f05a5c034d4cb1a470d273" title="Allocate a frame from the physical memory manager." alt="" coords="650,160,779,190"/>
-<area shape="poly" id="edge7_Node000002_Node000005" title=" " alt="" coords="209,202,258,196,461,182,637,176,632,178,461,187,258,201,211,207"/>
-<area shape="rect" id="Node000006" href="$d7/ddc/pmm_8c.html#aa65cad1a332b3925e38fed5182f5233e" title="Frees a frame from the physical memory manager." alt="" coords="274,235,402,264"/>
-<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="210,218,262,231,257,233,211,223"/>
-<area shape="rect" id="Node000007" href="$db/d43/vmm_8c.html#afbc53a687bf06f6d8091efea269ef75a" title="Maps a virtual address to a physical address in the given address space." alt="" coords="296,312,381,342"/>
-<area shape="poly" id="edge11_Node000002_Node000007" title=" " alt="" coords="192,223,212,235,260,274,301,303,296,304,256,278,208,240,193,229"/>
-<area shape="rect" id="Node000012" href="$db/d43/vmm_8c.html#a3620fb169ecb9b40d1be14e3637cc5d9" title="Unmaps a virtual address in the given address space." alt="" coords="288,389,389,419"/>
-<area shape="poly" id="edge23_Node000002_Node000012" title=" " alt="" coords="197,223,212,236,230,267,237,295,243,322,260,352,293,381,288,381,256,355,238,324,232,296,225,269,208,239,197,229"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="307,29,303,20,307,11,319,5,338,3,359,5,371,14,366,15,357,10,338,8,321,10,311,15,308,20,313,29"/>
-<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="307,106,303,98,307,88,319,82,338,80,359,83,371,91,366,92,357,88,338,85,321,87,311,92,308,98,313,107"/>
-<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="682,159,678,151,682,142,695,135,714,133,736,136,749,145,743,145,734,141,714,139,696,141,686,145,683,151,687,161"/>
-<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="307,234,303,226,307,216,319,210,338,208,359,211,371,219,366,220,357,216,338,213,321,215,311,220,308,226,313,235"/>
-<area shape="poly" id="edge22_Node000007_Node000007" title=" " alt="" coords="307,311,303,303,307,294,319,287,338,285,359,288,371,297,366,297,357,293,338,291,321,293,311,297,308,303,312,312"/>
-<area shape="rect" id="Node000008" href="$da/d15/vars_8c.html#a1b358c794fec2bf9fcb58932ccab1ca9" title="Gets the offset for the HDDM." alt="" coords="651,317,778,347"/>
-<area shape="poly" id="edge12_Node000007_Node000008" title=" " alt="" coords="381,325,639,330,634,332,381,330"/>
-<area shape="rect" id="Node000009" href="$d1/d21/vmm_8h.html#a9f2a4dd74ccb326c77124ba7913fcc6b" title="Invalidate a virtual address in the given address space." alt="" coords="505,385,563,415"/>
-<area shape="poly" id="edge14_Node000007_Node000009" title=" " alt="" coords="382,338,419,351,493,382,488,382,417,356,381,343"/>
-<area shape="rect" id="Node000010" href="$d7/ddc/pmm_8c.html#afe9be6f81032dcdcb60fefd275c2c766" title="Allocate and zero a frame from the physical memory manager." alt="" coords="466,245,602,275"/>
-<area shape="poly" id="edge16_Node000007_Node000010" title=" " alt="" coords="381,310,476,280,471,281,382,315"/>
-<area shape="poly" id="edge13_Node000008_Node000008" title=" " alt="" coords="682,316,678,308,682,299,695,293,714,291,736,293,749,302,743,302,734,298,714,296,696,298,686,303,683,308,687,318"/>
-<area shape="poly" id="edge15_Node000009_Node000009" title=" " alt="" coords="502,384,498,376,502,367,514,361,534,359,555,361,568,371,563,370,554,366,534,364,516,366,506,371,503,376,507,386"/>
-<area shape="poly" id="edge20_Node000010_Node000005" title=" " alt="" coords="565,242,649,202,664,198,668,195,651,207,567,247"/>
-<area shape="poly" id="edge17_Node000010_Node000008" title=" " alt="" coords="574,273,664,311,658,311,573,278"/>
-<area shape="poly" id="edge21_Node000010_Node000010" title=" " alt="" coords="502,244,498,236,502,227,514,221,534,219,555,221,568,230,563,230,554,226,534,224,516,226,506,231,503,236,507,246"/>
-<area shape="rect" id="Node000011" href="$d6/d19/kstring_8c.html#a1dfdc55c5334154353963674598faf1b" title="Fills n bytes of the destination with c." alt="" coords="678,240,750,270"/>
-<area shape="poly" id="edge18_Node000010_Node000011" title=" " alt="" coords="602,256,665,256,660,257,602,261"/>
-<area shape="poly" id="edge19_Node000011_Node000011" title=" " alt="" coords="682,239,678,231,682,222,695,215,714,213,736,216,749,225,743,224,734,221,714,219,696,221,686,225,683,231,687,241"/>
-<area shape="poly" id="edge24_Node000012_Node000008" title=" " alt="" coords="385,417,432,428,487,436,545,436,573,432,601,424,627,411,651,394,689,359,694,357,655,398,630,416,603,429,574,437,545,442,486,442,431,434,385,422"/>
-<area shape="poly" id="edge25_Node000012_Node000009" title=" " alt="" coords="389,400,492,401,487,401,389,406"/>
-<area shape="poly" id="edge26_Node000012_Node000012" title=" " alt="" coords="308,388,303,380,307,371,319,365,338,363,359,365,371,374,366,374,357,370,338,368,321,370,311,375,308,380,312,390"/>
-<area shape="poly" id="edge28_Node000013_Node000013" title=" " alt="" coords="142,273,139,264,142,255,151,249,165,247,181,249,190,258,185,258,179,254,165,252,153,254,146,258,144,264,147,273"/>
-<area shape="poly" id="edge30_Node000014_Node000014" title=" " alt="" coords="142,350,139,342,142,333,151,326,165,324,181,327,190,335,185,335,179,332,165,329,153,331,146,336,144,342,147,351"/>
-<area shape="poly" id="edge33_Node000015_Node000015" title=" " alt="" coords="142,427,139,419,142,410,151,404,165,401,181,404,190,413,185,412,179,409,165,407,153,409,146,413,144,419,147,429"/>
+<area shape="rect" id="Node000001" title="Allocates a block of heap memory of the specified size." alt="" coords="5,212,79,240"/>
+<area shape="rect" id="Node000002" href="$d2/d29/heap_8c.html#adc1ee154cd8300e4633c60de0374e4a2" title="Grows the heap by the specified number of bytes." alt="" coords="127,133,219,161"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,209,125,172,136,167,132,171,128,176,68,213"/>
+<area shape="rect" id="Node000013" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="127,185,218,213"/>
+<area shape="poly" id="edge16_Node000001_Node000013" title=" " alt="" coords="78,216,114,210,110,213,80,221"/>
+<area shape="rect" id="Node000014" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="135,237,211,265"/>
+<area shape="poly" id="edge17_Node000001_Node000014" title=" " alt="" coords="79,230,122,240,117,242,79,236"/>
+<area shape="rect" id="Node000015" href="$d2/d29/heap_8c.html#a95af51aedc7163a44173ba724f1462a7" title="Splits a block of heap memory into two blocks." alt="" coords="148,289,198,317"/>
+<area shape="poly" id="edge18_Node000001_Node000015" title=" " alt="" coords="68,238,128,274,138,282,132,281,125,279,66,243"/>
+<area shape="rect" id="Node000003" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="312,5,390,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="182,131,215,88,239,64,266,44,299,30,295,33,268,48,242,68,219,92,186,135"/>
+<area shape="rect" id="Node000004" href="$db/d43/vmm_8c.html#a7d1b0889203b9b5f936bf51ed52a94bd" title="Returns the physical address of the top&#45;level table." alt="" coords="267,57,434,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="202,130,266,101,299,90,294,92,268,106,205,135"/>
+<area shape="rect" id="Node000005" href="$d7/ddc/pmm_8c.html#a2ed75699a1f05a5c034d4cb1a470d273" title="Allocate a frame from the physical memory manager." alt="" coords="675,108,814,136"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="219,143,660,123,658,128,220,148"/>
+<area shape="rect" id="Node000006" href="$d7/ddc/pmm_8c.html#aa65cad1a332b3925e38fed5182f5233e" title="Frees a frame from the physical memory manager." alt="" coords="284,159,418,186"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="219,151,270,160,265,162,220,156"/>
+<area shape="rect" id="Node000007" href="$db/d43/vmm_8c.html#afbc53a687bf06f6d8091efea269ef75a" title="Maps a virtual address to a physical address in the given address space." alt="" coords="305,211,396,238"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="198,159,268,195,293,207,288,207,266,200,197,164"/>
+<area shape="rect" id="Node000012" href="$db/d43/vmm_8c.html#a3620fb169ecb9b40d1be14e3637cc5d9" title="Unmaps a virtual address in the given address space." alt="" coords="297,263,404,290"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="203,159,221,172,236,193,244,212,252,230,269,248,285,260,280,259,265,252,248,233,239,214,232,195,217,176,203,164"/>
+<area shape="rect" id="Node000008" href="$da/d15/vars_8c.html#a1b358c794fec2bf9fcb58932ccab1ca9" title="Gets the offset for the HDDM." alt="" coords="679,212,810,240"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="397,222,666,225,661,226,397,227"/>
+<area shape="rect" id="Node000009" href="$d1/d21/vmm_8h.html#a9f2a4dd74ccb326c77124ba7913fcc6b" title="Invalidate a virtual address in the given address space." alt="" coords="524,261,585,289"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="397,233,511,264,506,264,396,238"/>
+<area shape="rect" id="Node000010" href="$d7/ddc/pmm_8c.html#afe9be6f81032dcdcb60fefd275c2c766" title="Allocate and zero a frame from the physical memory manager." alt="" coords="482,160,627,188"/>
+<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="396,211,483,191,478,193,397,216"/>
+<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="607,157,674,141,679,140,609,162"/>
+<area shape="poly" id="edge10_Node000010_Node000008" title=" " alt="" coords="608,186,679,207,674,207,608,191"/>
+<area shape="rect" id="Node000011" href="$d6/d19/kstring_8c.html#a1dfdc55c5334154353963674598faf1b" title="Fills n bytes of the destination with c." alt="" coords="707,160,782,188"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="627,171,694,173,689,174,627,176"/>
+<area shape="poly" id="edge14_Node000012_Node000008" title=" " alt="" coords="399,288,448,299,505,307,566,308,626,298,674,276,713,251,718,249,677,281,627,303,566,313,505,312,447,304,399,294"/>
+<area shape="poly" id="edge15_Node000012_Node000009" title=" " alt="" coords="405,273,511,275,506,276,405,279"/>
 </map>

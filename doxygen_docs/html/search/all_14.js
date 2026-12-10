@@ -21,7 +21,7 @@ var searchData=
   ['tests_2ec_18',['tests.c',['../d5/d7f/tests_8c.html',1,'']]],
   ['tests_2eh_19',['tests.h',['../dc/d20/tests_8h.html',1,'']]],
   ['thread_5fcreate_20',['thread_create',['../db/da4/task_8h.html#acc22a6281011a432368c22e5b089ebc8',1,'thread_create(const char *name, thread_entry_t entry, void *arg, bool joinable):&#160;task.c'],['../d3/d3f/task_8c.html#acc22a6281011a432368c22e5b089ebc8',1,'thread_create(const char *name, thread_entry_t entry, void *arg, bool joinable):&#160;task.c']]],
-  ['thread_5fentry_5ft_21',['thread_entry_t',['../db/da4/task_8h.html#a487cadd43f2253e6d0cfb336c9322815',1,'task.h']]],
+  ['thread_5fentry_5ft_21',['thread_entry_t',['../db/da4/task_8h.html#a2c28da51e513ff5423a1c6d6aa56fef9',1,'task.h']]],
   ['thread_5fexit_22',['thread_exit',['../db/da4/task_8h.html#ac574f92ef7dce87ce16800cd8fc54be5',1,'thread_exit():&#160;task.c'],['../d3/d3f/task_8c.html#ac574f92ef7dce87ce16800cd8fc54be5',1,'thread_exit():&#160;task.c']]],
   ['thread_5fjoin_23',['thread_join',['../db/da4/task_8h.html#aa4a3fe7941445be0109cf08d80e6a767',1,'thread_join(struct task *thread):&#160;task.c'],['../d3/d3f/task_8c.html#aa4a3fe7941445be0109cf08d80e6a767',1,'thread_join(struct task *thread):&#160;task.c']]],
   ['thread_5fsleep_24',['thread_sleep',['../d7/d00/sched_8h.html#a5119a06fa62fcbe593b8743d041b4721',1,'sched.c']]],
