@@ -1,6 +1,12 @@
 <map id="timer_irq" name="timer_irq">
-<area shape="rect" id="Node000001" title="Handles the timer." alt="" coords="5,29,83,59"/>
-<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c" title="Handles the timer." alt="" coords="131,29,208,59"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,42,117,44,112,45,83,47"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="146,28,143,20,146,11,155,5,169,3,185,5,194,15,189,14,182,10,169,8,157,10,150,14,149,20,151,30"/>
+<area shape="rect" id="Node000001" title="Handles the timer." alt="" coords="5,68,83,98"/>
+<area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c" title="Handles the timer." alt="" coords="131,68,208,98"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,80,117,82,112,84,84,85"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="146,67,143,59,146,50,155,44,169,41,185,44,194,53,189,53,182,49,169,47,157,49,150,53,149,59,151,69"/>
+<area shape="rect" id="Node000003" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="273,29,351,59"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="208,70,260,58,255,60,209,75"/>
+<area shape="rect" id="Node000004" href="$db/dbe/sched_8c.html#a9008cc0035bc84fe07374b2c370b01f3" title="Wake up all sleeping threads if possible." alt="" coords="256,107,368,136"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="209,91,244,102,238,102,208,96"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="286,28,283,20,286,11,296,5,312,3,329,5,340,14,335,14,327,10,312,8,298,10,290,14,288,20,291,30"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="287,105,283,98,286,88,296,82,312,80,329,83,340,92,335,91,327,88,312,85,298,87,290,92,288,98,291,108"/>
 </map>

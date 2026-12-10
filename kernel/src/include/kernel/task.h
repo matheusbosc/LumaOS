@@ -1,6 +1,6 @@
 /**
  * @file task.h
- * @brief Thread management and scheduling for the kernel
+ * @brief Thread management
  *
  * @author Matheus Boscariol
  * @since 05/12/2026
@@ -44,10 +44,18 @@ struct task {
     char name[16];
     /// Is the task joinable or detached?
     bool joinable;
+    /// How many ticks until execution is complete
+    uint64_t ticks_left;
+    /// When blocked, how many ticks until it is ready again
+    uint64_t wake_tick;
+    /// How long the task has been running in total
+    uint64_t total_runtime_ticks;
 };
 
 /// The currently running task
 extern struct task *current;
+
+extern struct task *idle;
 
 /**
  * Find a task by its id

@@ -1,4 +1,19 @@
 <map id="ksleep" name="ksleep">
-<area shape="rect" id="Node000001" title="Sleep for a specified number of milliseconds." alt="" coords="5,29,67,59"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="23,29,23,12,28,5,36,3,45,6,49,14,44,14,41,10,36,8,31,10,28,14,29,29"/>
+<area shape="rect" id="Node000001" title="Sleep for a specified number of milliseconds." alt="" coords="5,107,67,136"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="12,107,9,98,12,89,21,82,36,80,52,83,61,91,56,92,50,88,36,85,23,87,16,92,14,98,18,106"/>
+<area shape="rect" id="Node000002" href="$db/dbe/sched_8c.html#a5119a06fa62fcbe593b8743d041b4721" title="Sleep the thread for a certain time." alt="" coords="115,107,216,136"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="66,119,102,120,97,123,68,124"/>
+<area shape="poly" id="edge11_Node000002_Node000002" title=" " alt="" coords="142,106,138,98,141,89,151,82,165,80,181,83,191,91,185,91,179,88,165,85,153,87,146,92,144,98,147,107"/>
+<area shape="rect" id="Node000003" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="264,29,352,59"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="193,104,268,65,264,68,196,108"/>
+<area shape="rect" id="Node000004" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="272,107,344,136"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="216,119,259,121,254,122,217,124"/>
+<area shape="rect" id="Node000005" href="$db/dbe/sched_8c.html#ac48128e72b303ea22d8ec641a9516b15" title="Runs the next task in the schedule." alt="" coords="270,184,346,214"/>
+<area shape="poly" id="edge7_Node000002_Node000005" title=" " alt="" coords="195,134,269,176,263,177,194,140"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="284,28,281,20,284,11,293,5,308,3,324,5,334,14,329,14,322,10,308,8,295,10,288,14,286,20,289,30"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="284,105,281,98,284,88,293,82,308,80,324,83,334,92,329,91,322,88,308,85,295,87,288,92,286,98,289,107"/>
+<area shape="poly" id="edge10_Node000005_Node000005" title=" " alt="" coords="284,182,281,175,284,166,293,160,308,157,324,160,334,169,329,168,322,165,308,163,295,165,288,169,286,175,289,185"/>
+<area shape="rect" id="Node000006" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="400,184,479,214"/>
+<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="347,196,387,199,382,199,347,201"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="416,182,412,175,415,166,425,160,440,157,455,160,465,169,460,168,453,165,439,163,427,165,420,169,418,175,420,185"/>
 </map>

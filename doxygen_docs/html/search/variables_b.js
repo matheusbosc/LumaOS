@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['pml4_5fphys_0',['pml4_phys',['../da/d69/structaddress__space.html#a5346f46e53b8a8bf59a38fc31947e5df',1,'address_space']]],
-  ['pressed_1',['pressed',['../d7/d6c/structkey__event.html#affd699d8b91bfaeec0296f7cc8cde537',1,'key_event']]],
-  ['prev_2',['prev',['../d4/db9/structheap__block.html#a1ff588e469b214956058ef30f27a7669',1,'heap_block']]]
+  ['magic_0',['magic',['../d4/db9/structheap__block.html#a37e9b8859c8897d87274466fc180b21b',1,'heap_block']]],
+  ['main_5fconsole_1',['main_console',['../d0/d56/console_8c.html#ad831d553335c40349a278342dc8737bb',1,'main_console:&#160;console.c'],['../d0/d29/main_8c.html#ad831d553335c40349a278342dc8737bb',1,'main_console:&#160;console.c']]]
 ];

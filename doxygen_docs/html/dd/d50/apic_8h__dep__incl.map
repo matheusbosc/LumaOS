@@ -1,9 +1,11 @@
 <map id="kernel/src/include/arch/x86_64/apic.h" name="kernel/src/include/arch/x86_64/apic.h">
-<area shape="rect" id="Node000001" title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer." alt="" coords="180,5,323,54"/>
+<area shape="rect" id="Node000001" title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer." alt="" coords="270,5,414,54"/>
 <area shape="rect" id="Node000002" href="$d7/d00/apic_8c.html" title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer." alt="" coords="5,102,156,151"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,61,124,104,122,99,193,63"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="264,59,147,104,145,99,259,61"/>
 <area shape="rect" id="Node000003" href="$dd/de7/irq_8c.html" title="IRQ Handler and utilities." alt="" coords="180,102,322,151"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="253,67,253,103,249,100,249,71"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="311,64,275,104,273,99,306,66"/>
 <area shape="rect" id="Node000004" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="346,112,519,141"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="310,59,408,111,403,111,309,64"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="376,63,422,112,416,111,374,68"/>
+<area shape="rect" id="Node000005" href="$db/dbe/sched_8c_source.html" title=" " alt="" coords="543,102,717,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="429,57,560,101,555,102,428,62"/>
 </map>

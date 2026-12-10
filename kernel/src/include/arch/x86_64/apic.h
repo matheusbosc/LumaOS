@@ -51,6 +51,7 @@ typedef void (*handler_fn)(struct interrupt_frame *frame);
 
 extern volatile uint64_t timer_ticks;
 extern uint64_t timer_freq;
+extern uint64_t timer_hz;
 
 /**
  * Initializes the APIC and LAPIC Timer
@@ -111,7 +112,6 @@ uint64_t calibrate_lapic_timer();
 inline void lapic_enable_pic_passthrough(void)
 {
     uint32_t v = lapic_read(LAPIC_LVT_LINT0);
-    kprintf("LVT_LINT0: 0b%b\r\n", v);
     lapic_write(LAPIC_LVT_LINT0, LAPIC_DELIVERY_EXTINT);
 }
 

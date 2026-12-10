@@ -27,7 +27,7 @@ void klog(int level, ...) {
     // Assign the string to a level
     switch (level) {
         case LOG_LEVEL_INFO:
-            level_str = "[INFO]";
+            level_str = "\033[2m[INFO]\033[0m";
             break;
         case LOG_LEVEL_WARN:
             level_str = "\033[93m[WARN]\033[0m";
@@ -39,7 +39,7 @@ void klog(int level, ...) {
             level_str = "\033[90m[DEBUG]\033[0m";
             break;
         default:
-            level_str = "[INFO]";
+            level_str = "\033[2m[INFO]\033[0m";
     }
 
     va_list ap;

@@ -1,31 +1,36 @@
 <map id="kernel/src/include/arch/x86_64/idt.h" name="kernel/src/include/arch/x86_64/idt.h">
-<area shape="rect" id="Node000001" title="Initializes and holds the IDT for the kernel." alt="" coords="396,5,531,54"/>
-<area shape="rect" id="Node000002" href="$d5/d05/idt_8c.html" title="Initializes and holds the IDT for the kernel." alt="" coords="1059,199,1201,247"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="547,52,1060,200,1056,203,546,57"/>
+<area shape="rect" id="Node000001" title="Initializes and holds the IDT for the kernel." alt="" coords="585,5,720,54"/>
+<area shape="rect" id="Node000002" href="$d5/d05/idt_8c.html" title="Initializes and holds the IDT for the kernel." alt="" coords="1445,199,1588,247"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="736,45,1044,108,1433,196,1448,202,1442,202,1432,201,1042,113,735,50"/>
 <area shape="rect" id="Node000003" href="$dd/de7/irq_8c.html" title="IRQ Handler and utilities." alt="" coords="5,199,148,247"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="378,36,329,45,273,57,217,77,165,104,140,125,119,151,89,200,85,197,114,147,136,122,162,100,214,72,271,52,328,40,383,34"/>
-<area shape="rect" id="Node000004" href="$da/d41/apic_8h.html" title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer." alt="" coords="176,102,319,151"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="393,62,302,104,300,99,398,59"/>
-<area shape="rect" id="Node000006" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="346,208,519,238"/>
-<area shape="poly" id="edge18_Node000001_Node000006" title=" " alt="" coords="484,66,497,108,498,130,494,152,474,185,450,210,448,206,470,181,489,150,493,130,492,109,481,70"/>
-<area shape="rect" id="Node000007" href="$d2/de7/irq_8h.html" title="IRQ Handler and utilities." alt="" coords="554,102,690,151"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="516,60,585,102,579,101,515,65"/>
-<area shape="rect" id="Node000011" href="$dd/da4/pit_8h.html" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="344,102,479,151"/>
-<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="445,66,426,103,422,99,441,69"/>
-<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="194,158,120,201,118,196,189,159"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="567,47,465,72,351,105,227,153,124,200,122,196,225,148,349,99,463,67,572,45"/>
+<area shape="rect" id="Node000004" href="$da/d41/apic_8h.html" title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer." alt="" coords="362,102,506,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="587,60,489,104,488,99,582,61"/>
+<area shape="rect" id="Node000006" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="544,208,718,238"/>
+<area shape="poly" id="edge21_Node000001_Node000006" title=" " alt="" coords="673,66,685,108,687,130,683,151,667,184,646,210,643,206,662,181,678,150,681,130,680,109,670,71"/>
+<area shape="rect" id="Node000008" href="$d2/de7/irq_8h.html" title="IRQ Handler and utilities." alt="" coords="745,102,880,151"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="706,60,775,102,770,101,705,65"/>
+<area shape="rect" id="Node000013" href="$dd/da4/pit_8h.html" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="533,102,668,151"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="634,66,615,103,612,99,630,69"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="347,153,161,201,149,205,147,199,160,196,347,147"/>
 <area shape="rect" id="Node000005" href="$d7/d00/apic_8c.html" title="Initializes and holds the APIC for the kernel, and handles the LAPIC timer." alt="" coords="172,199,322,247"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="249,164,249,199,245,197,245,168"/>
-<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="308,155,407,207,402,208,306,161"/>
-<area shape="poly" id="edge8_Node000007_Node000002" title=" " alt="" coords="705,136,865,161,1048,196,1061,201,1056,201,1047,201,864,166,705,142"/>
-<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="536,143,492,153,326,175,253,184,161,201,149,204,148,199,160,196,252,179,325,169,491,148,541,142"/>
-<area shape="poly" id="edge12_Node000007_Node000006" title=" " alt="" coords="564,157,462,210,460,205,558,158"/>
-<area shape="rect" id="Node000008" href="$d6/dbf/pit_8c.html" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="543,199,685,247"/>
-<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="621,164,618,200,614,196,617,168"/>
-<area shape="rect" id="Node000009" href="$de/dbd/keyboard_8c.html" title="Handler and utilities for the keyboard." alt="" coords="902,199,1035,247"/>
-<area shape="poly" id="edge11_Node000007_Node000009" title=" " alt="" coords="705,146,891,196,905,202,899,202,889,201,704,152"/>
-<area shape="rect" id="Node000010" href="$d3/d3f/task_8c.html" title="Thread management and scheduling for the kernel." alt="" coords="710,208,878,238"/>
-<area shape="poly" id="edge13_Node000007_Node000010" title=" " alt="" coords="679,156,771,208,765,207,678,161"/>
-<area shape="poly" id="edge15_Node000011_Node000005" title=" " alt="" coords="360,158,289,201,287,196,355,159"/>
-<area shape="poly" id="edge17_Node000011_Node000006" title=" " alt="" coords="421,164,432,209,427,206,418,168"/>
-<area shape="poly" id="edge16_Node000011_Node000008" title=" " alt="" coords="476,155,566,198,560,198,475,160"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="376,157,295,201,293,196,371,159"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="497,155,604,208,599,207,496,160"/>
+<area shape="rect" id="Node000007" href="$db/dbe/sched_8c_source.html" title=" " alt="" coords="347,199,521,247"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="436,164,436,200,432,196,432,168"/>
+<area shape="poly" id="edge9_Node000008_Node000002" title=" " alt="" coords="896,130,1138,153,1286,172,1433,196,1447,201,1442,201,1432,201,1285,177,1137,158,895,136"/>
+<area shape="poly" id="edge10_Node000008_Node000003" title=" " alt="" coords="732,143,681,153,534,168,420,173,306,181,161,201,149,204,148,199,160,196,305,175,420,168,534,163,680,148,727,144"/>
+<area shape="poly" id="edge13_Node000008_Node000006" title=" " alt="" coords="756,157,659,210,658,205,751,159"/>
+<area shape="poly" id="edge14_Node000008_Node000007" title=" " alt="" coords="732,148,522,203,521,197,727,149"/>
+<area shape="rect" id="Node000009" href="$d6/dbf/pit_8c.html" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="741,199,884,247"/>
+<area shape="poly" id="edge11_Node000008_Node000009" title=" " alt="" coords="814,164,815,200,810,196,811,168"/>
+<area shape="rect" id="Node000010" href="$de/dbd/keyboard_8c.html" title="Handler and utilities for the keyboard." alt="" coords="908,199,1040,247"/>
+<area shape="poly" id="edge12_Node000008_Node000010" title=" " alt="" coords="867,156,936,199,931,198,865,161"/>
+<area shape="rect" id="Node000011" href="$d3/d3f/task_8c.html" title="Thread management." alt="" coords="1064,199,1238,247"/>
+<area shape="poly" id="edge15_Node000008_Node000011" title=" " alt="" coords="896,148,1069,198,1064,198,895,153"/>
+<area shape="rect" id="Node000012" href="$d2/d29/heap_8c.html" title="Heap memory manager." alt="" coords="1263,208,1421,238"/>
+<area shape="poly" id="edge16_Node000008_Node000012" title=" " alt="" coords="896,136,1060,161,1250,196,1291,208,1286,207,1249,201,1059,167,895,142"/>
+<area shape="poly" id="edge18_Node000013_Node000005" title=" " alt="" coords="521,150,323,204,322,199,515,151"/>
+<area shape="poly" id="edge20_Node000013_Node000006" title=" " alt="" coords="614,163,629,209,624,206,611,167"/>
+<area shape="poly" id="edge19_Node000013_Node000009" title=" " alt="" coords="668,155,762,198,757,198,667,160"/>
 </map>

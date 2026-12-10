@@ -1,0 +1,7 @@
+<map id="kernel/src/include/kernel/sched.h" name="kernel/src/include/kernel/sched.h">
+<area shape="rect" id="Node000001" title="Task scheduling and locking." alt="" coords="27,5,159,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,85,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,53,63,90,58,87,78,56"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="108,102,176,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="108,52,129,88,124,88,105,57"/>
+</map>

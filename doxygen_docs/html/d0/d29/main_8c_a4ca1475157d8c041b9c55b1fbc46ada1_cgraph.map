@@ -1,5 +1,5 @@
 <map id="memory_init" name="memory_init">
-<area shape="rect" id="Node000001" title="Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc)." alt="" coords="5,747,105,776"/>
+<area shape="rect" id="Node000001" title="Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc...." alt="" coords="5,747,105,776"/>
 <area shape="poly" id="edge85_Node000001_Node000001" title=" " alt="" coords="26,747,22,738,26,728,37,722,55,720,74,723,86,730,81,733,72,728,55,725,39,727,30,732,27,738,31,746"/>
 <area shape="rect" id="Node000002" href="$d5/d05/idt_8c.html#aedf4780efccd3a32bf75b0d9f08b2f47" title="Halts the cpu." alt="" coords="196,541,236,571"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="58,746,70,712,89,669,116,622,151,581,183,563,180,568,154,585,120,625,93,671,75,714,63,747"/>

@@ -44,6 +44,7 @@ var NAVTREE =
         [ "All", "globals.html", "globals_dup" ],
         [ "Functions", "globals_func.html", "globals_func" ],
         [ "Variables", "globals_vars.html", null ],
+        [ "Typedefs", "globals_type.html", null ],
         [ "Enumerations", "globals_enum.html", null ],
         [ "Macros", "globals_defs.html", null ]
       ] ]
@@ -54,8 +55,8 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"d7/ddc/pmm_8c.html#ab0f5a3e0f7f54c3865a72498b6908ab1",
-"dir_61787e3d0e900058fede9b6b7a859ccf.html"
+"d7/d63/kstring_8h.html#aba088e716bccbc96d42da97e96316df1",
+"de/dbd/keyboard_8c.html#a82e8f438b541d45b64e68863d84ff953"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

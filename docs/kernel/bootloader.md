@@ -27,7 +27,7 @@ LumaOS uses the Limine bootloader for ease of use and development. It allows me 
 
 **File:** `limine.conf`
 
-Describe the purpose and structure of the Limine configuration file.
+The limine config file allows the bootloader to be fully customized before compilation, and allows default cmdline variables to be set.
 
 ### Configuration Entries
 
@@ -39,13 +39,12 @@ Describe the purpose and structure of the Limine configuration file.
 
 ### Kernel Command-Line Arguments
 
-Document the arguments accepted by LumaOS during boot.
-
 | Argument | Description | Accepted Values | Default |
 |---|---|---|---|
 |log_level|What logging level the kernel will display. Accepts either an integer or string.|0/error, 1/warn, 2/info, 3/debug|2/info|
 |int.use_apic|Enable the APIC or continue with the legacy PIC|true, false|true|
 |debug|Should the kernel display debug statements. All the following arguments require the debug tag to be `true`|true, false|false |
+
 ## Build and Boot Integration
 
 Limine is installed directly into the published ISO, so it cannot be replaced unless you rebuild the kernel with a different install procedure.
@@ -62,4 +61,4 @@ Limine is installed directly into the published ISO, so it cannot be replaced un
 
 ---
 
-*Last updated: 2026-12-25*
+*Last updated: 2026-12-07*

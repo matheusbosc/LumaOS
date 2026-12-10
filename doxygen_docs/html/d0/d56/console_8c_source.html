@@ -61,7 +61,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">LumaOS
-   &#160;<span id="projectnumber">v0.2.9</span>
+   &#160;<span id="projectnumber">v0.2.41</span>
    </div>
    <div id="projectbrief">An experimental x86-64 OS</div>
   </td>
@@ -436,11 +436,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d0/d56/console
 <div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>    uint64_t index = 0;  <span class="comment">// string char index</span></div>
 <div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span> </div>
 <div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>) { <span class="comment">// for each character...</span></div>
-<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>        <span class="keywordtype">char</span> current = str[index];  <span class="comment">// store the current char</span></div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>        <span class="keywordtype">char</span> <a class="code hl_variable" href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a> = str[index];  <span class="comment">// store the current char</span></div>
 <div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span> </div>
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>        <span class="keywordflow">if</span> (current == <span class="charliteral">&#39;\0&#39;</span>) <span class="keywordflow">break</span>; <span class="comment">// If its the end of the string, break</span></div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a> == <span class="charliteral">&#39;\0&#39;</span>) <span class="keywordflow">break</span>; <span class="comment">// If its the end of the string, break</span></div>
 <div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span> </div>
-<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>        <a class="code hl_function" href="../../d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd">console_putc</a>(current); <span class="comment">// Print the current character</span></div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>        <a class="code hl_function" href="../../d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd">console_putc</a>(<a class="code hl_variable" href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a>); <span class="comment">// Print the current character</span></div>
 <div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span> </div>
 <div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>        index++; <span class="comment">// increase index and column</span></div>
 <div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    }</div>
@@ -529,6 +529,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d0/d56/console
 <div class="ttc" id="astructconsole_html_aef94717277dae25eb2c95df6a371a37f"><div class="ttname"><a href="../../df/d87/structconsole.html#aef94717277dae25eb2c95df6a371a37f">console::cursor_row</a></div><div class="ttdeci">uint8_t cursor_row</div><div class="ttdoc">Current cursor position.</div><div class="ttdef"><b>Definition</b> <a href="../../d0/de3/console_8h_source.html#l00060">console.h:60</a></div></div>
 <div class="ttc" id="astructlimine__framebuffer_html"><div class="ttname"><a href="../../de/d6b/structlimine__framebuffer.html">limine_framebuffer</a></div><div class="ttdef"><b>Definition</b> <a href="../../d3/df0/limine_8h_source.html#l00176">limine.h:176</a></div></div>
 <div class="ttc" id="astructrgb_html"><div class="ttname"><a href="../../df/d80/structrgb.html">rgb</a></div><div class="ttdoc">RGB color values.</div><div class="ttdef"><b>Definition</b> <a href="../../da/dec/color_8h_source.html#l00015">color.h:15</a></div></div>
+<div class="ttc" id="atask_8h_html_a760862703276b7327cec8ce3c47ecc60"><div class="ttname"><a href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a></div><div class="ttdeci">struct task * current</div><div class="ttdoc">The currently running task.</div><div class="ttdef"><b>Definition</b> <a href="../../d3/d3f/task_8c_source.html#l00019">task.c:19</a></div></div>
 <div class="ttc" id="atests_8h_html"><div class="ttname"><a href="../../dc/d20/tests_8h.html">tests.h</a></div><div class="ttdoc">Tools for testing different parts of the kernel.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

@@ -13,6 +13,8 @@
 #include <arch/x86_64/cpuid.h>
 #include <arch/x86_64/pit.h>
 #include <mm/mmio.h>
+#include <kernel/sched.h>
+#include <kernel/task.h>
 #include <kernel/vars.h>
 
 #include "kernel/log.h"
@@ -23,6 +25,7 @@ static handler_fn apic_vector_handlers[223];
 
 uint64_t timer_freq = 0;
 volatile uint64_t timer_ticks = 0;
+uint64_t timer_hz = 0;
 
 /**
  * Handles the timer
@@ -33,6 +36,11 @@ static void timer_irq(struct interrupt_frame *frame)
     //kprintf("%lu  %lu\n", timer_ticks, timer_freq);
     (void)frame;
     timer_ticks++;
+    current->total_runtime_ticks++;
+    wake_sleepers();
+    current->ticks_left--;
+    if (current->ticks_left == 0 || (current == idle && pick_next != idle))
+        needs_resched = true;
 }
 
 /**
@@ -60,7 +68,7 @@ static void disable_apic() {
     wrmsr(IA32_APIC_BASE_MSR, apic_base);
 }
 
-int init_apic(uint64_t timer_hz)
+int init_apic(uint64_t _timer_hz)
 {
     asm volatile("cli"); // disable interrupts while we set up the APIC
     uint32_t eax, ebx, ecx, edx;
@@ -103,10 +111,14 @@ int init_apic(uint64_t timer_hz)
 
     // Initialize the timer using the PIT to calibrate it
 
+    timer_hz = _timer_hz;
+
     timer_freq = calibrate_lapic_timer(); // calibrate the LAPIC timer
     lapic_timer_start(timer_hz, 0x30); // start the LAPIC timer at the calibrated frequency, using vector 0x30 (which is ignored)
 
     lapic_enable_pic_passthrough();
+
+    LOG_DEBUG("LAPIC Initialized");
 
     return 0;
 }
@@ -133,6 +145,12 @@ void apic_handler(struct interrupt_frame *frame)
     if (apic_vector_handlers[frame->vector - 32] != NULL)
         apic_vector_handlers[frame->vector - 32](frame);
     lapic_send_eoi(frame->vector);
+
+    if (needs_resched)
+    {
+        needs_resched = false;
+        schedule();
+    }
 }
 
 void apic_register(uint8_t vector, handler_fn fn)
@@ -189,8 +207,5 @@ void lapic_timer_start(uint32_t hz, uint8_t vector)
 
 void ksleep(uint32_t ms)
 {
-    uint64_t target = timer_ticks + (ms * 1 / 10);
-
-    while (timer_ticks < target)
-        asm volatile ("hlt");
+    thread_sleep(ms);
 }

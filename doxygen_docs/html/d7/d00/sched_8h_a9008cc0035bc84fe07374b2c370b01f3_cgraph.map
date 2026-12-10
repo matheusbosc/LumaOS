@@ -1,0 +1,4 @@
+<map id="wake_sleepers" name="wake_sleepers">
+<area shape="rect" id="Node000001" title="Wake up all sleeping threads if possible." alt="" coords="5,29,118,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="41,29,38,20,40,11,49,5,62,3,75,5,84,14,79,14,73,10,61,8,51,10,45,14,43,20,46,29"/>
+</map>

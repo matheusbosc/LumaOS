@@ -61,7 +61,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">LumaOS
-   &#160;<span id="projectnumber">v0.2.9</span>
+   &#160;<span id="projectnumber">v0.2.41</span>
    </div>
    <div id="projectbrief">An experimental x86-64 OS</div>
   </td>
@@ -158,14 +158,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d2/d51/switch_
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span>;;</div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span>; \file <span class="keywordflow">switch</span>.asm</div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span>; \brief Switches the current context <span class="keywordflow">for</span> the thread</div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span>; \brief Switches the <a class="code hl_variable" href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a> context <span class="keywordflow">for</span> the thread</div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span>;</div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span>; \author Matheus Boscariol</div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>; \since 05/12/2026</div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>; \copyright (c) 2026 Matheus Boscariol. Licensed under GNU AGPL-3.0.</div>
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>;;</div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">extern</span> thread_exit</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">extern</span> <a class="code hl_function" href="../../db/da4/task_8h.html#ac574f92ef7dce87ce16800cd8fc54be5">thread_exit</a></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>global switch_context</div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>global thread_trampoline</div>
@@ -184,7 +184,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d2/d51/switch_
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    push r15</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    mov [rdi], rsp ; Set the address of the rsp that is stored at rdi to the address of rsp</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    mov rsp, rsi ; Set the current stack to the <span class="keyword">new</span> one stored at rsi</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    mov rsp, rsi ; Set the <a class="code hl_variable" href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a> stack to the <span class="keyword">new</span> one stored at rsi</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    pop r15 ; Pop all the callee saved registers stored at rsi</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    pop r14</div>
@@ -199,7 +199,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d2/d51/switch_
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    sti              ; Enable interupts</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    mov rdi, r13     ; Set the argument <span class="keywordflow">for</span> the entry</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    call r12       ; Call the entry function</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    call thread_exit ; Call the thread exit function</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    call <a class="code hl_function" href="../../db/da4/task_8h.html#ac574f92ef7dce87ce16800cd8fc54be5">thread_exit</a> ; Call the thread exit function</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    jmp halt         ; Halt forever</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>halt:</div>
@@ -207,6 +207,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d2/d51/switch_
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    jmp halt</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>section .note.GNU-stack noalloc noexec nowrite progbits</div>
+<div class="ttc" id="atask_8h_html_a760862703276b7327cec8ce3c47ecc60"><div class="ttname"><a href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a></div><div class="ttdeci">struct task * current</div><div class="ttdoc">The currently running task.</div><div class="ttdef"><b>Definition</b> <a href="../../d3/d3f/task_8c_source.html#l00019">task.c:19</a></div></div>
+<div class="ttc" id="atask_8h_html_ac574f92ef7dce87ce16800cd8fc54be5"><div class="ttname"><a href="../../db/da4/task_8h.html#ac574f92ef7dce87ce16800cd8fc54be5">thread_exit</a></div><div class="ttdeci">void thread_exit()</div><div class="ttdoc">Exits the current task and mark it as done.</div><div class="ttdef"><b>Definition</b> <a href="../../d3/d3f/task_8c_source.html#l00218">task.c:218</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

@@ -7,6 +7,7 @@ out/arch/x86_64/interrupts/apic.o: \
  kernel/src/include/drivers/serial.h kernel/src/include/arch/x86_64/io.h \
  kernel/src/include/arch/x86_64/cpuid.h \
  kernel/src/include/arch/x86_64/pit.h kernel/src/include/mm/mmio.h \
+ kernel/src/include/kernel/sched.h kernel/src/include/kernel/task.h \
  kernel/src/include/kernel/vars.h kernel/src/include/kernel/log.h
 kernel/src/include/arch/x86_64/apic.h:
 kernel/src/include/arch/x86_64/idt.h:
@@ -20,5 +21,7 @@ kernel/src/include/arch/x86_64/io.h:
 kernel/src/include/arch/x86_64/cpuid.h:
 kernel/src/include/arch/x86_64/pit.h:
 kernel/src/include/mm/mmio.h:
+kernel/src/include/kernel/sched.h:
+kernel/src/include/kernel/task.h:
 kernel/src/include/kernel/vars.h:
 kernel/src/include/kernel/log.h:

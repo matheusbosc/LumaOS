@@ -15,7 +15,7 @@
 <meta name="twitter:title" content="LumaOS" />
 <meta name="twitter:description" content="An experimental custom OS created from scratch." />
 <!-- END twitter metadata -->
-<title>LumaOS: kernel/src/kernel/task.c File Reference</title>
+<title>LumaOS: kernel/src/kernel/thread/task.c File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <link rel="icon" type="image/svg+xml" href="logo.drawio.svg"/>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -61,7 +61,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">LumaOS
-   &#160;<span id="projectnumber">v0.2.9</span>
+   &#160;<span id="projectnumber">v0.2.41</span>
    </div>
    <div id="projectbrief">An experimental x86-64 OS</div>
   </td>
@@ -157,16 +157,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d3/d3f/task_8c
 </div><!--header-->
 <div class="contents">
 
-<p>Thread management and scheduling for the kernel.  
+<p>Thread management.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;<a class="el" href="../../db/da4/task_8h_source.html">kernel/task.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d7/d00/sched_8h_source.html">kernel/sched.h</a>&gt;</code><br />
 <code>#include &quot;<a class="el" href="../../d2/de7/irq_8h_source.html">arch/x86_64/irq.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../d7/d7f/log_8h_source.html">kernel/log.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d7/d63/kstring_8h_source.html">lib/kstring.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../da/ddb/heap_8h_source.html">mm/heap.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for task.c:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/d1d/task_8c__incl.svg" width="539" height="274"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/d1d/task_8c__incl.svg" width="1286" height="448"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="../../d3/d3f/task_8c_source.html">Go to the source code of this file.</a></p>
@@ -177,26 +179,44 @@ Functions</h2></td></tr>
 void&#160;</td><td class="memItemRight"><b>thread_trampoline</b> (void)</td></tr>
 <tr class="memitem:a5ea3d6842cdee5c8799a208747594e79" id="r_a5ea3d6842cdee5c8799a208747594e79"><td class="memItemLeft"><a id="a5ea3d6842cdee5c8799a208747594e79" name="a5ea3d6842cdee5c8799a208747594e79"></a>
 void&#160;</td><td class="memItemRight"><b>switch_context</b> (uint64_t *old_rsp, uint64_t new_rsp)</td></tr>
-<tr class="memitem:a0f9d543b3375569ff3ae9eebb5dcae4d" id="r_a0f9d543b3375569ff3ae9eebb5dcae4d"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a0f9d543b3375569ff3ae9eebb5dcae4d">thread_create</a> (const char *name, thread_entry_t entry, void *arg)</td></tr>
+<tr class="memitem:acc22a6281011a432368c22e5b089ebc8" id="r_acc22a6281011a432368c22e5b089ebc8"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#acc22a6281011a432368c22e5b089ebc8">thread_create</a> (const char *name, <a class="el" href="../../db/da4/task_8h.html#a487cadd43f2253e6d0cfb336c9322815">thread_entry_t</a> entry, void *arg, bool joinable)</td></tr>
+<tr class="memdesc:acc22a6281011a432368c22e5b089ebc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a new thread.  <br /></td></tr>
+<tr class="memitem:ab3e36fe108806ab7f4b69352a3ef39fd" id="r_ab3e36fe108806ab7f4b69352a3ef39fd"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab3e36fe108806ab7f4b69352a3ef39fd">idle_thread</a> (void *arg)</td></tr>
+<tr class="memdesc:ab3e36fe108806ab7f4b69352a3ef39fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run the idle thread.  <br /></td></tr>
 <tr class="memitem:a51d13d14fa7f177b4b6d92013f234374" id="r_a51d13d14fa7f177b4b6d92013f234374"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a51d13d14fa7f177b4b6d92013f234374">find_task</a> (uint64_t id)</td></tr>
+<tr class="memdesc:a51d13d14fa7f177b4b6d92013f234374"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a task by its id.  <br /></td></tr>
 <tr class="memitem:a0dd765564611ce3bf2bd466fe2ca4ae5" id="r_a0dd765564611ce3bf2bd466fe2ca4ae5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0dd765564611ce3bf2bd466fe2ca4ae5">task_init</a> ()</td></tr>
+<tr class="memdesc:a0dd765564611ce3bf2bd466fe2ca4ae5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the task subsystem (creates the initial task).  <br /></td></tr>
 <tr class="memitem:a8509e036500f28148d973ac73dd9d5d8" id="r_a8509e036500f28148d973ac73dd9d5d8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8509e036500f28148d973ac73dd9d5d8">thread_yield</a> ()</td></tr>
+<tr class="memdesc:a8509e036500f28148d973ac73dd9d5d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Yields the current task and moves to the next task.  <br /></td></tr>
 <tr class="memitem:a1a3931f76bd0ec0bb884d93b56b1c7c0" id="r_a1a3931f76bd0ec0bb884d93b56b1c7c0"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1a3931f76bd0ec0bb884d93b56b1c7c0">pick_next</a> (struct <a class="el" href="../../db/da2/structtask.html">task</a> *prev)</td></tr>
+<tr class="memdesc:a1a3931f76bd0ec0bb884d93b56b1c7c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pick the next task to run.  <br /></td></tr>
 <tr class="memitem:ac574f92ef7dce87ce16800cd8fc54be5" id="r_ac574f92ef7dce87ce16800cd8fc54be5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac574f92ef7dce87ce16800cd8fc54be5">thread_exit</a> ()</td></tr>
+<tr class="memdesc:ac574f92ef7dce87ce16800cd8fc54be5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exits the current task and mark it as done.  <br /></td></tr>
 <tr class="memitem:aca6855e541e0936e6b2801f1ea833461" id="r_aca6855e541e0936e6b2801f1ea833461"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aca6855e541e0936e6b2801f1ea833461">reap_dead_tasks</a> ()</td></tr>
+<tr class="memdesc:aca6855e541e0936e6b2801f1ea833461"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all detached, finished tasks from the task list and free their resources.  <br /></td></tr>
 <tr class="memitem:a6a81e00fc9a02812abfc7c4cd657934a" id="r_a6a81e00fc9a02812abfc7c4cd657934a"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a6a81e00fc9a02812abfc7c4cd657934a">get_running_tasks</a> ()</td></tr>
+<tr class="memdesc:a6a81e00fc9a02812abfc7c4cd657934a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of running tasks.  <br /></td></tr>
 <tr class="memitem:aa4a3fe7941445be0109cf08d80e6a767" id="r_aa4a3fe7941445be0109cf08d80e6a767"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aa4a3fe7941445be0109cf08d80e6a767">thread_join</a> (struct <a class="el" href="../../db/da2/structtask.html">task</a> *thread)</td></tr>
+<tr class="memdesc:aa4a3fe7941445be0109cf08d80e6a767"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wait for a thread to finish and join it.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a760862703276b7327cec8ce3c47ecc60" id="r_a760862703276b7327cec8ce3c47ecc60"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a760862703276b7327cec8ce3c47ecc60">current</a></td></tr>
+<tr class="memdesc:a760862703276b7327cec8ce3c47ecc60"><td class="mdescLeft">&#160;</td><td class="mdescRight">The currently active task.  <br /></td></tr>
+<tr class="memitem:a0e067db0b8b9a70309f99f828eefbb9c" id="r_a0e067db0b8b9a70309f99f828eefbb9c"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a0e067db0b8b9a70309f99f828eefbb9c">idle</a></td></tr>
+<tr class="memdesc:a0e067db0b8b9a70309f99f828eefbb9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Idle task.  <br /></td></tr>
 <tr class="memitem:acb92c2f1d9bafdeac54318b67d2fdd90" id="r_acb92c2f1d9bafdeac54318b67d2fdd90"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#acb92c2f1d9bafdeac54318b67d2fdd90">head</a></td></tr>
+<tr class="memdesc:acb92c2f1d9bafdeac54318b67d2fdd90"><td class="mdescLeft">&#160;</td><td class="mdescRight">The first task in the linked list.  <br /></td></tr>
 <tr class="memitem:ac20a9f4bb2dc4cbaa0a229339c12caca" id="r_ac20a9f4bb2dc4cbaa0a229339c12caca"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ac20a9f4bb2dc4cbaa0a229339c12caca">tail</a></td></tr>
+<tr class="memdesc:ac20a9f4bb2dc4cbaa0a229339c12caca"><td class="mdescLeft">&#160;</td><td class="mdescRight">The last task in the linked list.  <br /></td></tr>
 <tr class="memitem:ae8d472784bea2fdb158c04ca15da11ba" id="r_ae8d472784bea2fdb158c04ca15da11ba"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ae8d472784bea2fdb158c04ca15da11ba">dead</a></td></tr>
+<tr class="memdesc:ae8d472784bea2fdb158c04ca15da11ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">First dead task in the linked list.  <br /></td></tr>
 <tr class="memitem:a90b072190f9f3df1cdb28b40b051de70" id="r_a90b072190f9f3df1cdb28b40b051de70"><td class="memItemLeft">static uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a90b072190f9f3df1cdb28b40b051de70">total_tasks</a> = 0</td></tr>
+<tr class="memdesc:a90b072190f9f3df1cdb28b40b051de70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total number of tasks.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Thread management and scheduling for the kernel. </p>
+<div class="textblock"><p>Thread management. </p>
 <dl class="section author"><dt>Author</dt><dd>Matheus Boscariol </dd></dl>
 <dl class="section since"><dt>Since</dt><dd>05/12/2026 </dd></dl>
 <dl class="section copyright"><dt>Copyright</dt><dd>(c) 2026 Matheus Boscariol. Licensed under GNU AGPL-3.0. </dd></dl>
@@ -218,7 +238,21 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00090">90</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Find a task by its id. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>The id of the task to find </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The task with the given id, or NULL if no such task exists </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00119">119</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_a51d13d14fa7f177b4b6d92013f234374_cgraph.svg" width="87" height="64"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -237,7 +271,55 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00219">219</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Get the number of running tasks. </p>
+<dl class="section return"><dt>Returns</dt><dd>The number of running tasks </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00304">304</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_a6a81e00fc9a02812abfc7c4cd657934a_cgraph.svg" width="146" height="64"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab3e36fe108806ab7f4b69352a3ef39fd" name="ab3e36fe108806ab7f4b69352a3ef39fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3e36fe108806ab7f4b69352a3ef39fd">&#9670;&#160;</a></span>idle_thread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void idle_thread </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>arg</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Run the idle thread. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">arg</td><td>The argument passed in by the thread (unused) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00113">113</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_ab3e36fe108806ab7f4b69352a3ef39fd_cgraph.svg" width="102" height="64"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -256,7 +338,21 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00155">155</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Pick the next task to run. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prev</td><td>The previous task </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The next task to run </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00199">199</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_a1a3931f76bd0ec0bb884d93b56b1c7c0_cgraph.svg" width="90" height="64"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -275,7 +371,14 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00200">200</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Remove all detached, finished tasks from the task list and free their resources. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00248">248</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_aca6855e541e0936e6b2801f1ea833461_cgraph.svg" width="374" height="219"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -294,12 +397,19 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00104">104</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Initializes the task subsystem (creates the initial task). </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00133">133</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_a0dd765564611ce3bf2bd466fe2ca4ae5_cgraph.svg" width="1366" height="1463"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
-<a id="a0f9d543b3375569ff3ae9eebb5dcae4d" name="a0f9d543b3375569ff3ae9eebb5dcae4d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0f9d543b3375569ff3ae9eebb5dcae4d">&#9670;&#160;</a></span>thread_create()</h2>
+<a id="acc22a6281011a432368c22e5b089ebc8" name="acc22a6281011a432368c22e5b089ebc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc22a6281011a432368c22e5b089ebc8">&#9670;&#160;</a></span>thread_create()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -312,17 +422,39 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">thread_entry_t</td>          <td class="paramname"><span class="paramname"><em>entry</em></span>, </td>
+          <td class="paramtype"><a class="el" href="../../db/da4/task_8h.html#a487cadd43f2253e6d0cfb336c9322815">thread_entry_t</a></td>          <td class="paramname"><span class="paramname"><em>entry</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>arg</em></span>&#160;)</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>arg</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>joinable</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00025">25</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Create a new thread. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">name</td><td>The name of the task to create </td></tr>
+    <tr><td class="paramname">entry</td><td>The entry point of the task </td></tr>
+    <tr><td class="paramname">arg</td><td>The argument to pass to the task </td></tr>
+    <tr><td class="paramname">joinable</td><td>Whether the task is joinable or detached </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The newly created task </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00039">39</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_acc22a6281011a432368c22e5b089ebc8_cgraph.svg" width="947" height="508"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -341,7 +473,14 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00171">171</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Exits the current task and mark it as done. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00218">218</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_ac574f92ef7dce87ce16800cd8fc54be5_cgraph.svg" width="228" height="142"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -360,7 +499,21 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00234">234</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Wait for a thread to finish and join it. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">thread</td><td>The thread to wait for and join </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>0 on success, -1 on failure </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00319">319</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_aa4a3fe7941445be0109cf08d80e6a767_cgraph.svg" width="680" height="290"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -379,7 +532,14 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00127">127</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Yields the current task and moves to the next task. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00188">188</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d3f/task_8c_a8509e036500f28148d973ac73dd9d5d8_cgraph.svg" width="543" height="270"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -396,7 +556,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00016">16</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>The currently active task. </p>
+<p>The currently running task.</p>
+<p>The currently active task. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00019">19</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
 
 </div>
 </div>
@@ -412,7 +576,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00019">19</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>First dead task in the linked list. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00031">31</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
 
 </div>
 </div>
@@ -428,7 +594,27 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00017">17</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>The first task in the linked list. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00025">25</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+
+</div>
+</div>
+<a id="a0e067db0b8b9a70309f99f828eefbb9c" name="a0e067db0b8b9a70309f99f828eefbb9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e067db0b8b9a70309f99f828eefbb9c">&#9670;&#160;</a></span>idle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">struct <a class="el" href="../../db/da2/structtask.html">task</a>* idle</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Idle task. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00022">22</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
 
 </div>
 </div>
@@ -444,7 +630,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00018">18</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>The last task in the linked list. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00028">28</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
 
 </div>
 </div>
@@ -468,7 +656,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00020">20</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
+<p>Total number of tasks. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d3/d3f/task_8c_source.html#l00034">34</a> of file <a class="el" href="../../d3/d3f/task_8c_source.html">task.c</a>.</p>
 
 </div>
 </div>
@@ -485,7 +675,7 @@ Variables</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>kernel</b></li><li class="navelem"><b>src</b></li><li class="navelem"><b>kernel</b></li><li class="navelem"><a href="../../d3/d3f/task_8c.html">task.c</a></li>
+    <li class="navelem"><b>kernel</b></li><li class="navelem"><b>src</b></li><li class="navelem"><b>kernel</b></li><li class="navelem"><b>thread</b></li><li class="navelem"><a href="../../d3/d3f/task_8c.html">task.c</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>

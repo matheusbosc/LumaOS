@@ -1,0 +1,4 @@
+<map id="pick_next" name="pick_next">
+<area shape="rect" id="Node000001" title="Pick the next task to run." alt="" coords="5,29,84,59"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="29,29,29,12,35,5,45,3,55,6,61,14,56,14,52,10,44,8,38,10,34,14,34,30"/>
+</map>

@@ -11,6 +11,7 @@
 #include <mm/heap.h>
 
 #include "arch/x86_64/paging.h"
+#include "arch/x86_64/irq.h"
 #include "kernel/log.h"
 #include "kernel/panic.h"
 #include "mm/pmm.h"
@@ -96,6 +97,8 @@ void *kmalloc(size_t size)
 
     size = (size + 15) / 16 * 16;
 
+    uint64_t flags = irq_save();
+
     struct heap_block *best_fit = NULL;
 
     for (int i = 0; i < 2; i++) // Loop max of 2 times
@@ -115,21 +118,26 @@ void *kmalloc(size_t size)
         {
             split(best_fit, size); // Split the block into two parts
             best_fit->magic = HEAP_MAGIC_USED; // Mark the block as used
+            irq_restore(flags);
             return best_fit + 1; // Return the address of the allocated memory (block address + 32 bytes)
         }
 
         if (i == 1) // If the loop has run twice and still not found a suitable block...
         {
             LOG_ERROR("Failed to allocate memory!\n");
+            irq_restore(flags);
             return NULL;
         }
 
         if (heap_grow(size + 32) == 0) // If the heap failed to grow...
         {
             LOG_ERROR("Failed to grow heap!\n");
+            irq_restore(flags);
             return NULL;
         }
     }
+
+    irq_restore(flags);
 
     return NULL;
 }
@@ -143,6 +151,8 @@ int kfree(void *ptr)
         return -1;
     }
 
+    uint64_t flags = irq_save();
+
     struct heap_block *block = (struct heap_block *)((uint64_t)ptr - 32); // Get the address of the block header
 
     struct heap_block *pointer_test = first;
@@ -155,6 +165,7 @@ int kfree(void *ptr)
     if (pointer_test == NULL) // If the pointer is not valid...
     {
         LOG_ERROR("Invalid free! Pointer not found in heap\n");
+        irq_restore(flags);
         return -1;
     }
 
@@ -162,6 +173,7 @@ int kfree(void *ptr)
     if (block->magic == HEAP_MAGIC_FREE)
     {
         LOG_ERROR("Invalid Free! Double Free\n");
+        irq_restore(flags);
         return -1;
     }
 
@@ -177,6 +189,8 @@ int kfree(void *ptr)
 
     // Join surrounding free blocks
     coalesce(block);
+
+    irq_restore(flags);
 
     return 0;
 }

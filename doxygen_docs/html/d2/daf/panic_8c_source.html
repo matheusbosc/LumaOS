@@ -61,7 +61,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">LumaOS
-   &#160;<span id="projectnumber">v0.2.9</span>
+   &#160;<span id="projectnumber">v0.2.41</span>
    </div>
    <div id="projectbrief">An experimental x86-64 OS</div>
   </td>
@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d2/daf/panic_8
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_function" href="../../d0/d56/console_8c.html#a2161ea6995542b14e950c40e1209c9a7">set_bg_color</a>(COLOR_BLUE_BRIGHT);</div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_function" href="../../da/d28/kprintf_8h.html#a9030c2969952e08828b28561d13fa3d7">kvprintf</a>(txt, ap);  <span class="comment">// 3. Print location and message</span></div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_function" href="../../da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d">kprintf</a>(<span class="stringliteral">&quot;\nThread: %lu  %s\n&quot;</span>, current-&gt;id, current-&gt;name);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_function" href="../../da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d">kprintf</a>(<span class="stringliteral">&quot;\nThread: %lu  %s\n&quot;</span>, <a class="code hl_variable" href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a>-&gt;<a class="code hl_variable" href="../../db/da2/structtask.html#aa5eac2d77749b5a59f7091910a58222b">id</a>, <a class="code hl_variable" href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a>-&gt;<a class="code hl_variable" href="../../db/da2/structtask.html#ada4cb0b2f239f34d946c390f8b1f6bc1">name</a>);</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="comment">// 4. Print control registers, and stack and frame pointers</span></div>
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
@@ -293,7 +293,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d2/daf/panic_8
 <div class="ttc" id="akstring_8h_html_a09061231080cc647a4e74be9fe5b704d"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a09061231080cc647a4e74be9fe5b704d">strcat</a></div><div class="ttdeci">char * strcat(char *str1, const char *str2)</div><div class="ttdoc">Concatenates (joins) 2 strings.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00107">kstring.c:107</a></div></div>
 <div class="ttc" id="akstring_8h_html_a779cb3da2b28bf8c03b93d1ca6c8e62b"><div class="ttname"><a href="../../d7/d63/kstring_8h.html#a779cb3da2b28bf8c03b93d1ca6c8e62b">int_to_str</a></div><div class="ttdeci">char * int_to_str(uint64_t value, char *buff)</div><div class="ttdoc">Converts an integer to a string.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d19/kstring_8c_source.html#l00120">kstring.c:120</a></div></div>
 <div class="ttc" id="apanic_8h_html"><div class="ttname"><a href="../../df/d1f/panic_8h.html">panic.h</a></div><div class="ttdoc">Handler for kernel panics.</div></div>
-<div class="ttc" id="atask_8h_html"><div class="ttname"><a href="../../db/da4/task_8h.html">task.h</a></div><div class="ttdoc">Thread management and scheduling for the kernel.</div></div>
+<div class="ttc" id="astructtask_html_aa5eac2d77749b5a59f7091910a58222b"><div class="ttname"><a href="../../db/da2/structtask.html#aa5eac2d77749b5a59f7091910a58222b">task::id</a></div><div class="ttdeci">uint64_t id</div><div class="ttdoc">unique id (0 for the boot task)</div><div class="ttdef"><b>Definition</b> <a href="../../db/da4/task_8h_source.html#l00028">task.h:28</a></div></div>
+<div class="ttc" id="astructtask_html_ada4cb0b2f239f34d946c390f8b1f6bc1"><div class="ttname"><a href="../../db/da2/structtask.html#ada4cb0b2f239f34d946c390f8b1f6bc1">task::name</a></div><div class="ttdeci">char name[16]</div><div class="ttdoc">for debugging output</div><div class="ttdef"><b>Definition</b> <a href="../../db/da4/task_8h_source.html#l00044">task.h:44</a></div></div>
+<div class="ttc" id="atask_8h_html"><div class="ttname"><a href="../../db/da4/task_8h.html">task.h</a></div><div class="ttdoc">Thread management.</div></div>
+<div class="ttc" id="atask_8h_html_a760862703276b7327cec8ce3c47ecc60"><div class="ttname"><a href="../../db/da4/task_8h.html#a760862703276b7327cec8ce3c47ecc60">current</a></div><div class="ttdeci">struct task * current</div><div class="ttdoc">The currently running task.</div><div class="ttdef"><b>Definition</b> <a href="../../d3/d3f/task_8c_source.html#l00019">task.c:19</a></div></div>
 <div class="ttc" id="avars_8h_html"><div class="ttname"><a href="../../d5/d71/vars_8h.html">vars.h</a></div><div class="ttdoc">Kernel wide variables.</div></div>
 <div class="ttc" id="avars_8h_html_a1b358c794fec2bf9fcb58932ccab1ca9"><div class="ttname"><a href="../../d5/d71/vars_8h.html#a1b358c794fec2bf9fcb58932ccab1ca9">get_hddm_offset</a></div><div class="ttdeci">uint64_t get_hddm_offset(void)</div><div class="ttdoc">Gets the offset for the HDDM.</div><div class="ttdef"><b>Definition</b> <a href="../../da/d15/vars_8c_source.html#l00021">vars.c:21</a></div></div>
 </div><!-- fragment --></div><!-- contents -->

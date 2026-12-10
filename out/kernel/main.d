@@ -15,7 +15,7 @@ out/kernel/main.o: kernel/src/kernel/main.c \
  kernel/src/include/kernel/hexdump.h kernel/src/include/mm/pmm.h \
  kernel/src/include/mm/heap.h kernel/src/include/mm/vmm.h \
  kernel/src/include/arch/x86_64/apic.h kernel/src/include/kernel/task.h \
- kernel/src/include/lib/xoshiro256.h
+ kernel/src/include/kernel/sched.h kernel/src/include/lib/xoshiro256.h
 kernel/src/include/drivers/serial.h:
 kernel/src/include/arch/x86_64/io.h:
 kernel/src/include/drivers/console.h:
@@ -44,4 +44,5 @@ kernel/src/include/mm/heap.h:
 kernel/src/include/mm/vmm.h:
 kernel/src/include/arch/x86_64/apic.h:
 kernel/src/include/kernel/task.h:
+kernel/src/include/kernel/sched.h:
 kernel/src/include/lib/xoshiro256.h:

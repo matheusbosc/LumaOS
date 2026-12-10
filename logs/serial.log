@@ -8,102 +8,56 @@ BdsDxe: starting Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1
 [INFO]  Initializing GDT & IST.................PASS
 [INFO]  Getting Base Memory Data...............PASS
 [INFO]  Initializing Physical Memory Manager...PASS
-[INFO]  Initializing Virtual Memory Manager...PASS
-[INFO]  Initializing Heap Memory Manager...PASS
-[INFO]  Initializing IRQ and PIC Handlers......LVT_LINT0: 0b10000011100000000
-PASS
+[INFO]  Initializing Virtual Memory Manager....PASS
+[INFO]  Initializing Heap Memory Manager.......PASS
+[INFO]  Initializing IRQ and PIC Handlers......PASS
+[INFO]  Initializing Task System...............PASS
 [INFO]  ========= HEAP STATS =========
 [INFO]  Total bytes mapped: 16384
-[INFO]  Block count: 2
-[INFO]  Bytes used: 96
-[INFO]  Bytes free: 16224
-[INFO]  Largest block: 0xffffc80000000080, size 16224
+[INFO]  Block count: 3
+[INFO]  Bytes used: 256
+[INFO]  Bytes free: 16032
+[INFO]  Largest block: 0xffffc80000000140, size 16032
 [INFO]  ======= HEAP STATS END ========
 
 
-====== Task A ======
-= Run         0000 =
-= ID          0001 =
-====================
+[INFO]  Thread Test 1
+Thread Task A started
+Thread Task B started
+Thread Task C started
+Thread Task A finished
+Thread Task B finished
+Thread Task C finished
+Total Spread = 1.0%
+Task A Count: 502037238
+Task B Count: 507121947
+Task C Count: 502891730
+[INFO]  Thread Test 2
+Thread Test 2 Task A started
+Latency: 0 --> 0  (30)
+Thread Test 2 Task A finished
+[INFO]  Thread Test 3
+[INFO]  ========= HEAP STATS =========
+[INFO]  Total bytes mapped: 57344
+[INFO]  Block count: 3
+[INFO]  Bytes used: 256
+[INFO]  Bytes free: 56992
+[INFO]  Largest block: 0xffffc80000000140, size 56992
+[INFO]  ======= HEAP STATS END ========
 
-====== Task B ======
-= Run         0000 =
-= ID          0002 =
-====================
 
-====== Task A ======
-= Run         0001 =
-= ID          0001 =
-====================
-
-====== Task B ======
-= Run         0001 =
-= ID          0002 =
-====================
-
-====== Task A ======
-= Run         0002 =
-= ID          0001 =
-====================
-
-====== Task B ======
-= Run         0002 =
-= ID          0002 =
-====================
-
-====== Task A ======
-= Run         0003 =
-= ID          0001 =
-====================
-
-====== Task B ======
-= Run         0003 =
-= ID          0002 =
-====================
-
-====== Task A ======
-= Run         0004 =
-= ID          0001 =
-====================
-
-====== Task B ======
-= Run         0004 =
-= ID          0002 =
-====================
-
-Thread end====== Task B ======
-= Run         0005 =
-= ID          0002 =
-====================
-
-====== Task B ======
-= Run         0006 =
-= ID          0002 =
-====================
-
-====== Task B ======
-= Run         0007 =
-= ID          0002 =
-====================
-
-====== Task B ======
-= Run         0008 =
-= ID          0002 =
-====================
-
-====== Task B ======
-= Run         0009 =
-= ID          0002 =
-====================
-
-Thread end[INFO]  ========= HEAP STATS =========
-[INFO]  Total bytes mapped: 36864
-[INFO]  Block count: 2
-[INFO]  Bytes used: 96
-[INFO]  Bytes free: 36704
-[INFO]  Largest block: 0xffffc80000000080, size 36704
+Thread Test 3 Task A started
+Thread Test 3 Task A finished
+Thread Test 3 Task B started
+Thread Test 3 Task B finished
+[INFO]  ========= HEAP STATS =========
+[INFO]  Total bytes mapped: 57344
+[INFO]  Block count: 3
+[INFO]  Bytes used: 256
+[INFO]  Bytes free: 56992
+[INFO]  Largest block: 0xffffc80000000140, size 56992
 [INFO]  ======= HEAP STATS END ========
 
 
 [INFO]  LumaOS Initialization Complete!
-Press any key to continue...Uptime 0sUptime 1sUptime 2sUptime 3sUptime 4sUptime 5sUptime 6sUptime 7sUptime 8sUptime 9sUptime 10sUptime 11sUptime 12sUptime 13sUptime 14sUptime 15sUptime 16sUptime 17sUptime 18sUptime 19sUptime 20sUptime 21sUptime 22sUptime 23sUptime 24s
+Press any key to continue...Uptime 6sUptime 7sUptime 8sUptime 9sUptime 10sUptime 11sUptime 12sUptime 13sUptime 14sUptime 15sUptime 16sUptime 17sUptime 18sUptime 19sUptime 20sUptime 21sUptime 22sUptime 23sUptime 24sUptime 25sUptime 26sUptime 27sUptime 28sUptime 29sUptime 30sUptime 31sUptime 32sUptime 33sUptime 34s

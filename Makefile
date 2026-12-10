@@ -35,7 +35,7 @@ ISO    := out/lumaos_v$(VERSION).iso
 # This must match the "path:" line in limine.conf (boot():/boot/kernel).
 ISO_KERNEL := iso_root/kernel
 
-.PHONY: all build-iso create-iso increment-version run run-bios run-headless clean
+.PHONY: all build-iso create-iso increment-version run run-bios run-headless clean complete
 
 # the default target: build the ISO
 all: build-iso
@@ -68,6 +68,9 @@ create-iso: $(KERNEL) conf/limine.conf
 	mkdir -p iso_root/boot/limine iso_root/EFI/BOOT
 	cp $(KERNEL) $(ISO_KERNEL)
 	cp conf/limine.conf iso_root/boot/limine/
+	cd limine-bin/
+	@$(MAKE) clean && @$(MAKE) all
+	cd ../
 	cp limine-bin/limine-bios.sys limine-bin/limine-bios-cd.bin limine-bin/limine-uefi-cd.bin iso_root/boot/limine/
 	cp limine-bin/BOOTX64.EFI iso_root/EFI/BOOT/
 	xorriso -as mkisofs -R -r -J -b boot/limine/limine-bios-cd.bin \
@@ -88,14 +91,18 @@ increment-version:
 	@echo "Version incremented"
 
 # build and boot in QEMU (BIOS), with serial output in this terminal
-run-bios: create-iso
+run-bios:
 	qemu-system-x86_64 -cdrom $(ISO) -serial file:logs/serial.log -monitor stdio $(QEMU_ARGS)
 
-run: create-iso
+run:
 	qemu-system-x86_64 -cdrom $(ISO) -bios /usr/share/edk2/x64/OVMF.4m.fd -serial file:logs/serial.log -monitor stdio $(QEMU_ARGS)
 
-run-headless: create-iso
+run-headless:
 	qemu-system-x86_64 -cdrom $(ISO) -bios /usr/share/edk2/x64/OVMF.4m.fd -display none -vnc 192.168.2.15:0 -monitor stdio -serial file:logs/serial.log $(QEMU_ARGS)
+
+complete:
+	@$(MAKE) all
+	@$(MAKE) run
 
 # delete everything that was built
 clean:

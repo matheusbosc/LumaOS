@@ -61,7 +61,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">LumaOS
-   &#160;<span id="projectnumber">v0.2.9</span>
+   &#160;<span id="projectnumber">v0.2.41</span>
    </div>
    <div id="projectbrief">An experimental x86-64 OS</div>
   </td>
@@ -183,13 +183,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d0/d29/main_8c
 <code>#include &lt;<a class="el" href="../../d7/de4/pmm_8h_source.html">mm/pmm.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../da/ddb/heap_8h_source.html">mm/heap.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d1/d21/vmm_8h_source.html">mm/vmm.h</a>&gt;</code><br />
-<code>#include &quot;<a class="el" href="../../da/d41/apic_8h_source.html">arch/x86_64/apic.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../db/da4/task_8h_source.html">kernel/task.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../df/de7/xoshiro256_8h_source.html">lib/xoshiro256.h</a>&quot;</code><br />
+<code>#include &lt;<a class="el" href="../../da/d41/apic_8h_source.html">arch/x86_64/apic.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../db/da4/task_8h_source.html">kernel/task.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d7/d00/sched_8h_source.html">kernel/sched.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../df/de7/xoshiro256_8h_source.html">lib/xoshiro256.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for main.c:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d10/main_8c__incl.svg" width="2379" height="584"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d10/main_8c__incl.svg" width="2390" height="584"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="../../d0/d29/main_8c_source.html">Go to the source code of this file.</a></p>
@@ -203,10 +204,12 @@ Functions</h2></td></tr>
 <tr class="memitem:a69e8694f6ec19abb240e39fa00a36ec9" id="r_a69e8694f6ec19abb240e39fa00a36ec9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a69e8694f6ec19abb240e39fa00a36ec9">interrupt_system_init</a> (void)</td></tr>
 <tr class="memdesc:a69e8694f6ec19abb240e39fa00a36ec9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the interrupt system.  <br /></td></tr>
 <tr class="memitem:a4ca1475157d8c041b9c55b1fbc46ada1" id="r_a4ca1475157d8c041b9c55b1fbc46ada1"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4ca1475157d8c041b9c55b1fbc46ada1">memory_init</a> (void)</td></tr>
-<tr class="memdesc:a4ca1475157d8c041b9c55b1fbc46ada1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc).  <br /></td></tr>
+<tr class="memdesc:a4ca1475157d8c041b9c55b1fbc46ada1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc.).  <br /></td></tr>
 <tr class="memitem:a6aa1ec39fea4415e59a5fd09d9fc9093" id="r_a6aa1ec39fea4415e59a5fd09d9fc9093"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6aa1ec39fea4415e59a5fd09d9fc9093">gdt_idt_init</a> (void)</td></tr>
 <tr class="memdesc:a6aa1ec39fea4415e59a5fd09d9fc9093"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize and test the GDT &amp; IST.  <br /></td></tr>
 <tr class="memitem:a3df6b57609833129e406dc07a2b9c046" id="r_a3df6b57609833129e406dc07a2b9c046"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3df6b57609833129e406dc07a2b9c046">thread_test</a> (void *arg)</td></tr>
+<tr class="memitem:a5f64dc282ade892398fa874c30f5b2f8" id="r_a5f64dc282ade892398fa874c30f5b2f8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a5f64dc282ade892398fa874c30f5b2f8">thread_test2</a> (void *arg)</td></tr>
+<tr class="memitem:afaeaa3eed3245311c38bbcfd60d4f012" id="r_afaeaa3eed3245311c38bbcfd60d4f012"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afaeaa3eed3245311c38bbcfd60d4f012">thread_test3</a> (void *arg)</td></tr>
 <tr class="memitem:ad53a23b8a5861d8341bbe75ba77dabde" id="r_ad53a23b8a5861d8341bbe75ba77dabde"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad53a23b8a5861d8341bbe75ba77dabde">__attribute__</a> ((used, section(&quot;.limine_requests&quot;)))</td></tr>
 <tr class="memitem:ab1c2861a8a93bd8b10881a2fb57ed294" id="r_ab1c2861a8a93bd8b10881a2fb57ed294"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab1c2861a8a93bd8b10881a2fb57ed294">__attribute__</a> ((used, section(&quot;.limine_requests_end&quot;)))</td></tr>
 <tr class="memdesc:ab1c2861a8a93bd8b10881a2fb57ed294"><td class="mdescLeft">&#160;</td><td class="mdescRight">The main function called on OS boot.  <br /></td></tr>
@@ -242,7 +245,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00062">62</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00065">65</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 
 </div>
 </div>
@@ -263,11 +266,11 @@ Variables</h2></td></tr>
 
 <p>The main function called on OS boot. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00133">133</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00136">136</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d0/d29/main_8c_ab1c2861a8a93bd8b10881a2fb57ed294_cgraph.svg" width="1590" height="2070"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d0/d29/main_8c_ab1c2861a8a93bd8b10881a2fb57ed294_cgraph.svg" width="1280" height="2298"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -297,7 +300,7 @@ Here is the call graph for this function:</div>
 
 <p>Initialize and test the GDT &amp; IST. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00500">500</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00636">636</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -331,7 +334,7 @@ Here is the call graph for this function:</div>
 
 <p>Halts the CPU, outputs the uptime, and outputs the user input to the console. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00180">180</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00332">332</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -365,11 +368,11 @@ Here is the call graph for this function:</div>
 
 <p>Initialize the interrupt system. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00425">425</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00561">561</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d0/d29/main_8c_a69e8694f6ec19abb240e39fa00a36ec9_cgraph.svg" width="1819" height="1726"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d0/d29/main_8c_a69e8694f6ec19abb240e39fa00a36ec9_cgraph.svg" width="1619" height="1751"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -397,9 +400,9 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p>Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc). </p>
+<p>Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc.). </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00449">449</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00585">585</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -434,7 +437,7 @@ Here is the call graph for this function:</div>
 <p>Initialize the output systems (serial and framebuffer console) and parse any flags. </p>
 <dl class="section return"><dt>Returns</dt><dd>Was the initialization successful </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00324">324</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00460">460</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -466,7 +469,61 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00301">301</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00268">268</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="a5f64dc282ade892398fa874c30f5b2f8" name="a5f64dc282ade892398fa874c30f5b2f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f64dc282ade892398fa874c30f5b2f8">&#9670;&#160;</a></span>thread_test2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void thread_test2 </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>arg</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00297">297</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="afaeaa3eed3245311c38bbcfd60d4f012" name="afaeaa3eed3245311c38bbcfd60d4f012"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afaeaa3eed3245311c38bbcfd60d4f012">&#9670;&#160;</a></span>thread_test3()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void thread_test3 </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>arg</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00284">284</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 
 </div>
 </div>
@@ -541,7 +598,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00057">57</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d29/main_8c_source.html#l00060">60</a> of file <a class="el" href="../../d0/d29/main_8c_source.html">main.c</a>.</p>
 
 </div>
 </div>

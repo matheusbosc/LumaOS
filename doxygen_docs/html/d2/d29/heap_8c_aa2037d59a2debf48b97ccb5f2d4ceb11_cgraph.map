@@ -1,7 +1,13 @@
 <map id="kfree" name="kfree">
-<area shape="rect" id="Node000001" title="Frees a block of heap memory." alt="" coords="5,29,60,59"/>
-<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="12,29,9,20,11,11,20,5,33,3,46,5,55,14,49,14,44,10,32,8,22,10,16,14,14,20,17,29"/>
-<area shape="rect" id="Node000002" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="108,29,181,59"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="60,42,95,43,90,45,60,47"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="124,28,121,20,123,11,131,5,144,3,158,5,167,15,161,14,156,10,144,8,134,10,128,14,126,20,128,30"/>
+<area shape="rect" id="Node000001" title="Frees a block of heap memory." alt="" coords="5,107,60,136"/>
+<area shape="poly" id="edge7_Node000001_Node000001" title=" " alt="" coords="10,107,7,98,10,89,19,82,33,80,47,83,56,91,51,92,45,88,32,85,21,87,15,92,13,98,16,106"/>
+<area shape="rect" id="Node000002" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="115,29,188,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="54,104,106,69,115,66,111,69,109,73,57,108"/>
+<area shape="rect" id="Node000003" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="108,107,196,136"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="59,119,94,120,90,123,61,124"/>
+<area shape="rect" id="Node000004" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="116,184,188,214"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="58,134,117,174,113,177,56,139"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="130,29,127,20,130,11,138,5,152,3,167,5,175,14,170,14,164,10,152,8,140,10,134,14,132,20,135,29"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="130,106,127,98,130,89,138,82,152,80,167,83,175,91,170,91,164,88,152,85,140,87,134,92,132,98,135,107"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="130,183,127,175,130,166,138,160,152,157,167,160,175,169,170,168,164,165,152,163,140,165,134,169,132,175,135,185"/>
 </map>

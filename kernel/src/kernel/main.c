@@ -40,9 +40,10 @@
 #include <mm/heap.h>
 #include <mm/vmm.h>
 
-#include "arch/x86_64/apic.h"
-#include "kernel/task.h"
-#include "lib/xoshiro256.h"
+#include <arch/x86_64/apic.h>
+#include <kernel/task.h>
+#include <kernel/sched.h>
+#include <lib/xoshiro256.h>
 
 // Prototypes
 static void hcf(void);
@@ -51,6 +52,8 @@ static void interrupt_system_init(void);
 static void memory_init(void);
 static void gdt_idt_init(void);
 static void thread_test(void *arg);
+static void thread_test2(void *arg);
+static void thread_test3(void *arg);
 
 extern int font_type;
 
@@ -151,27 +154,161 @@ void kmain(void) {
     task_init();
 
     // Thread Testing:
-    heap_stats();
 
-    uint64_t runtimeA = 5;
-    uint64_t runtimeB = 10;
-    struct task *a = thread_create("Task A", thread_test, &runtimeA, false);
-    struct task *b = thread_create("Task B", thread_test, &runtimeB, false);
-
-    while (get_running_tasks() > 1)
     {
-        thread_yield();
+        // #1
+
+        LOG_INFO("Thread Test 1\n");
+
+        uint64_t results[3];
+
+        uint64_t end_time = timer_ticks + (timer_hz * 3);
+
+        results[0] = end_time;
+        results[1] = end_time;
+        results[2] = end_time;
+
+        struct task *a = thread_create("Task A", thread_test, &results[0], true);
+        struct task *b = thread_create("Task B", thread_test, &results[1], true);
+        struct task *c = thread_create("Task C", thread_test, &results[2], true);
+
+        while (a->state != TASK_DEAD &&
+               b->state != TASK_DEAD &&
+               c->state != TASK_DEAD)
+        {
+            thread_yield();
+        }
+
+        uint64_t max = results[0];
+        uint64_t min = results[0];
+        uint64_t average = 0;
+
+        for (int i = 0; i < 3; i++)
+        {
+            if (results[i] > max) max = results[i];
+            if (results[i] < min) min = results[i];
+            average += results[i];
+        }
+
+        average /= 3;
+
+        uint64_t spread = (max - min) * 10000 / average;
+        uint64_t whole_num = spread / 100;
+        uint64_t decimal_num = spread % 100;
+
+        kprintf("Total Spread = %lu.%lu%%\n", whole_num, decimal_num);
+        kprintf("Task A Count: %lu\n", results[0]);
+        kprintf("Task B Count: %lu\n", results[1]);
+        kprintf("Task C Count: %lu\n", results[2]);
+
+        thread_join(a);
+        thread_join(b);
+        thread_join(c);
     }
 
-    reap_dead_tasks();
+    {
+        // #2
 
-    heap_stats();
+        LOG_INFO("Thread Test 2\n");
+
+        struct task *a = thread_create("Test 2 Task A", thread_test2, NULL, true);
+
+        while (a->state != TASK_DEAD)
+        {
+            thread_yield();
+        }
+
+        thread_join(a);
+    }
+
+    {
+        // #3
+
+        LOG_INFO("Thread Test 3\n");
+
+        heap_stats();
+
+        struct task *a = thread_create("Test 3 Task A", thread_test3, NULL, true);
+        struct task *b = thread_create("Test 3 Task B", thread_test3, NULL, true);
+
+        while (a->state != TASK_DEAD &&
+               b->state != TASK_DEAD)
+        {
+            thread_yield();
+        }
+
+        thread_join(a);
+        thread_join(b);
+
+        heap_stats();
+    }
 
     // Initialization successful
     LOG_INFO("LumaOS Initialization Complete!\nPress any key to continue...");
     kbd_getchar();
 
     hcf(); // Halt
+}
+
+static void thread_test(void *arg)
+{
+    kprintf("Thread %s started\n", current->name);
+
+    uint64_t end_time = *(uint64_t *)arg;
+
+    *(uint64_t *)arg = 0;
+
+    while (timer_ticks < end_time)
+    {
+        *(uint64_t *)arg += 1;
+    }
+
+    kprintf("Thread %s finished\n", current->name);
+}
+
+static void thread_test3(void *arg)
+{
+    kprintf("Thread %s started\n", current->name);
+
+    for (int i = 0; i < 1000; i++)
+    {
+        void *alloc = kmalloc(16);
+        kfree(alloc);
+    }
+
+    kprintf("Thread %s finished\n", current->name);
+}
+
+static void thread_test2(void *arg)
+{
+    kprintf("Thread %s started\n", current->name);
+
+    uint64_t end_time = timer_ticks + (timer_hz * 3);
+
+    uint64_t largest_lateness = 0;
+    uint64_t lowest_lateness = UINT64_MAX;
+
+    uint64_t run_count = 0;
+
+    while (timer_ticks < end_time)
+    {
+        thread_sleep(100);
+
+        uint64_t ticks = timer_ticks;
+        uint64_t wake_tick = current->wake_tick;
+
+        if (largest_lateness < ticks - wake_tick)
+            largest_lateness = ticks - wake_tick;
+
+        if (lowest_lateness > ticks - wake_tick)
+            lowest_lateness = ticks - wake_tick;
+
+        run_count++;
+    }
+
+    kprintf("Latency: %ld --> %ld  (%ld)\n", lowest_lateness, largest_lateness, run_count);
+
+    kprintf("Thread %s finished\n", current->name);
 }
 
 /**
@@ -192,10 +329,11 @@ static void hcf(void) {
 
     uint64_t previous_second = 0;
 
-    previous_second = timer_ticks / 100;
+    previous_second = timer_ticks / timer_hz;
     // Print uptime
     uint64_t flags = irq_save(); // Save IRQ
     kprintf("Uptime %lds\r", previous_second); // Print
+
     irq_restore(flags); // Restore IRQ
 
 
@@ -219,11 +357,12 @@ static void hcf(void) {
                     main_console.cursor_row = main_console.rows - 1;
                     main_console.cursor_col = 0;
 
-                    previous_second = timer_ticks / 100;
+                    previous_second = timer_ticks / timer_hz;
 
                     // Print uptime
                     uint64_t flags = irq_save(); // Save IRQ
                     kprintf("Uptime %lds\r", previous_second); // Print
+
 
                     irq_restore(flags); // Restore IRQ
 
@@ -267,11 +406,12 @@ static void hcf(void) {
                 main_console.cursor_row = main_console.rows - 1;
                 main_console.cursor_col = 0;
 
-                previous_second = timer_ticks / 100;
+                previous_second = timer_ticks / timer_hz;
 
                 // Print uptime
                 uint64_t flags = irq_save(); // Save IRQ
                 kprintf("Uptime %lds\r", previous_second); // Print
+
 
                 irq_restore(flags); // Restore IRQ
             } else {
@@ -286,30 +426,15 @@ static void hcf(void) {
             
         }
 
-        if (timer_ticks / 100 != previous_second)
+        if (timer_ticks / timer_hz != previous_second)
         {
-            previous_second = timer_ticks / 100;
+            previous_second = timer_ticks / timer_hz;
             // Print uptime
             uint64_t flags = irq_save(); // Save IRQ
             kprintf("Uptime %lds\r", previous_second); // Print
 
             irq_restore(flags); // Restore IRQ
         }
-    }
-}
-
-static void thread_test(void *arg)
-{
-    for (uint64_t i = 0; i < *(uint64_t *)arg; i++)
-    {
-        kprintf("====== %16s ======\n"
-                     "= Run         %4lu =\n"
-                     "= ID          %4lu =\n"
-                     "====================\n\n", current->name, i, current->id);
-
-        //ksleep(1000);
-
-        thread_yield();
     }
 }
 
@@ -440,7 +565,7 @@ static void interrupt_system_init(void)
 }
 
 /**
- * Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc)
+ * Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc.)
  */
 static void memory_init(void)
 {
@@ -475,7 +600,7 @@ static void memory_init(void)
     kprintf("\033[92mPASS\n");
 
     // ------ Virtual Memory Manager ------
-    LOG_INFO("Initializing Virtual Memory Manager...");
+    LOG_INFO("Initializing Virtual Memory Manager....");
 
     vmm_init();
     vmm_add_region(0xFFFFC00000000000, 0xFFFFC00000000000 + 0x10000, PTE_WRITABLE); // Add a region for the kernel
@@ -483,7 +608,7 @@ static void memory_init(void)
     kprintf("\033[92mPASS\n");
 
     // ------ Heap Memory Manager ------
-    LOG_INFO("Initializing Heap Memory Manager...");
+    LOG_INFO("Initializing Heap Memory Manager.......");
 
     heap_init();
 

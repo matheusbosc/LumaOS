@@ -1,6 +1,6 @@
 /**
  * @file task.c
- * @brief Thread management and scheduling for the kernel
+ * @brief Thread management
  *
  * @author Matheus Boscariol
  * @since 05/12/2026
@@ -8,13 +8,18 @@
  */
 
 #include <kernel/task.h>
+#include <kernel/sched.h>
 
 #include "arch/x86_64/irq.h"
+#include "kernel/log.h"
 #include "lib/kstring.h"
 #include "mm/heap.h"
 
 /// The currently active task
 struct task *current;
+
+/// Idle task
+struct task *idle;
 
 /// The first task in the linked list
 struct task *head;
@@ -53,6 +58,9 @@ struct task *thread_create(const char *name, thread_entry_t entry, void *arg, bo
     task->cr3 = current->cr3;
     task->state = TASK_READY;
     task->joinable = joinable;
+    task->wake_tick = 0;
+    task->ticks_left = 0;
+    task->total_runtime_ticks = 0;
 
     // Name
     uint8_t len_tmp = strlen(name) + 1;
@@ -98,6 +106,16 @@ struct task *thread_create(const char *name, thread_entry_t entry, void *arg, bo
     return task;
 }
 
+/**
+ * Run the idle thread
+ * @param arg The argument passed in by the thread (unused)
+ */
+static void idle_thread(void *arg) {
+    for (;;) {
+        asm volatile ("sti\nhlt");
+    }
+}
+
 struct task *find_task(uint64_t id)
 {
     if (id >= total_tasks) return NULL;
@@ -114,12 +132,17 @@ struct task *find_task(uint64_t id)
 
 void task_init()
 {
+    LOG_INFO("Initializing Task System...............");
     struct task *boot = kmalloc(sizeof(struct task));
     boot->state = TASK_RUNNING;
     boot->stack_base = NULL;
     boot->rsp = 0;
     boot->cr3 = 0;
     boot->joinable = false;
+    boot->wake_tick = 0;
+    boot->ticks_left = 0;
+    boot->total_runtime_ticks = 0;
+
 
     uint64_t cr3;
     asm volatile ("mov %%cr3, %0" : "=r"(cr3));
@@ -139,30 +162,34 @@ void task_init()
     boot->next = boot;
     boot->prev = boot;
     current = boot;
+
+    idle = kmalloc(sizeof(struct task));
+    idle->state = TASK_READY;
+    idle->stack_base = NULL;
+    idle->rsp = 0;
+    idle->cr3 = current->cr3;
+    idle->joinable = false;
+    idle->ticks_left = 0;
+    idle->wake_tick = 0;
+    idle->ticks_left = 0;
+    idle->total_runtime_ticks = 0;
+
+
+    // Set ID
+    idle->id = total_tasks;
+    total_tasks++;
+
+    // Set name
+    char* name2 = "init";
+    memcpy(idle->name, name2, 6);
+    kprintf("\033[92mPASS\n");
 }
 
 void thread_yield()
 {
     uint64_t flags = irq_save();
 
-    struct task *prev = current;
-    struct task *next = pick_next(prev);
-
-    if (next == prev)
-    {
-        irq_restore(flags);
-        return;
-    }
-
-    if (prev->state == TASK_RUNNING)
-    {
-        prev->state = TASK_READY;
-    }
-
-    next->state = TASK_RUNNING;
-    current = next;
-
-    switch_context(&prev->rsp, next->rsp);
+    schedule();
 
     reap_dead_tasks();
 
@@ -173,7 +200,7 @@ struct task *pick_next(struct task *prev)
 {
     struct task *cur = prev->next;
 
-    while (cur != prev)
+    while ((prev == idle ? cur != prev->next : cur != prev))
     {
         if (cur->state == TASK_READY)
         {
@@ -182,7 +209,10 @@ struct task *pick_next(struct task *prev)
         cur = cur->next;
     }
 
-    return prev;
+    if (prev->state != TASK_READY)
+        return idle;
+    else
+        return prev;
 }
 
 void thread_exit()

@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['original_5fbg_5fcolor_0',['original_bg_color',['../df/d87/structconsole.html#a5e2c2a0943304ff9573b290bb72cf9aa',1,'console']]],
-  ['original_5ffg_5fcolor_1',['original_fg_color',['../df/d87/structconsole.html#a7ad5d0477cb0453fce3ec47aae36086c',1,'console']]]
+  ['log_5fenable_5fdebug_0',['LOG_ENABLE_DEBUG',['../d7/df8/log_8c.html#a69fd8977c77d88d6f63f1e0b160380da',1,'log.c']]]
 ];

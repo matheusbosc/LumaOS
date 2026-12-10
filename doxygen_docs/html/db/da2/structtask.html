@@ -61,7 +61,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">LumaOS
-   &#160;<span id="projectnumber">v0.2.9</span>
+   &#160;<span id="projectnumber">v0.2.41</span>
    </div>
    <div id="projectbrief">An experimental x86-64 OS</div>
   </td>
@@ -160,19 +160,37 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('db/da2/structt
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
 <tr class="memitem:a35ade7e509df26ca8f55ba348f11a50d" id="r_a35ade7e509df26ca8f55ba348f11a50d"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a35ade7e509df26ca8f55ba348f11a50d">rsp</a></td></tr>
+<tr class="memdesc:a35ade7e509df26ca8f55ba348f11a50d"><td class="mdescLeft">&#160;</td><td class="mdescRight">saved kernel stack pointer; only meaningful while the task is NOT running  <br /></td></tr>
 <tr class="memitem:aa5eac2d77749b5a59f7091910a58222b" id="r_aa5eac2d77749b5a59f7091910a58222b"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#aa5eac2d77749b5a59f7091910a58222b">id</a></td></tr>
-<tr class="memitem:a630bbee5088d9548a792f47998ad87ee" id="r_a630bbee5088d9548a792f47998ad87ee"><td class="memItemLeft">enum task_state&#160;</td><td class="memItemRight"><a class="el" href="#a630bbee5088d9548a792f47998ad87ee">state</a></td></tr>
+<tr class="memdesc:aa5eac2d77749b5a59f7091910a58222b"><td class="mdescLeft">&#160;</td><td class="mdescRight">unique id (0 for the boot task)  <br /></td></tr>
+<tr class="memitem:a630bbee5088d9548a792f47998ad87ee" id="r_a630bbee5088d9548a792f47998ad87ee"><td class="memItemLeft">enum <a class="el" href="../../db/da4/task_8h.html#a46c7ab5dd73831ee98458db0a68fc4a2">task_state</a>&#160;</td><td class="memItemRight"><a class="el" href="#a630bbee5088d9548a792f47998ad87ee">state</a></td></tr>
+<tr class="memdesc:a630bbee5088d9548a792f47998ad87ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">The current state of the task.  <br /></td></tr>
 <tr class="memitem:a911888d865bbc48d167fb041808370f9" id="r_a911888d865bbc48d167fb041808370f9"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#a911888d865bbc48d167fb041808370f9">stack_base</a></td></tr>
+<tr class="memdesc:a911888d865bbc48d167fb041808370f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">lowest address of the kernel stack (from kmalloc), NULL for the boot task  <br /></td></tr>
 <tr class="memitem:a400d4a3e8e02653b74135032a5b5fded" id="r_a400d4a3e8e02653b74135032a5b5fded"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a400d4a3e8e02653b74135032a5b5fded">stack_size</a></td></tr>
+<tr class="memdesc:a400d4a3e8e02653b74135032a5b5fded"><td class="mdescLeft">&#160;</td><td class="mdescRight">in bytes  <br /></td></tr>
 <tr class="memitem:ab7280365751c95258b1b196a7ae2b85b" id="r_ab7280365751c95258b1b196a7ae2b85b"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#ab7280365751c95258b1b196a7ae2b85b">cr3</a></td></tr>
+<tr class="memdesc:ab7280365751c95258b1b196a7ae2b85b"><td class="mdescLeft">&#160;</td><td class="mdescRight">physical address of the top-level page table (the kernel's, for now)  <br /></td></tr>
 <tr class="memitem:a3f2c7149983c28824baf1aebdfa7af98" id="r_a3f2c7149983c28824baf1aebdfa7af98"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a3f2c7149983c28824baf1aebdfa7af98">next</a></td></tr>
+<tr class="memdesc:a3f2c7149983c28824baf1aebdfa7af98"><td class="mdescLeft">&#160;</td><td class="mdescRight">next task in the circular run list  <br /></td></tr>
 <tr class="memitem:ab6d887b77484f16194703eafdf21b20e" id="r_ab6d887b77484f16194703eafdf21b20e"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ab6d887b77484f16194703eafdf21b20e">prev</a></td></tr>
+<tr class="memdesc:ab6d887b77484f16194703eafdf21b20e"><td class="mdescLeft">&#160;</td><td class="mdescRight">previous task in the circular run list  <br /></td></tr>
 <tr class="memitem:adea0460ede5bcd879386fe1b035e0e31" id="r_adea0460ede5bcd879386fe1b035e0e31"><td class="memItemLeft">struct <a class="el" href="../../db/da2/structtask.html">task</a> *&#160;</td><td class="memItemRight"><a class="el" href="#adea0460ede5bcd879386fe1b035e0e31">dead_next</a></td></tr>
+<tr class="memdesc:adea0460ede5bcd879386fe1b035e0e31"><td class="mdescLeft">&#160;</td><td class="mdescRight">link for the list of finished tasks waiting to be freed  <br /></td></tr>
 <tr class="memitem:ada4cb0b2f239f34d946c390f8b1f6bc1" id="r_ada4cb0b2f239f34d946c390f8b1f6bc1"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="#ada4cb0b2f239f34d946c390f8b1f6bc1">name</a> [16]</td></tr>
+<tr class="memdesc:ada4cb0b2f239f34d946c390f8b1f6bc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">for debugging output  <br /></td></tr>
+<tr class="memitem:a4915f9ccaf818a77265d42541f999080" id="r_a4915f9ccaf818a77265d42541f999080"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4915f9ccaf818a77265d42541f999080">joinable</a></td></tr>
+<tr class="memdesc:a4915f9ccaf818a77265d42541f999080"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the task joinable or detached?  <br /></td></tr>
+<tr class="memitem:afce3bc6ebc0f5555dc46051befef65be" id="r_afce3bc6ebc0f5555dc46051befef65be"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#afce3bc6ebc0f5555dc46051befef65be">ticks_left</a></td></tr>
+<tr class="memdesc:afce3bc6ebc0f5555dc46051befef65be"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many ticks until execution is complete.  <br /></td></tr>
+<tr class="memitem:a063fdc3f4b7cc1e5ca342fa4559fe135" id="r_a063fdc3f4b7cc1e5ca342fa4559fe135"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a063fdc3f4b7cc1e5ca342fa4559fe135">wake_tick</a></td></tr>
+<tr class="memdesc:a063fdc3f4b7cc1e5ca342fa4559fe135"><td class="mdescLeft">&#160;</td><td class="mdescRight">When blocked, how many ticks until it is ready again.  <br /></td></tr>
+<tr class="memitem:a7adc5c5f55eedc44bc1ee6b6ec181a18" id="r_a7adc5c5f55eedc44bc1ee6b6ec181a18"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a7adc5c5f55eedc44bc1ee6b6ec181a18">total_runtime_ticks</a></td></tr>
+<tr class="memdesc:a7adc5c5f55eedc44bc1ee6b6ec181a18"><td class="mdescLeft">&#160;</td><td class="mdescRight">How long the task has been running in total.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00021">21</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00024">24</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
 <a id="ab7280365751c95258b1b196a7ae2b85b" name="ab7280365751c95258b1b196a7ae2b85b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab7280365751c95258b1b196a7ae2b85b">&#9670;&#160;</a></span>cr3</h2>
@@ -186,7 +204,9 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00027">27</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>physical address of the top-level page table (the kernel's, for now) </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00036">36</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -202,7 +222,9 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00030">30</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>link for the list of finished tasks waiting to be freed </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00042">42</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -218,7 +240,27 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00023">23</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>unique id (0 for the boot task) </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00028">28</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+
+</div>
+</div>
+<a id="a4915f9ccaf818a77265d42541f999080" name="a4915f9ccaf818a77265d42541f999080"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4915f9ccaf818a77265d42541f999080">&#9670;&#160;</a></span>joinable</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool task::joinable</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Is the task joinable or detached? </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00046">46</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -234,7 +276,9 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00031">31</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>for debugging output </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00044">44</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -250,7 +294,9 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00028">28</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>next task in the circular run list </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00038">38</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -266,7 +312,9 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00029">29</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>previous task in the circular run list </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00040">40</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -282,7 +330,9 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00022">22</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>saved kernel stack pointer; only meaningful while the task is NOT running </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00026">26</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -298,7 +348,9 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00025">25</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>lowest address of the kernel stack (from kmalloc), NULL for the boot task </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00032">32</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -314,7 +366,9 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00026">26</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>in bytes </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00034">34</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
@@ -325,12 +379,68 @@ Data Fields</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum task_state task::state</td>
+          <td class="memname">enum <a class="el" href="../../db/da4/task_8h.html#a46c7ab5dd73831ee98458db0a68fc4a2">task_state</a> task::state</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00024">24</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+<p>The current state of the task. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00030">30</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+
+</div>
+</div>
+<a id="afce3bc6ebc0f5555dc46051befef65be" name="afce3bc6ebc0f5555dc46051befef65be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afce3bc6ebc0f5555dc46051befef65be">&#9670;&#160;</a></span>ticks_left</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t task::ticks_left</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>How many ticks until execution is complete. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00048">48</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+
+</div>
+</div>
+<a id="a7adc5c5f55eedc44bc1ee6b6ec181a18" name="a7adc5c5f55eedc44bc1ee6b6ec181a18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7adc5c5f55eedc44bc1ee6b6ec181a18">&#9670;&#160;</a></span>total_runtime_ticks</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t task::total_runtime_ticks</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>How long the task has been running in total. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00052">52</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
+
+</div>
+</div>
+<a id="a063fdc3f4b7cc1e5ca342fa4559fe135" name="a063fdc3f4b7cc1e5ca342fa4559fe135"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a063fdc3f4b7cc1e5ca342fa4559fe135">&#9670;&#160;</a></span>wake_tick</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t task::wake_tick</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>When blocked, how many ticks until it is ready again. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../db/da4/task_8h_source.html#l00050">50</a> of file <a class="el" href="../../db/da4/task_8h_source.html">task.h</a>.</p>
 
 </div>
 </div>
