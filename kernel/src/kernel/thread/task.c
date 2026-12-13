@@ -61,6 +61,7 @@ struct task *thread_create(const char *name, thread_entry_t entry, void *arg, bo
     task->wake_tick = 0;
     task->ticks_left = 0;
     task->total_runtime_ticks = 0;
+    task->wait_next = NULL;
 
     // Name
     uint8_t len_tmp = strlen(name) + 1;
@@ -142,6 +143,7 @@ void task_init()
     boot->wake_tick = 0;
     boot->ticks_left = 0;
     boot->total_runtime_ticks = 0;
+    boot->wait_next = NULL;
 
 
     uint64_t cr3;
@@ -173,7 +175,7 @@ void task_init()
     idle->wake_tick = 0;
     idle->ticks_left = 0;
     idle->total_runtime_ticks = 0;
-
+    idle->wait_next = NULL;
 
     // Set ID
     idle->id = total_tasks;
@@ -211,8 +213,8 @@ struct task *pick_next(struct task *prev)
 
     if (prev->state != TASK_READY)
         return idle;
-    else
-        return prev;
+
+    return prev;
 }
 
 void thread_exit()

@@ -19,7 +19,7 @@
 typedef void (*thread_entry_t)(void *arg);
 
 /// The possible states of a task
-enum task_state { TASK_READY, TASK_RUNNING, TASK_BLOCKED, TASK_DEAD };
+enum task_state { TASK_READY, TASK_RUNNING, TASK_BLOCKED, TASK_DEAD, TASK_WAITING };
 
 struct task {
     /// saved kernel stack pointer; only meaningful while the task is NOT running
@@ -40,6 +40,8 @@ struct task {
     struct task *prev;
     /// link for the list of finished tasks waiting to be freed
     struct task *dead_next;
+    /// linked list of tasks waiting for the same mutex / job
+    struct task *wait_next;
     /// for debugging output
     char name[16];
     /// Is the task joinable or detached?
