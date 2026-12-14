@@ -43,6 +43,10 @@
 #include <kernel/sched.h>
 #include <lib/xoshiro256.h>
 
+#include "kernel/mutex.h"
+#include "kernel/semaphore.h"
+#include "kernel/spinlock.h"
+
 // Prototypes
 static void hcf(void);
 static bool output_init(void);

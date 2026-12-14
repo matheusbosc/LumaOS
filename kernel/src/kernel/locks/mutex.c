@@ -43,10 +43,17 @@ void mutex_lock(struct mutex *m)
             current->wait_next = NULL;
         }
 
+        current->mutex = m;
+
         current->wake_tick = UINT64_MAX;
         current->state = TASK_WAITING;
+        spin_unlock(&m->lock);
         schedule();
+        spin_lock(&m->lock);
     }
+
+    current->mutex = m;
+    current->wait_next = NULL;
 
     m->owner = current;
     spin_unlock_irq_restore(&m->lock,flags);
@@ -64,19 +71,14 @@ int mutex_unlock(struct mutex *m)
         return -1;
     }
 
+    m->owner->mutex = NULL;
     m->owner = NULL;
 
     if (m->waiters_head != NULL)
     {
-        struct task *t = m->waiters_head;
-
-        while (t != NULL)
-        {
-            m->waiters_head = t->wait_next;
-            t->state = TASK_READY;
-            t->wait_next = NULL;
-            t = m->waiters_head;
-        }
+        m->waiters_head->state = TASK_READY;
+        m->waiters_head = m->waiters_head->wait_next;
+        m->waiters_head->mutex = m;
     }
 
     m->waiters_head = NULL;

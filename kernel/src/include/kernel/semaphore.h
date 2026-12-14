@@ -13,14 +13,28 @@
 #include <stdint.h>
 #include "spinlock.h"
 
+/// The semaphore structure
 struct semaphore {
-    int64_t count;                    // units available
+    /// Units available
+    int64_t count;
+    /// The head of the wait list
     struct task *waiters_head;
+    /// The tail of the wait list
     struct task *waiters_tail;
+    /// A lock to protect the wait list
     spinlock_t lock;
 };
 
+/**
+ * Wait on a semaphore
+ * @param s The semaphore to wait on
+ */
 void sem_wait(struct semaphore *s);
+
+/**
+ * Post to a semaphore
+ * @param s The semaphore to post to
+ */
 void sem_post(struct semaphore *s);
 
 #endif

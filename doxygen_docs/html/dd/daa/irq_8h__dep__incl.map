@@ -1,19 +1,21 @@
 <map id="kernel/src/include/arch/x86_64/irq.h" name="kernel/src/include/arch/x86_64/irq.h">
-<area shape="rect" id="Node000001" title="IRQ Handler and utilities." alt="" coords="592,5,727,54"/>
+<area shape="rect" id="Node000001" title="IRQ Handler and utilities." alt="" coords="676,5,811,54"/>
 <area shape="rect" id="Node000002" href="$d5/d05/idt_8c.html" title="Initializes and holds the IDT for the kernel." alt="" coords="5,102,148,151"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="574,40,386,66,161,105,149,107,148,102,160,99,385,61,579,39"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="657,38,434,63,297,81,161,105,149,107,148,102,160,99,296,76,433,58,662,37"/>
 <area shape="rect" id="Node000003" href="$dd/de7/irq_8c.html" title="IRQ Handler and utilities." alt="" coords="172,102,314,151"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="579,47,328,105,315,108,314,103,327,99,573,48"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="657,43,505,70,328,105,315,107,314,102,327,99,504,65,663,42"/>
 <area shape="rect" id="Node000004" href="$d6/dbf/pit_8c.html" title="Handles timer interrupts from the PIT (Programmable Interrupt Timer)." alt="" coords="339,102,481,151"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="585,59,473,104,471,99,580,60"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="663,54,482,107,481,102,658,55"/>
 <area shape="rect" id="Node000005" href="$de/dbd/keyboard_8c.html" title="Handler and utilities for the keyboard." alt="" coords="505,102,637,151"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="630,64,595,104,592,99,625,66"/>
-<area shape="rect" id="Node000006" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="662,112,835,141"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="693,63,738,112,733,110,691,68"/>
-<area shape="rect" id="Node000007" href="$db/dbe/sched_8c_source.html" title=" " alt="" coords="859,102,1033,151"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="742,55,877,102,871,101,741,61"/>
-<area shape="rect" id="Node000008" href="$d3/d3f/task_8c.html" title="Thread management." alt="" coords="1057,102,1232,151"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="743,43,1045,99,1059,105,1054,104,1044,105,742,48"/>
-<area shape="rect" id="Node000009" href="$d2/d29/heap_8c.html" title="Heap memory manager." alt="" coords="1256,112,1414,141"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="743,35,969,59,1107,77,1244,99,1286,111,1281,111,1243,105,1106,82,969,64,742,41"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="689,61,615,104,613,99,684,63"/>
+<area shape="rect" id="Node000006" href="$d3/d2d/spinlock_8c.html" title="Locking using a spinlock." alt="" coords="662,102,825,151"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="745,67,745,103,741,100,741,71"/>
+<area shape="rect" id="Node000007" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="848,112,1022,141"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="805,59,909,111,904,111,804,64"/>
+<area shape="rect" id="Node000008" href="$db/dbe/sched_8c_source.html" title=" " alt="" coords="1045,102,1220,151"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="826,48,1047,104,1042,104,826,54"/>
+<area shape="rect" id="Node000009" href="$d3/d3f/task_8c.html" title="Thread management." alt="" coords="1244,102,1418,151"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="826,38,1013,64,1232,99,1246,105,1241,104,1231,105,1012,69,826,44"/>
+<area shape="rect" id="Node000010" href="$d2/d29/heap_8c.html" title="Heap memory manager." alt="" coords="1443,112,1601,141"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="827,33,1096,55,1263,74,1430,99,1474,111,1468,111,1429,105,1262,79,1096,60,826,38"/>
 </map>

@@ -1,0 +1,7 @@
+<map id="kernel/src/include/kernel/semaphore.h" name="kernel/src/include/kernel/semaphore.h">
+<area shape="rect" id="Node000001" title="Locking using a semaphore." alt="" coords="106,5,260,54"/>
+<area shape="rect" id="Node000002" href="$df/d3f/semaphore_8c.html" title="Locking using a semaphore." alt="" coords="5,102,169,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,64,113,103,109,99,146,66"/>
+<area shape="rect" id="Node000003" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="192,112,366,141"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="219,62,267,111,262,111,217,67"/>
+</map>

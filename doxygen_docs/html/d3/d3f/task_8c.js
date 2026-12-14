@@ -9,6 +9,7 @@ var task_8c =
     [ "thread_create", "d3/d3f/task_8c.html#acc22a6281011a432368c22e5b089ebc8", null ],
     [ "thread_exit", "d3/d3f/task_8c.html#ac574f92ef7dce87ce16800cd8fc54be5", null ],
     [ "thread_join", "d3/d3f/task_8c.html#aa4a3fe7941445be0109cf08d80e6a767", null ],
+    [ "thread_kill", "d3/d3f/task_8c.html#af99dc3f3130baa05820ab311ccb92f97", null ],
     [ "thread_yield", "d3/d3f/task_8c.html#a8509e036500f28148d973ac73dd9d5d8", null ],
     [ "current", "d3/d3f/task_8c.html#a760862703276b7327cec8ce3c47ecc60", null ],
     [ "dead", "d3/d3f/task_8c.html#ae8d472784bea2fdb158c04ca15da11ba", null ],

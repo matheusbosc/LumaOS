@@ -63,11 +63,16 @@ var annotated_dup =
     [ "limine_video_mode", "d1/d63/structlimine__video__mode.html", null ],
     [ "limine_x86_64_keep_iommu_request", "da/da6/structlimine__x86__64__keep__iommu__request.html", null ],
     [ "limine_x86_64_keep_iommu_response", "d4/dce/structlimine__x86__64__keep__iommu__response.html", null ],
+    [ "mutex", "d1/d34/structmutex.html", "d1/d34/structmutex" ],
     [ "pmm_state", "d6/d47/structpmm__state.html", "d6/d47/structpmm__state" ],
     [ "psf1_header", "d4/d4f/structpsf1__header.html", null ],
     [ "psf2_header", "df/ded/structpsf2__header.html", null ],
     [ "rgb", "df/d80/structrgb.html", null ],
+    [ "semaphore", "d1/df3/structsemaphore.html", null ],
+    [ "sp_t_thread_info", "d3/db3/structsp__t__thread__info.html", null ],
+    [ "spinlock_t", "d9/dda/structspinlock__t.html", null ],
     [ "task", "db/da2/structtask.html", "db/da2/structtask" ],
+    [ "task_list_2", "d6/d6c/structtask__list__2.html", null ],
     [ "vmm_region", "d8/db8/structvmm__region.html", "d8/db8/structvmm__region" ],
     [ "xoshiro256ss_t", "dd/db2/structxoshiro256ss__t.html", null ]
 ];

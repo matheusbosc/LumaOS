@@ -1,0 +1,17 @@
+<map id="kernel/src/include/kernel/spinlock.h" name="kernel/src/include/kernel/spinlock.h">
+<area shape="rect" id="Node000001" title="Locking using a spinlock." alt="" coords="270,5,402,54"/>
+<area shape="rect" id="Node000002" href="$d0/df8/mutex_8h.html" title="Locking using mutual exclusion." alt="" coords="109,102,241,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="281,64,217,104,214,99,285,61"/>
+<area shape="rect" id="Node000004" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="192,208,366,238"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="321,66,308,103,293,161,283,209,279,206,288,160,303,101,317,70"/>
+<area shape="rect" id="Node000005" href="$d6/dc6/semaphore_8h.html" title="Locking using a semaphore." alt="" coords="317,102,470,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="359,65,382,102,377,101,357,70"/>
+<area shape="rect" id="Node000007" href="$d3/d2d/spinlock_8c.html" title="Locking using a spinlock." alt="" coords="495,102,658,151"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="411,57,519,101,514,102,410,63"/>
+<area shape="rect" id="Node000003" href="$d8/d62/mutex_8c.html" title="Locking using mutual exclusion." alt="" coords="5,199,169,247"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="145,161,111,200,107,196,141,163"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="213,159,266,208,261,208,211,164"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="356,160,297,210,295,205,351,161"/>
+<area shape="rect" id="Node000006" href="$df/d3f/semaphore_8c.html" title="Locking using a semaphore." alt="" coords="389,199,553,247"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="424,160,454,199,449,197,421,165"/>
+</map>

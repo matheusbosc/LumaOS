@@ -42,6 +42,10 @@ struct task {
     struct task *dead_next;
     /// linked list of tasks waiting for the same mutex / job
     struct task *wait_next;
+    /// the mutex the task is waiting on
+    struct mutex *mutex;
+    /// the semaphore the task is waiting on
+    struct semaphore *semaphore;
     /// for debugging output
     char name[16];
     /// Is the task joinable or detached?
@@ -52,6 +56,8 @@ struct task {
     uint64_t wake_tick;
     /// How long the task has been running in total
     uint64_t total_runtime_ticks;
+    /// The thread that created this thread
+    struct task *parent;
 };
 
 /// The currently running task
@@ -97,6 +103,12 @@ void thread_yield();
  * Exits the current task and mark it as done
  */
 void thread_exit();
+
+/**
+ * Kills a thread. The current thread must be the parent of the thread to kill
+ * @param t The thread to kill
+ */
+void thread_kill(struct task *t);
 
 /**
  * Remove all detached, finished tasks from the task list and free their resources

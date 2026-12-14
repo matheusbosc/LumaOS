@@ -1,0 +1,8 @@
+<map id="kernel/src/include/kernel/semaphore.h" name="kernel/src/include/kernel/semaphore.h">
+<area shape="rect" id="Node000001" title="Locking using a semaphore." alt="" coords="5,5,159,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="48,180,116,209"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,52,72,91,71,131,77,165,72,164,66,132,67,91,75,57"/>
+<area shape="rect" id="Node000003" href="$df/d63/spinlock_8h.html" title="Locking using a spinlock." alt="" coords="81,102,163,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="94,52,111,87,106,88,92,57"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="117,131,99,167,95,164,112,134"/>
+</map>

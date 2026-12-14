@@ -12,36 +12,38 @@
 
 #include "arch/x86_64/irq.h"
 #include "kernel/log.h"
+#include "kernel/mutex.h"
+#include "kernel/semaphore.h"
 #include "lib/kstring.h"
 #include "mm/heap.h"
 
 /// The currently active task
-struct task *current;
+struct task* current;
 
 /// Idle task
-struct task *idle;
+struct task* idle;
 
 /// The first task in the linked list
-struct task *head;
+struct task* head;
 
 /// The last task in the linked list
-struct task *tail;
+struct task* tail;
 
 /// First dead task in the linked list
-struct task *dead;
+struct task* dead;
 
 /// Total number of tasks
 static uint64_t total_tasks = 0;
 
 extern void thread_trampoline(void);
-extern void switch_context(uint64_t *old_rsp, uint64_t new_rsp);
+extern void switch_context(uint64_t* old_rsp, uint64_t new_rsp);
 
-struct task *thread_create(const char *name, thread_entry_t entry, void *arg, bool joinable)
+struct task* thread_create(const char* name, thread_entry_t entry, void* arg, bool joinable)
 {
-    struct task *task = kmalloc(sizeof(struct task));
+    struct task* task = kmalloc(sizeof(struct task));
     if (task == NULL) return NULL;
 
-    void *stack = kmalloc(TASK_STACK_SIZE);
+    void* stack = kmalloc(TASK_STACK_SIZE);
     if (stack == NULL)
     {
         kfree(task);
@@ -62,24 +64,27 @@ struct task *thread_create(const char *name, thread_entry_t entry, void *arg, bo
     task->ticks_left = 0;
     task->total_runtime_ticks = 0;
     task->wait_next = NULL;
+    task->parent = current;
+    task->mutex = NULL;
+    task->semaphore = NULL;
 
     // Name
     uint8_t len_tmp = strlen(name) + 1;
     len_tmp = len_tmp > 16 ? 16 : len_tmp;
-    memcpy(task->name, name, len_tmp);      // Copy max of 16 bytes from name to task->name (copy the string max of 16 chars
+    memcpy(task->name, name, len_tmp); // Copy max of 16 bytes from name to task->name (copy the string max of 16 chars
     task->name[15] = '\0';
 
     // Build initial stack
-    uint64_t *stack_top = (uint64_t *)((uintptr_t)task->stack_base + TASK_STACK_SIZE);
-    stack_top = (uint64_t *)((uintptr_t)stack_top & ~0xFULL);
+    uint64_t* stack_top = (uint64_t*)((uintptr_t)task->stack_base + TASK_STACK_SIZE);
+    stack_top = (uint64_t*)((uintptr_t)stack_top & ~0xFULL);
 
     *--stack_top = (uint64_t)thread_trampoline; // Return address
-    *--stack_top = 0;                           // rbx
-    *--stack_top = 0;                           // rbp
-    *--stack_top = (uint64_t)entry;             // r12
-    *--stack_top = (uint64_t)arg;               // r13
-    *--stack_top = 0;                           // r14
-    *--stack_top = 0;                           // r15
+    *--stack_top = 0; // rbx
+    *--stack_top = 0; // rbp
+    *--stack_top = (uint64_t)entry; // r12
+    *--stack_top = (uint64_t)arg; // r13
+    *--stack_top = 0; // r14
+    *--stack_top = 0; // r15
 
     task->rsp = (uint64_t)stack_top;
 
@@ -111,30 +116,33 @@ struct task *thread_create(const char *name, thread_entry_t entry, void *arg, bo
  * Run the idle thread
  * @param arg The argument passed in by the thread (unused)
  */
-static void idle_thread(void *arg) {
-    for (;;) {
+static void idle_thread(void* arg)
+{
+    for (;;)
+    {
         asm volatile ("sti\nhlt");
     }
 }
 
-struct task *find_task(uint64_t id)
+struct task* find_task(uint64_t id)
 {
     if (id >= total_tasks) return NULL;
 
-    struct task *task = current;
+    struct task* task = current;
     do
     {
         if (task->id == id)
             return task;
         task = task->next;
-    } while (task != current);
+    }
+    while (task != current);
     return NULL;
 }
 
 void task_init()
 {
     LOG_INFO("Initializing Task System...............");
-    struct task *boot = kmalloc(sizeof(struct task));
+    struct task* boot = kmalloc(sizeof(struct task));
     boot->state = TASK_RUNNING;
     boot->stack_base = NULL;
     boot->rsp = 0;
@@ -144,6 +152,9 @@ void task_init()
     boot->ticks_left = 0;
     boot->total_runtime_ticks = 0;
     boot->wait_next = NULL;
+    boot->parent = NULL;
+    boot->mutex = NULL;
+    boot->semaphore = NULL;
 
 
     uint64_t cr3;
@@ -176,6 +187,9 @@ void task_init()
     idle->ticks_left = 0;
     idle->total_runtime_ticks = 0;
     idle->wait_next = NULL;
+    idle->parent = NULL;
+    idle->mutex = NULL;
+    idle->semaphore = NULL;
 
     // Set ID
     idle->id = total_tasks;
@@ -198,9 +212,9 @@ void thread_yield()
     irq_restore(flags);
 }
 
-struct task *pick_next(struct task *prev)
+struct task* pick_next(struct task* prev)
 {
-    struct task *cur = prev->next;
+    struct task* cur = prev->next;
 
     while ((prev == idle ? cur != prev->next : cur != prev))
     {
@@ -230,32 +244,135 @@ void thread_exit()
 
     if (dead != NULL)
     {
-        struct task *dead_tail = dead;
+        struct task* dead_tail = dead;
         while (dead_tail->dead_next != NULL)
         {
             dead_tail = dead_tail->dead_next;
         }
 
         dead_tail->dead_next = current;
-    } else dead = current;
+    }
+    else dead = current;
     current->dead_next = NULL;
 
-    struct task *old = current;
+    struct task* old = current;
     current = pick_next(old);
     current->state = TASK_RUNNING;
 
     switch_context(&old->rsp, current->rsp);
 }
 
+void thread_kill(struct task* t)
+{
+    if (t == NULL) return;
+    if (t == current)
+    {
+        thread_exit();
+        return;
+    }
+
+    if (t->parent == NULL) return;
+    if (current != t->parent) return;
+
+    uint64_t flags = irq_save();
+
+    t->state = TASK_DEAD;
+    t->next->prev = t->prev;
+    t->prev->next = t->next;
+
+    if (t == tail) tail = t->prev;
+    if (t == head) head = t->next;
+
+    if (dead != NULL)
+    {
+        struct task* dead_tail = dead;
+        while (dead_tail->dead_next != NULL)
+        {
+            dead_tail = dead_tail->dead_next;
+        }
+
+        dead_tail->dead_next = t;
+    }
+    else dead = t;
+    t->dead_next = NULL;
+
+    // Remove from mutex/semaphore waitlist
+    if (t->mutex != NULL)
+    {
+        if (t->mutex->owner == t)
+        {
+            mutex_unlock(t->mutex);
+        }
+        else
+        {
+            struct mutex* mutex = t->mutex;
+            struct task* prev = NULL;
+            struct task* cur = mutex->waiters_head;
+
+            while (cur != t)
+            {
+                prev = cur;
+                cur = cur->wait_next;
+            }
+
+            if (prev != NULL)
+            {
+                prev->wait_next = cur->wait_next;
+            }
+
+            if (mutex->waiters_head == t)
+            {
+                mutex->waiters_head = t->wait_next;
+            }
+
+            if (mutex->waiters_tail == t)
+            {
+                if (prev != NULL) mutex->waiters_tail = prev;
+                else mutex->waiters_tail = NULL;
+            }
+        }
+    }
+    else if (t->semaphore != NULL)
+    {
+        struct semaphore* sem = t->semaphore;
+        struct task* prev = NULL;
+        struct task* cur = sem->waiters_head;
+
+        while (cur != t)
+        {
+            prev = cur;
+            cur = cur->wait_next;
+        }
+
+        if (prev != NULL)
+        {
+            prev->wait_next = cur->wait_next;
+        }
+
+        if (sem->waiters_head == t)
+        {
+            sem->waiters_head = t->wait_next;
+        }
+
+        if (sem->waiters_tail == t)
+        {
+            if (prev != NULL) sem->waiters_tail = prev;
+            else sem->waiters_tail = NULL;
+        }
+    }
+
+    irq_restore(flags);
+}
+
 void reap_dead_tasks()
 {
     if (dead == NULL) return;
 
-    struct task *dead_tail = dead;
+    struct task* dead_tail = dead;
     dead = NULL;
     while (dead_tail->dead_next != NULL)
     {
-        struct task *to_free = dead_tail;
+        struct task* to_free = dead_tail;
         dead_tail = dead_tail->dead_next;
 
         if (to_free->joinable)
@@ -267,7 +384,7 @@ void reap_dead_tasks()
             }
             else
             {
-                struct task *t = dead;
+                struct task* t = dead;
                 while (t->dead_next != NULL)
                     t = t->dead_next;
                 t->dead_next = to_free;
@@ -285,7 +402,8 @@ void reap_dead_tasks()
     {
         kfree(dead_tail->stack_base);
         kfree(dead_tail);
-    } else
+    }
+    else
     {
         if (dead == NULL)
         {
@@ -294,7 +412,7 @@ void reap_dead_tasks()
         }
         else
         {
-            struct task *t = dead;
+            struct task* t = dead;
             while (t->dead_next != NULL)
                 t = t->dead_next;
             t->dead_next = dead_tail;
@@ -306,7 +424,7 @@ void reap_dead_tasks()
 uint64_t get_running_tasks()
 {
     uint64_t total = 0;
-    struct task *cur = current;
+    struct task* cur = current;
     do
     {
         if (cur->state != TASK_DEAD)
@@ -314,11 +432,12 @@ uint64_t get_running_tasks()
             total++;
         }
         cur = cur->next;
-    } while (cur != current);
+    }
+    while (cur != current);
     return total;
 }
 
-int thread_join(struct task *thread)
+int thread_join(struct task* thread)
 {
     if (thread == NULL || !thread->joinable || thread == current) return -1;
 
@@ -331,9 +450,10 @@ int thread_join(struct task *thread)
     {
         dead = thread->dead_next;
         thread->dead_next = NULL;
-    } else
+    }
+    else
     {
-        struct task *t = dead;
+        struct task* t = dead;
         while (t->dead_next != thread)
             t = t->dead_next;
         if (t == NULL)

@@ -43,10 +43,17 @@ void sem_wait(struct semaphore *s)
             current->wait_next = NULL;
         }
 
+        current->semaphore = s;
+
         current->wake_tick = UINT64_MAX;
         current->state = TASK_WAITING;
+        spin_unlock(&s->lock);
         schedule();
+        spin_lock(&s->lock);
     }
+
+    current->semaphore = s;
+    current->wait_next = NULL;
 
     s->count--;
     spin_unlock_irq_restore(&s->lock, flags);
@@ -62,6 +69,7 @@ void sem_post(struct semaphore *s)
     {
         s->waiters_head->state = TASK_READY;
         s->waiters_head = s->waiters_head->wait_next;
+        s->waiters_head->semaphore = s;
     }
 
     spin_unlock_irq_restore(&s->lock, flags);

@@ -1,0 +1,21 @@
+<map id="kernel/src/kernel/locks/semaphore.c" name="kernel/src/kernel/locks/semaphore.c">
+<area shape="rect" id="Node000001" title="Locking using a semaphore." alt="" coords="172,5,335,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,78,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,57,92,98,90,94,196,52"/>
+<area shape="rect" id="Node000003" href="$d6/dc6/semaphore_8h.html" title="Locking using a semaphore." alt="" coords="102,102,250,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="234,53,201,92,198,88,230,56"/>
+<area shape="rect" id="Node000006" href="$d7/d00/sched_8h.html" title="Task scheduling and locking." alt="" coords="275,102,389,132"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="276,52,311,90,306,90,275,57"/>
+<area shape="rect" id="Node000008" href="$db/da4/task_8h.html" title="Thread management." alt="" coords="414,102,517,132"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="313,52,419,95,413,97,312,57"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="247,257,316,287"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="176,129,179,168,183,189,192,208,212,230,237,250,232,249,208,234,187,211,178,191,173,169,174,134"/>
+<area shape="rect" id="Node000005" href="$df/d63/spinlock_8h.html" title="Locking using a spinlock." alt="" coords="202,180,284,209"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="189,130,223,168,218,168,188,135"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="251,208,270,244,265,243,249,212"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="330,131,293,244,289,241,325,134"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="359,180,438,209"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="346,130,379,168,374,167,344,135"/>
+<area shape="poly" id="edge11_Node000008_Node000004" title=" " alt="" coords="469,130,469,170,464,192,453,211,427,234,396,251,363,262,332,269,331,264,361,257,393,246,424,230,449,208,459,190,464,170,466,134"/>
+<area shape="poly" id="edge10_Node000008_Node000007" title=" " alt="" coords="455,131,423,170,420,165,451,134"/>
+</map>

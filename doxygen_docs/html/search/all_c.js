@@ -67,9 +67,10 @@ var searchData=
   ['limine_5fx86_5f64_5fkeep_5fiommu_5fresponse_64',['limine_x86_64_keep_iommu_response',['../d4/dce/structlimine__x86__64__keep__iommu__response.html',1,'']]],
   ['line_20arguments_65',['Kernel Command-Line Arguments',['../db/d62/bootloader.html#autotoc_md6',1,'']]],
   ['list_66',['List',['../da/d58/deprecated.html',1,'Deprecated List'],['../dd/da0/todo.html',1,'Todo List']]],
-  ['log_2ec_67',['log.c',['../d7/df8/log_8c.html',1,'']]],
-  ['log_2eh_68',['log.h',['../d7/d7f/log_8h.html',1,'']]],
-  ['log_5fenable_5fdebug_69',['LOG_ENABLE_DEBUG',['../d7/df8/log_8c.html#a69fd8977c77d88d6f63f1e0b160380da',1,'log.c']]],
-  ['log_5flevel_70',['log_level',['../d7/d7f/log_8h.html#ac91d55174d383848b976a34de843748e',1,'log.h']]],
-  ['lumaos_20built_20for_20whats_20next_71',['LumaOS - Built for whats next',['../index.html',1,'']]]
+  ['lock_67',['lock',['../d1/d34/structmutex.html#a4d34cd13492cecaa7d87dce2c2e54a89',1,'mutex']]],
+  ['log_2ec_68',['log.c',['../d7/df8/log_8c.html',1,'']]],
+  ['log_2eh_69',['log.h',['../d7/d7f/log_8h.html',1,'']]],
+  ['log_5fenable_5fdebug_70',['LOG_ENABLE_DEBUG',['../d7/df8/log_8c.html#a69fd8977c77d88d6f63f1e0b160380da',1,'log.c']]],
+  ['log_5flevel_71',['log_level',['../d7/d7f/log_8h.html#ac91d55174d383848b976a34de843748e',1,'log.h']]],
+  ['lumaos_20built_20for_20whats_20next_72',['LumaOS - Built for whats next',['../index.html',1,'']]]
 ];

@@ -63,6 +63,7 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
 
     set_bg_color(COLOR_BLUE_BRIGHT);
     kvprintf(txt, ap);  // 3. Print location and message
+    set_bg_color(COLOR_BLUE_BRIGHT);
     kprintf("\nThread: %lu  %s\n", current->id, current->name);
 
     // 4. Print control registers, and stack and frame pointers

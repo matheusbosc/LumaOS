@@ -1,5 +1,7 @@
 <map id="pic_send_eoi" name="pic_send_eoi">
-<area shape="rect" id="Node000001" title="Sends an EOI to tell the PIC that the interrupt is over." alt="" coords="5,5,111,33"/>
-<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="159,5,209,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,17,146,19,141,19,111,22"/>
+<area shape="rect" id="Node000001" title="Sends an EOI to tell the PIC that the interrupt is over." alt="" coords="5,29,105,59"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="32,29,29,20,32,11,41,5,55,3,70,5,79,14,74,14,68,10,55,8,43,10,36,14,35,20,38,29"/>
+<area shape="rect" id="Node000002" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="153,29,203,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,42,140,44,134,44,105,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="155,28,152,20,155,11,164,5,178,3,193,5,202,15,197,14,191,10,178,8,166,10,159,14,157,20,160,30"/>
 </map>

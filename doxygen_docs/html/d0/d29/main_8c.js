@@ -1,5 +1,7 @@
 var main_8c =
 [
+    [ "sp_t_thread_info", "d3/db3/structsp__t__thread__info.html", null ],
+    [ "task_list_2", "d6/d6c/structtask__list__2.html", null ],
     [ "__attribute__", "d0/d29/main_8c.html#ab1c2861a8a93bd8b10881a2fb57ed294", null ],
     [ "gdt_idt_init", "d0/d29/main_8c.html#a6aa1ec39fea4415e59a5fd09d9fc9093", null ],
     [ "hcf", "d0/d29/main_8c.html#aedf4780efccd3a32bf75b0d9f08b2f47", null ],

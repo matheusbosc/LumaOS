@@ -11,5 +11,8 @@ var searchData=
   ['mmio_2ec_8',['mmio.c',['../d3/d7f/mmio_8c.html',1,'']]],
   ['mmio_2eh_9',['mmio.h',['../df/d42/mmio_8h.html',1,'']]],
   ['mmio_5fmap_10',['mmio_map',['../df/d42/mmio_8h.html#a460c05fd787360725bc6f1474614ce13',1,'mmio_map(uint64_t phys, size_t size):&#160;mmio.c'],['../d3/d7f/mmio_8c.html#a460c05fd787360725bc6f1474614ce13',1,'mmio_map(uint64_t phys, size_t size):&#160;mmio.c']]],
-  ['my_20vision_11',['My Vision',['../index.html#autotoc_md16',1,'']]]
+  ['mutex_11',['mutex',['../d1/d34/structmutex.html',1,'']]],
+  ['mutex_2ec_12',['mutex.c',['../d8/d62/mutex_8c.html',1,'']]],
+  ['mutex_2eh_13',['mutex.h',['../d0/df8/mutex_8h.html',1,'']]],
+  ['my_20vision_14',['My Vision',['../index.html#autotoc_md16',1,'']]]
 ];
