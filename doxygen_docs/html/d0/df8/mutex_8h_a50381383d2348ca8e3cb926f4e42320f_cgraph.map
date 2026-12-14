@@ -1,0 +1,15 @@
+<map id="mutex_unlock" name="mutex_unlock">
+<area shape="rect" id="Node000001" title="Unlock a mutex." alt="" coords="5,84,119,112"/>
+<area shape="rect" id="Node000002" href="$d3/d2d/spinlock_8c.html#a2e6ae2057ee835a2b0aaab4d7b823064" title="Save the irq flags and acquire a spinlock." alt="" coords="182,57,326,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,87,169,82,165,85,120,93"/>
+<area shape="rect" id="Node000005" href="$d3/d2d/spinlock_8c.html#a3efcbce2193507bced9438ae958a0c67" title="Restore the irq flags and release a spinlock." alt="" coords="167,109,342,137"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="119,103,154,109,149,110,120,108"/>
+<area shape="rect" id="Node000003" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="401,5,477,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="306,54,389,33,384,35,307,59"/>
+<area shape="rect" id="Node000004" href="$d3/d2d/spinlock_8c.html#ae7d9d45fdc36aa1956a419ac7436185b" title="Acquire a spinlock." alt="" coords="398,57,480,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="327,69,385,71,380,72,327,74"/>
+<area shape="rect" id="Node000006" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="394,109,485,137"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="342,121,381,123,376,123,343,126"/>
+<area shape="rect" id="Node000007" href="$d3/d2d/spinlock_8c.html#a3e1ce11eb470eb4577c8fcafbf6fad66" title="Release a spinlock." alt="" coords="390,161,488,189"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="307,135,378,157,373,157,306,140"/>
+</map>

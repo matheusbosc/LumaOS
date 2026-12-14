@@ -55,10 +55,10 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"d7/d00/sched_8h.html#a9008cc0035bc84fe07374b2c370b01f3",
-"de/d38/paging_8c.html#a099f071d3fa1cbc0a9defec13a73107e"
+"d7/d00/apic_8c.html#aba338adbb7857ddcda5a898001b9e107",
+"dd/da4/pit_8h.html#a5c88262b5e21b4ee8cf409226629bd36"
 ];
 
-const SYNCONMSG = 'click to disable panel synchronization';
-const SYNCOFFMSG = 'click to enable panel synchronization';
-const LISTOFALLMEMBERS = 'List of all members';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

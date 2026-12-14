@@ -1,16 +1,11 @@
 <map id="thread_sleep" name="thread_sleep">
-<area shape="rect" id="Node000001" title="Sleep the thread for a certain time." alt="" coords="5,107,107,136"/>
-<area shape="poly" id="edge9_Node000001_Node000001" title=" " alt="" coords="30,107,27,98,30,88,40,82,56,80,73,83,84,91,78,92,71,88,56,85,42,87,34,92,32,98,35,106"/>
-<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="155,29,243,59"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,104,158,64,155,69,87,108"/>
-<area shape="rect" id="Node000003" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="163,107,234,136"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="107,119,150,120,145,123,108,124"/>
-<area shape="rect" id="Node000004" href="$db/dbe/sched_8c.html#ac48128e72b303ea22d8ec641a9516b15" title="Runs the next task in the schedule." alt="" coords="161,184,237,214"/>
-<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="86,134,159,175,154,178,85,140"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="175,29,172,20,175,11,184,5,199,3,215,5,224,14,219,14,213,10,199,8,186,10,179,14,177,20,180,29"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="175,106,172,98,175,88,184,82,199,80,215,83,225,91,219,91,213,88,199,85,186,87,179,92,177,98,180,107"/>
-<area shape="poly" id="edge8_Node000004_Node000004" title=" " alt="" coords="175,182,172,175,175,166,184,160,199,157,215,160,224,169,219,168,213,165,199,163,186,165,179,169,177,175,180,185"/>
-<area shape="rect" id="Node000005" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="291,184,369,214"/>
-<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="237,196,278,199,273,199,237,201"/>
-<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="306,182,303,175,306,166,315,160,330,157,346,160,356,169,351,168,344,165,330,163,317,165,310,169,308,175,311,185"/>
+<area shape="rect" id="Node000001" title="Sleep the thread for a certain time." alt="" coords="5,57,111,85"/>
+<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="159,5,250,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,54,151,37,147,40,100,59"/>
+<area shape="rect" id="Node000003" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="166,57,242,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="111,69,153,70,148,72,112,74"/>
+<area shape="rect" id="Node000004" href="$db/dbe/sched_8c.html#ac48128e72b303ea22d8ec641a9516b15" title="Runs the next task in the schedule." alt="" coords="165,109,244,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="100,83,152,103,147,105,99,88"/>
+<area shape="rect" id="Node000005" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="298,109,382,137"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="244,121,285,123,280,123,245,126"/>
 </map>

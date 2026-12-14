@@ -1,16 +1,19 @@
 <map id="reap_dead_tasks" name="reap_dead_tasks">
-<area shape="rect" id="Node000001" title="Remove all detached, finished tasks from the task list and free their resources." alt="" coords="5,107,129,136"/>
-<area shape="poly" id="edge9_Node000001_Node000001" title=" " alt="" coords="42,106,39,98,42,88,52,82,67,80,84,83,94,91,88,92,81,88,67,85,53,87,46,92,44,98,47,106"/>
-<area shape="rect" id="Node000002" href="$d2/d29/heap_8c.html#aa2037d59a2debf48b97ccb5f2d4ceb11" title="Frees a block of heap memory." alt="" coords="177,107,231,136"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,119,164,120,159,123,130,124"/>
-<area shape="poly" id="edge8_Node000002_Node000002" title=" " alt="" coords="182,106,179,98,182,89,190,82,204,80,219,83,227,92,222,91,216,88,204,85,192,87,186,92,184,98,187,107"/>
-<area shape="rect" id="Node000003" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="286,29,360,59"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="226,104,278,69,282,69,286,66,280,73,228,108"/>
-<area shape="rect" id="Node000004" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="279,107,367,136"/>
-<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="231,119,266,121,261,122,232,124"/>
-<area shape="rect" id="Node000005" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="288,184,359,214"/>
-<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="229,134,289,175,284,175,227,139"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="301,28,298,20,301,11,310,5,323,3,338,5,347,14,341,14,336,10,323,8,312,10,305,14,303,20,306,30"/>
-<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="301,105,298,98,301,89,310,82,323,80,338,83,347,92,341,91,336,88,323,85,312,87,305,92,303,98,306,107"/>
-<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="301,182,298,175,301,166,310,160,323,157,338,160,347,169,341,168,336,165,323,163,312,165,305,169,303,175,306,185"/>
+<area shape="rect" id="Node000001" title="Remove all detached, finished tasks from the task list and free their resources." alt="" coords="5,57,137,85"/>
+<area shape="rect" id="Node000002" href="$d2/d29/heap_8c.html#aa2037d59a2debf48b97ccb5f2d4ceb11" title="Frees a block of heap memory." alt="" coords="185,57,240,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,69,171,70,167,72,138,74"/>
+<area shape="rect" id="Node000003" href="$d2/d29/heap_8c.html#aa55dd99343c2d9046a7449f8a17e416b" title="Coalesces adjacent free blocks into a single block." alt="" coords="336,5,415,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="239,59,287,43,324,34,319,36,289,48,241,64"/>
+<area shape="rect" id="Node000004" href="$d3/d2d/spinlock_8c.html#a2e6ae2057ee835a2b0aaab4d7b823064" title="Save the irq flags and acquire a spinlock." alt="" coords="304,57,448,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="240,69,290,70,285,72,241,74"/>
+<area shape="rect" id="Node000007" href="$d3/d2d/spinlock_8c.html#a3efcbce2193507bced9438ae958a0c67" title="Restore the irq flags and release a spinlock." alt="" coords="288,109,463,137"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="241,78,289,94,315,104,310,104,287,99,240,83"/>
+<area shape="rect" id="Node000005" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="522,5,599,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="427,54,510,33,505,35,428,59"/>
+<area shape="rect" id="Node000006" href="$d3/d2d/spinlock_8c.html#ae7d9d45fdc36aa1956a419ac7436185b" title="Acquire a spinlock." alt="" coords="519,57,602,85"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="448,69,506,71,501,72,449,74"/>
+<area shape="rect" id="Node000008" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="515,109,606,137"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="464,121,502,123,497,123,464,126"/>
+<area shape="rect" id="Node000009" href="$d3/d2d/spinlock_8c.html#a3e1ce11eb470eb4577c8fcafbf6fad66" title="Release a spinlock." alt="" coords="511,161,610,189"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="428,135,500,157,494,157,427,140"/>
 </map>
