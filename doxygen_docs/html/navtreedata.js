@@ -55,8 +55,8 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"d7/d00/apic_8c.html#aba338adbb7857ddcda5a898001b9e107",
-"dd/da4/pit_8h.html#a5c88262b5e21b4ee8cf409226629bd36"
+"d7/d00/apic_8c.html#ab7f969704b025681c66c84c7f001387d",
+"dd/da4/pit_8h.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

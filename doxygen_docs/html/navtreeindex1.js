@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"d7/d00/apic_8c.html#ab7f969704b025681c66c84c7f001387d":[6,0,0,0,0,0,2,0,4],
 "d7/d00/apic_8c.html#aba338adbb7857ddcda5a898001b9e107":[6,0,0,0,0,0,2,0,9],
 "d7/d00/apic_8c.html#ac0496f5901a0e0afd72adb1213cd6f80":[6,0,0,0,0,0,2,0,7],
 "d7/d00/apic_8c.html#ae532362269b32c522e4c6582f63d4a3f":[6,0,0,0,0,0,2,0,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "dd/d74/hexdump_8h.html#a18d5a64e7cad7e08ce18a4f0659eaab6":[6,0,0,0,2,2,1,0],
 "dd/d74/hexdump_8h_source.html":[6,0,0,0,2,2,1],
 "dd/d81/structlimine__bootloader__performance__response.html":[5,0,8],
-"dd/da0/todo.html":[4],
-"dd/da4/pit_8h.html":[6,0,0,0,2,0,0,8]
+"dd/da0/todo.html":[4]
 };
