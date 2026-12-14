@@ -1,23 +1,16 @@
 <map id="pit_init" name="pit_init">
-<area shape="rect" id="Node000001" title="Initialize the PIT timer." alt="" coords="5,120,68,150"/>
-<area shape="poly" id="edge8_Node000001_Node000001" title=" " alt="" coords="12,120,8,111,12,102,21,96,37,93,53,96,63,104,58,106,51,101,36,99,23,101,16,105,14,111,17,119"/>
-<area shape="rect" id="Node000002" href="$dd/de7/irq_8c.html#ad3fe635e60f95aa1427d16f7d2b8d113" title="Registers a handler function for the specified IRQ number." alt="" coords="126,29,218,59"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="55,118,114,75,133,65,129,70,117,80,59,122"/>
-<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="307,119,357,148"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="67,126,115,119,172,116,228,119,294,127,289,129,228,124,172,121,116,124,69,131"/>
-<area shape="rect" id="Node000004" href="$da/dde/pic_8c.html#affbfc21db07210f4036fa3b8c5e67b32" title="Unmasks (Enables) a line." alt="" coords="116,157,228,187"/>
-<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="67,141,103,151,99,154,69,146"/>
-<area shape="rect" id="Node000005" href="$d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c" title="Handles the timer." alt="" coords="133,235,210,264"/>
-<area shape="poly" id="edge9_Node000001_Node000005" title=" " alt="" coords="57,148,144,223,139,226,55,153"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="147,29,144,20,147,11,157,5,172,3,188,5,198,14,193,15,186,10,172,8,158,10,151,14,149,20,152,29"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="304,119,299,110,303,101,314,94,332,92,352,95,363,104,358,104,350,100,332,97,316,99,307,104,305,110,309,120"/>
-<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="227,156,294,142,290,144,229,161"/>
-<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="147,157,144,148,147,139,157,133,172,131,188,133,198,142,193,142,186,138,172,136,158,138,151,142,149,148,152,157"/>
-<area shape="poly" id="edge12_Node000005_Node000005" title=" " alt="" coords="147,234,144,226,147,216,157,210,172,208,188,211,198,219,193,219,186,216,172,213,158,215,151,220,149,226,152,235"/>
-<area shape="rect" id="Node000006" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="293,215,371,244"/>
-<area shape="poly" id="edge10_Node000005_Node000006" title=" " alt="" coords="210,242,281,235,276,237,211,247"/>
-<area shape="rect" id="Node000007" href="$db/dbe/sched_8c.html#a9008cc0035bc84fe07374b2c370b01f3" title="Wake up all sleeping threads if possible." alt="" coords="276,292,388,322"/>
-<area shape="poly" id="edge13_Node000005_Node000007" title=" " alt="" coords="211,261,277,286,272,286,211,266"/>
-<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="304,213,299,206,303,196,314,190,332,188,351,191,363,200,358,199,349,196,332,193,316,195,307,200,305,206,308,215"/>
-<area shape="poly" id="edge14_Node000007_Node000007" title=" " alt="" coords="304,290,299,283,303,274,314,268,332,265,351,268,363,277,358,276,349,273,332,271,316,273,307,277,305,283,308,293"/>
+<area shape="rect" id="Node000001" title="Initialize the PIT timer." alt="" coords="5,81,72,109"/>
+<area shape="rect" id="Node000002" href="$dd/de7/irq_8c.html#ad3fe635e60f95aa1427d16f7d2b8d113" title="Registers a handler function for the specified IRQ number." alt="" coords="133,5,228,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,79,118,49,141,39,138,42,121,54,67,83"/>
+<area shape="rect" id="Node000003" href="$dc/dac/io_8h.html#a300af536e3541854f2c4ca2e4a080a8c" title="Outputs a byte to the specified port." alt="" coords="324,68,374,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="72,91,309,81,307,86,73,96"/>
+<area shape="rect" id="Node000004" href="$da/dde/pic_8c.html#affbfc21db07210f4036fa3b8c5e67b32" title="Unmasks (Enables) a line." alt="" coords="120,107,242,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="72,98,107,105,102,108,73,104"/>
+<area shape="rect" id="Node000005" href="$d7/d00/apic_8c.html#a2de19bf8bee066b8cfb793f9ce68fe2c" title="Handles the timer." alt="" coords="141,159,221,186"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="61,107,121,144,134,151,129,152,118,148,60,112"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="241,104,311,90,306,92,243,109"/>
+<area shape="rect" id="Node000006" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="306,145,391,173"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="221,167,293,163,288,164,222,172"/>
+<area shape="rect" id="Node000007" href="$db/dbe/sched_8c.html#a9008cc0035bc84fe07374b2c370b01f3" title="Wake up all sleeping threads if possible." alt="" coords="290,197,407,225"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="222,179,278,194,272,194,221,184"/>
 </map>

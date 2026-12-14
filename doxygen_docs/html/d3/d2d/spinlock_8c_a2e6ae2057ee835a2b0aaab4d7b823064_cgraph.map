@@ -1,0 +1,7 @@
+<map id="spin_lock_irq_save" name="spin_lock_irq_save">
+<area shape="rect" id="Node000001" title="Save the irq flags and acquire a spinlock." alt="" coords="5,32,150,60"/>
+<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="201,5,277,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,31,188,27,183,29,151,36"/>
+<area shape="rect" id="Node000003" href="$d3/d2d/spinlock_8c.html#ae7d9d45fdc36aa1956a419ac7436185b" title="Acquire a spinlock." alt="" coords="198,57,280,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,55,185,62,180,63,150,60"/>
+</map>

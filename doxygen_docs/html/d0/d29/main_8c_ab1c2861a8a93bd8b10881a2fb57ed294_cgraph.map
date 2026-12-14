@@ -1,172 +1,126 @@
 <map id="__attribute__" name="__attribute__">
-<area shape="rect" id="Node000001" title="The main function called on OS boot." alt="" coords="5,879,106,908"/>
-<area shape="rect" id="Node000002" href="$d0/d29/main_8c.html#a6aa1ec39fea4415e59a5fd09d9fc9093" title="Initialize and test the GDT &amp; IST." alt="" coords="186,303,275,332"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="55,878,63,808,80,697,109,567,128,500,151,436,177,386,209,342,207,347,182,388,156,439,133,502,114,568,86,698,69,808,61,879"/>
-<area shape="rect" id="Node000034" href="$d5/d05/idt_8c.html#aedf4780efccd3a32bf75b0d9f08b2f47" title="Halts the cpu." alt="" coords="398,879,439,908"/>
-<area shape="poly" id="edge35_Node000001_Node000034" title=" " alt="" coords="105,891,385,891,381,896,108,896"/>
-<area shape="rect" id="Node000035" href="$d0/d29/main_8c.html#a69e8694f6ec19abb240e39fa00a36ec9" title="Initialize the interrupt system." alt="" coords="154,1033,307,1063"/>
-<area shape="poly" id="edge37_Node000001_Node000035" title=" " alt="" coords="73,906,203,1022,198,1024,75,911"/>
-<area shape="rect" id="Node000067" href="$de/dbd/keyboard_8c.html#a82e8f438b541d45b64e68863d84ff953" title="Waits for a key to be pressed and returns the character." alt="" coords="181,1731,280,1760"/>
-<area shape="poly" id="edge76_Node000001_Node000067" title=" " alt="" coords="59,906,93,1134,122,1302,156,1476,191,1610,222,1716,217,1716,186,1611,151,1477,116,1303,88,1135,59,912"/>
-<area shape="rect" id="Node000069" href="$d0/d29/main_8c.html#a4ca1475157d8c041b9c55b1fbc46ada1" title="Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc...." alt="" coords="181,685,280,715"/>
-<area shape="poly" id="edge80_Node000001_Node000069" title=" " alt="" coords="68,877,207,724,205,729,73,880"/>
-<area shape="rect" id="Node000078" href="$d0/d29/main_8c.html#ab23b1795d5e27c02a18e9b635104b585" title="Initialize the output systems (serial and framebuffer console) and parse any flags." alt="" coords="186,1435,274,1464"/>
-<area shape="poly" id="edge94_Node000001_Node000078" title=" " alt="" coords="63,907,223,1420,217,1421,60,911"/>
-<area shape="rect" id="Node000088" href="$d3/d3f/task_8c.html#a0dd765564611ce3bf2bd466fe2ca4ae5" title="Initializes the task subsystem (creates the initial task)." alt="" coords="195,473,266,503"/>
-<area shape="poly" id="edge115_Node000001_Node000088" title=" " alt="" coords="60,878,151,648,216,515,214,520,156,651,65,879"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="199,303,195,294,199,284,211,278,230,276,251,279,263,286,259,289,249,284,230,281,213,283,203,288,200,294,204,302"/>
-<area shape="rect" id="Node000003" href="$de/d68/gdt_8c.html#af601ef29f4118bb4df2435fdd278ace1" title="Initializes the gdt and loads it." alt="" coords="385,209,452,239"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="256,301,354,248,372,241,369,246,356,253,260,304"/>
-<area shape="rect" id="Node000008" href="$d5/d05/idt_8c.html#a42ea541423c53a479403b58384e19df7" title="Initializes the IDT and loads it." alt="" coords="388,80,450,110"/>
-<area shape="poly" id="edge13_Node000002_Node000008" title=" " alt="" coords="242,301,396,119,394,124,247,303"/>
-<area shape="rect" id="Node000010" href="$da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d" title="Wrapper for a standard print." alt="" coords="387,801,450,831"/>
-<area shape="poly" id="edge17_Node000002_Node000010" title=" " alt="" coords="244,330,279,376,309,437,323,486,328,529,325,605,324,642,327,679,337,719,357,764,381,791,375,792,353,767,332,721,321,680,319,642,320,605,323,529,318,487,305,438,274,379,245,335"/>
-<area shape="poly" id="edge10_Node000003_Node000003" title=" " alt="" coords="385,209,381,200,385,191,398,185,419,183,441,185,454,193,449,195,439,190,419,188,399,190,389,195,386,200,391,209"/>
-<area shape="rect" id="Node000004" href="$de/d68/gdt_8c.html#ae321dad8b17777ddf68b3a567f09131f" title="Sets an entry of the gdt with the correct access and flags." alt="" coords="578,107,685,136"/>
-<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="436,207,477,176,529,146,564,134,561,138,531,151,480,180,440,210"/>
-<area shape="rect" id="Node000005" href="$de/d68/gdt_8c.html#a7c1c462cf4d8a4de0aa8a88b990804c5" title="Generates the access byte for the GDT." alt="" coords="571,184,692,214"/>
-<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="451,218,557,206,553,210,454,222"/>
-<area shape="rect" id="Node000006" href="$de/d68/gdt_8c.html#ad8cc03db529e992d998bd5e8158ae776" title="Generates the flag byte for the GDT." alt="" coords="579,261,684,291"/>
-<area shape="poly" id="edge8_Node000003_Node000006" title=" " alt="" coords="452,230,566,258,561,261,454,235"/>
-<area shape="rect" id="Node000007" href="$d6/d19/kstring_8c.html#aba088e716bccbc96d42da97e96316df1" title="Copies memory from one address to the other without overlapping." alt="" coords="594,339,669,368"/>
-<area shape="poly" id="edge11_Node000003_Node000007" title=" " alt="" coords="451,233,484,249,499,262,509,275,518,287,532,301,583,331,578,333,529,305,514,291,504,278,495,266,481,253,453,237"/>
-<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="596,107,592,98,596,88,610,82,632,80,655,83,669,90,664,92,653,88,631,85,611,87,600,92,597,98,602,106"/>
-<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="596,184,592,175,596,166,610,159,632,157,655,160,669,168,664,170,653,165,631,163,611,165,600,169,597,175,602,183"/>
-<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="596,261,592,252,596,243,610,237,632,235,655,237,669,245,664,247,653,242,631,240,611,242,600,247,597,252,602,261"/>
-<area shape="poly" id="edge12_Node000007_Node000007" title=" " alt="" coords="596,339,592,330,596,320,610,314,632,312,655,315,669,322,664,324,653,320,631,317,611,319,600,324,597,330,602,338"/>
-<area shape="poly" id="edge16_Node000008_Node000008" title=" " alt="" coords="385,80,381,71,385,62,398,55,419,53,441,56,454,64,449,66,439,61,419,59,399,61,389,65,386,71,391,79"/>
-<area shape="rect" id="Node000009" href="$d5/d05/idt_8c.html#aefbd2c74083ff4490cf9bcdfe89e39f0" title="Sets a gate (entry) for the idt." alt="" coords="583,29,680,59"/>
-<area shape="poly" id="edge14_Node000008_Node000009" title=" " alt="" coords="448,86,570,57,567,61,452,90"/>
-<area shape="poly" id="edge15_Node000009_Node000009" title=" " alt="" coords="596,29,592,20,596,11,610,5,632,3,655,5,669,13,664,15,653,10,631,8,611,10,600,15,597,20,602,29"/>
-<area shape="poly" id="edge18_Node000010_Node000010" title=" " alt="" coords="385,801,381,792,385,783,398,777,419,775,441,777,454,785,449,787,439,782,419,780,399,782,389,787,386,792,391,801"/>
-<area shape="rect" id="Node000011" href="$df/d87/kprintf_8c.html#a28dfb037d64e8ddb8e2d7cdda1f8a746" title="Sends characters to print in the console and serial." alt="" coords="1089,493,1145,523"/>
-<area shape="poly" id="edge19_Node000010_Node000011" title=" " alt="" coords="445,799,464,783,480,764,496,724,501,687,498,650,493,615,488,580,490,546,502,513,528,480,590,432,649,403,708,390,767,390,828,400,894,418,1042,463,1086,484,1080,486,1040,468,892,423,827,405,766,395,708,395,651,408,593,436,532,483,506,515,495,547,493,580,498,614,504,650,506,687,502,726,485,767,468,787,449,802"/>
-<area shape="rect" id="Node000022" href="$df/d87/kprintf_8c.html#a76ae478dcf2e297f21f84a84ed98c5ac" title="Handles printing a formatted string." alt="" coords="596,517,667,547"/>
-<area shape="poly" id="edge23_Node000010_Node000022" title=" " alt="" coords="444,799,464,783,480,764,493,737,499,711,499,662,498,638,501,614,510,589,528,564,553,546,583,536,579,540,555,551,532,567,515,592,506,615,504,638,504,662,504,711,498,738,485,767,467,787,448,802"/>
-<area shape="rect" id="Node000028" href="$df/d87/kprintf_8c.html#a597a41623e54bf87757baada28e7757a" title="Prepares a signed number to be printed through the unsigned print." alt="" coords="781,517,879,547"/>
-<area shape="poly" id="edge33_Node000010_Node000028" title=" " alt="" coords="443,799,463,783,480,764,491,744,497,724,500,687,505,651,513,633,529,614,768,548,764,552,532,618,518,636,510,653,505,688,502,725,496,746,485,767,467,787,447,803"/>
-<area shape="rect" id="Node000029" href="$df/d87/kprintf_8c.html#ac434770f0e279f8873a5c452d32bb1f4" title="Prints unsigned integers of any base lower than base 36." alt="" coords="927,569,1041,599"/>
-<area shape="poly" id="edge34_Node000010_Node000029" title=" " alt="" coords="441,799,462,783,480,764,495,735,500,709,508,683,516,670,529,658,578,645,680,627,914,593,910,596,681,632,579,650,532,662,520,674,512,685,505,710,500,737,485,767,466,787,446,803"/>
-<area shape="poly" id="edge22_Node000011_Node000011" title=" " alt="" coords="1093,493,1089,484,1093,475,1102,469,1117,467,1133,469,1143,478,1138,478,1131,474,1117,472,1104,474,1097,478,1095,484,1098,493"/>
-<area shape="rect" id="Node000017" href="$d0/d56/console_8c.html#a694561e6566ecd06867591e5523a3329" title="Returns the status of the console (initialized or uninitialized)." alt="" coords="1193,981,1331,1011"/>
-<area shape="poly" id="edge20_Node000011_Node000017" title=" " alt="" coords="1124,521,1254,966,1249,966,1122,526"/>
-<area shape="poly" id="edge21_Node000017_Node000017" title=" " alt="" coords="1236,980,1232,972,1235,963,1246,957,1262,955,1279,957,1290,966,1285,966,1277,962,1262,960,1247,962,1240,966,1237,972,1241,982"/>
-<area shape="poly" id="edge24_Node000022_Node000011" title=" " alt="" coords="665,515,719,494,780,479,862,472,943,476,1017,485,1077,497,1072,499,1016,490,943,481,862,478,781,484,721,500,669,519"/>
-<area shape="poly" id="edge25_Node000022_Node000022" title=" " alt="" coords="596,517,592,508,596,499,610,493,632,491,655,493,669,501,664,503,653,498,631,496,611,498,600,503,597,508,602,517"/>
-<area shape="poly" id="edge26_Node000022_Node000028" title=" " alt="" coords="666,530,767,531,763,534,668,534"/>
-<area shape="poly" id="edge32_Node000022_Node000029" title=" " alt="" coords="666,536,781,556,914,575,909,577,780,561,668,541"/>
-<area shape="poly" id="edge27_Node000028_Node000011" title=" " alt="" coords="878,526,1076,510,1071,513,881,530"/>
-<area shape="poly" id="edge28_Node000028_Node000028" title=" " alt="" coords="802,517,798,508,802,499,813,493,830,491,848,493,859,501,854,503,846,498,830,496,814,498,806,503,804,508,807,517"/>
-<area shape="poly" id="edge29_Node000028_Node000029" title=" " alt="" coords="875,545,926,563,921,565,877,550"/>
-<area shape="poly" id="edge30_Node000029_Node000011" title=" " alt="" coords="1010,567,1078,529,1074,533,1014,571"/>
-<area shape="poly" id="edge31_Node000029_Node000029" title=" " alt="" coords="960,569,957,560,960,551,969,545,984,543,1000,545,1010,554,1005,554,998,550,984,548,971,550,964,554,962,560,965,569"/>
-<area shape="poly" id="edge36_Node000034_Node000034" title=" " alt="" coords="395,886,383,876,382,864,395,855,419,852,438,854,451,859,457,868,454,877,449,875,451,869,448,863,437,859,419,857,397,860,387,866,388,874,400,885"/>
-<area shape="poly" id="edge71_Node000035_Node000010" title=" " alt="" coords="234,1032,250,994,275,944,309,889,353,841,374,829,371,833,357,845,314,892,279,946,255,997,239,1034"/>
-<area shape="poly" id="edge67_Node000035_Node000035" title=" " alt="" coords="199,1033,195,1024,199,1015,211,1009,230,1007,251,1009,263,1017,259,1019,249,1014,230,1012,213,1014,203,1019,200,1024,204,1033"/>
-<area shape="rect" id="Node000036" href="$d7/df8/log_8c.html#a13f3fced0262ec3f3106c1238e6c148c" title="Gets the current value of LOG_ENABLE_DEBUG." alt="" coords="364,1257,474,1287"/>
-<area shape="poly" id="edge38_Node000035_Node000036" title=" " alt="" coords="243,1061,357,1201,396,1245,390,1246,353,1205,243,1066"/>
-<area shape="rect" id="Node000037" href="$d7/d00/apic_8c.html#a895541dea2c1c833a86bd75aee1b27c6" title="Initializes the APIC and LAPIC Timer." alt="" coords="384,1033,454,1063"/>
-<area shape="poly" id="edge40_Node000035_Node000037" title=" " alt="" coords="306,1046,370,1047,366,1050,309,1050"/>
-<area shape="rect" id="Node000059" href="$de/dbd/keyboard_8c.html#a5aae8263abc1dec4671638e7ed4af681" title="Initialize the keyboard driver and register the handler with the IRQ handler." alt="" coords="580,1339,683,1368"/>
-<area shape="poly" id="edge68_Node000035_Node000059" title=" " alt="" coords="247,1061,296,1103,356,1150,392,1170,422,1181,452,1195,484,1220,501,1241,509,1261,516,1281,532,1301,552,1317,576,1331,571,1332,549,1321,528,1305,512,1283,504,1263,496,1244,480,1223,449,1199,420,1186,390,1174,354,1154,293,1107,248,1066"/>
-<area shape="rect" id="Node000064" href="$da/dde/pic_8c.html#a3bdbd3d92c881434f99094b82b1c5e9a" title="Initializes the PIC using ICWs and mask all lines." alt="" coords="376,956,461,986"/>
-<area shape="poly" id="edge72_Node000035_Node000064" title=" " alt="" coords="267,1031,368,990,365,994,271,1035"/>
-<area shape="rect" id="Node000066" href="$d6/dbf/pit_8c.html#a5c88262b5e21b4ee8cf409226629bd36" title="Initialize the PIT timer." alt="" coords="388,1111,450,1140"/>
-<area shape="poly" id="edge74_Node000035_Node000066" title=" " alt="" coords="268,1061,376,1106,371,1108,270,1066"/>
-<area shape="poly" id="edge39_Node000036_Node000036" title=" " alt="" coords="385,1257,381,1248,385,1239,398,1233,419,1231,441,1233,454,1241,449,1243,439,1238,419,1236,399,1238,389,1243,386,1248,391,1257"/>
-<area shape="poly" id="edge55_Node000037_Node000037" title=" " alt="" coords="385,1033,381,1024,385,1015,398,1009,419,1007,441,1009,454,1017,449,1019,439,1014,419,1012,399,1014,389,1019,386,1024,391,1033"/>
-<area shape="rect" id="Node000038" href="$d7/d00/apic_8c.html#a637ea5888c96ab99b099fd5f73710286" title="Calibrates the LAPIC timer and returns the frequency." alt="" coords="558,1261,705,1291"/>
-<area shape="poly" id="edge41_Node000037_Node000038" title=" " alt="" coords="453,1054,471,1062,484,1073,498,1092,506,1110,510,1146,514,1181,520,1199,532,1217,553,1236,578,1253,573,1254,550,1241,528,1221,515,1201,509,1182,505,1146,501,1112,493,1094,480,1077,468,1067,455,1059"/>
-<area shape="rect" id="Node000039" href="$d7/d00/apic_8c.html#ac0496f5901a0e0afd72adb1213cd6f80" title="Reads a value from a register in the local APIC." alt="" coords="789,1185,871,1215"/>
-<area shape="poly" id="edge60_Node000037_Node000039" title=" " alt="" coords="454,1055,484,1073,495,1086,502,1100,507,1127,513,1151,520,1162,532,1173,560,1189,590,1200,655,1212,718,1213,776,1210,771,1212,718,1219,654,1217,589,1205,558,1193,529,1177,516,1166,508,1153,502,1128,497,1102,491,1089,481,1077,455,1060"/>
-<area shape="rect" id="Node000040" href="$d7/d00/apic_8c.html#a6422b8b7201537ad34dbbfc281b0df14" title="Writes a value to a register in the local APIC." alt="" coords="787,1083,873,1112"/>
-<area shape="poly" id="edge64_Node000037_Node000040" title=" " alt="" coords="454,1050,773,1089,769,1092,455,1055"/>
-<area shape="rect" id="Node000041" href="$da/ddd/cpuid_8h.html#ae4d8799a4b9414f2953fd01f87c79944" title="Get the CPUID information for a given leaf and subleaf." alt="" coords="604,696,659,726"/>
-<area shape="poly" id="edge49_Node000037_Node000041" title=" " alt="" coords="444,1031,464,1016,480,996,496,960,501,926,500,894,496,862,493,831,495,800,505,768,528,736,556,717,591,710,587,714,559,722,532,739,510,771,500,801,499,831,502,862,505,893,507,927,501,962,485,999,468,1019,448,1035"/>
-<area shape="rect" id="Node000042" href="$d7/d00/apic_8c.html#af8d1b91a0ba874505a42190535e64e2b" title="Disables the APIC." alt="" coords="584,773,679,803"/>
-<area shape="poly" id="edge51_Node000037_Node000042" title=" " alt="" coords="444,1031,464,1015,480,996,493,971,498,947,499,902,498,880,502,858,511,836,528,813,547,800,571,792,567,796,550,804,532,817,515,838,507,859,504,880,504,902,503,948,498,973,485,999,467,1019,448,1034"/>
-<area shape="rect" id="Node000043" href="$d7/d00/apic_8c.html#ab7f969704b025681c66c84c7f001387d" title="Enables the APIC." alt="" coords="585,851,678,880"/>
-<area shape="poly" id="edge53_Node000037_Node000043" title=" " alt="" coords="442,1031,462,1015,480,996,495,968,501,941,508,916,529,890,548,878,572,871,568,874,550,883,532,894,513,918,506,943,500,969,484,999,466,1019,446,1035"/>
-<area shape="rect" id="Node000044" href="$da/d41/apic_8h.html#aa780b85b1a16f0b6a9ce02643ba41c2e" title="Allow PIC passthrough." alt="" coords="530,1133,733,1163"/>
-<area shape="poly" id="edge56_Node000037_Node000044" title=" " alt="" coords="454,1060,483,1072,589,1125,584,1127,481,1077,455,1065"/>
-<area shape="rect" id="Node000045" href="$d7/d00/apic_8c.html#aba338adbb7857ddcda5a898001b9e107" title="Starts the LAPIC timer." alt="" coords="570,928,693,958"/>
-<area shape="poly" id="edge61_Node000037_Node000045" title=" " alt="" coords="435,1031,476,999,529,967,557,958,553,962,532,972,480,1003,439,1035"/>
-<area shape="rect" id="Node000050" href="$d3/d7f/mmio_8c.html#a460c05fd787360725bc6f1474614ce13" title="Maps a physical address range to a virtual address range in the MMIO window." alt="" coords="587,1005,676,1035"/>
-<area shape="poly" id="edge65_Node000037_Node000050" title=" " alt="" coords="453,1041,574,1026,569,1030,456,1046"/>
-<area shape="poly" id="edge42_Node000038_Node000038" title=" " alt="" coords="596,1261,592,1252,596,1243,610,1237,632,1235,655,1237,669,1246,664,1247,653,1242,631,1240,611,1242,600,1247,597,1252,602,1261"/>
-<area shape="rect" id="Node000020" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="810,1339,850,1368"/>
-<area shape="poly" id="edge43_Node000038_Node000020" title=" " alt="" coords="699,1289,734,1300,799,1334,794,1335,732,1305,700,1294"/>
-<area shape="poly" id="edge45_Node000038_Node000039" title=" " alt="" coords="671,1259,777,1220,772,1223,674,1263"/>
-<area shape="poly" id="edge47_Node000038_Node000040" title=" " alt="" coords="648,1259,803,1121,799,1125,651,1263"/>
-<area shape="poly" id="edge44_Node000020_Node000020" title=" " alt="" coords="806,1342,799,1334,800,1323,811,1315,830,1312,853,1317,861,1330,856,1329,850,1321,830,1317,813,1320,805,1325,804,1332,812,1343"/>
-<area shape="poly" id="edge46_Node000039_Node000039" title=" " alt="" coords="802,1185,798,1176,802,1167,813,1161,830,1159,848,1161,860,1170,854,1170,846,1166,830,1164,814,1166,806,1171,804,1176,807,1186"/>
-<area shape="poly" id="edge48_Node000040_Node000040" title=" " alt="" coords="802,1082,798,1074,802,1064,813,1058,830,1056,848,1059,860,1067,854,1068,846,1064,830,1061,814,1063,806,1068,804,1074,807,1083"/>
-<area shape="poly" id="edge50_Node000041_Node000041" title=" " alt="" coords="602,700,592,691,594,679,608,672,632,669,662,674,669,681,671,689,666,688,665,683,660,679,631,675,609,677,599,683,598,689,607,699"/>
-<area shape="poly" id="edge52_Node000042_Node000042" title=" " alt="" coords="596,773,592,764,596,755,610,749,632,747,655,749,669,757,664,759,653,754,631,752,611,754,600,759,597,764,602,773"/>
-<area shape="poly" id="edge54_Node000043_Node000043" title=" " alt="" coords="596,850,592,842,596,832,610,826,632,824,655,827,669,835,664,836,653,832,631,829,611,831,600,836,597,842,602,850"/>
-<area shape="poly" id="edge58_Node000044_Node000039" title=" " alt="" coords="690,1161,776,1185,771,1186,692,1166"/>
-<area shape="poly" id="edge59_Node000044_Node000040" title=" " alt="" coords="691,1130,774,1111,769,1114,694,1135"/>
-<area shape="poly" id="edge57_Node000044_Node000044" title=" " alt="" coords="596,1133,592,1124,596,1115,610,1109,632,1107,655,1109,669,1117,664,1119,653,1114,631,1112,611,1114,600,1119,597,1124,602,1133"/>
-<area shape="poly" id="edge63_Node000045_Node000040" title=" " alt="" coords="693,950,734,967,761,990,784,1016,817,1069,812,1069,779,1019,757,993,731,972,694,955"/>
-<area shape="poly" id="edge62_Node000045_Node000045" title=" " alt="" coords="596,928,592,919,596,910,610,903,632,901,655,904,669,912,664,913,653,909,631,907,611,909,600,913,597,919,602,928"/>
-<area shape="poly" id="edge66_Node000050_Node000050" title=" " alt="" coords="596,1005,592,996,596,987,610,981,632,979,655,981,669,989,664,991,653,986,631,984,611,986,600,991,597,996,602,1005"/>
-<area shape="poly" id="edge69_Node000059_Node000020" title=" " alt="" coords="683,1351,796,1352,791,1355,685,1356"/>
-<area shape="poly" id="edge70_Node000059_Node000059" title=" " alt="" coords="596,1338,592,1330,596,1320,610,1314,632,1312,655,1315,669,1323,664,1324,653,1320,631,1317,611,1319,600,1324,597,1330,602,1339"/>
-<area shape="poly" id="edge73_Node000064_Node000064" title=" " alt="" coords="385,956,381,947,385,938,398,931,419,929,441,932,454,940,449,942,439,937,419,935,399,937,389,941,386,947,391,956"/>
-<area shape="poly" id="edge75_Node000066_Node000066" title=" " alt="" coords="385,1110,381,1102,385,1092,398,1086,419,1084,441,1087,454,1095,449,1096,439,1092,419,1089,399,1091,389,1096,386,1102,391,1110"/>
-<area shape="poly" id="edge79_Node000067_Node000067" title=" " alt="" coords="199,1730,195,1722,199,1712,211,1706,230,1704,251,1707,264,1715,258,1716,249,1712,230,1709,213,1711,203,1716,200,1722,204,1731"/>
-<area shape="rect" id="Node000068" href="$de/dbd/keyboard_8c.html#a2f3a48f837a59d9c64ddfd20ef3080e9" title="Pops byte from the keyboard key buffer." alt="" coords="368,1924,469,1954"/>
-<area shape="poly" id="edge77_Node000067_Node000068" title=" " alt="" coords="244,1758,292,1817,357,1886,388,1915,382,1914,353,1890,288,1820,243,1763"/>
-<area shape="poly" id="edge78_Node000068_Node000068" title=" " alt="" coords="386,1922,381,1915,385,1906,398,1899,419,1897,441,1900,454,1909,449,1908,439,1905,419,1903,399,1905,389,1909,386,1915,390,1925"/>
-<area shape="poly" id="edge84_Node000069_Node000010" title=" " alt="" coords="256,713,382,792,378,794,257,718"/>
-<area shape="poly" id="edge81_Node000069_Node000034" title=" " alt="" coords="243,713,292,771,357,841,389,869,384,871,353,845,288,775,244,718"/>
-<area shape="poly" id="edge85_Node000069_Node000069" title=" " alt="" coords="199,685,195,676,199,667,211,661,230,659,251,661,263,669,259,671,249,666,230,664,213,666,203,671,200,676,204,685"/>
-<area shape="rect" id="Node000070" href="$d2/d29/heap_8c.html#a7e7a6625a49b6a560a47ae7575575264" title="Initialize the heap and grow it the initial amount of pages." alt="" coords="380,415,457,444"/>
-<area shape="poly" id="edge82_Node000069_Node000070" title=" " alt="" coords="233,684,246,640,270,579,305,513,328,482,353,454,368,445,365,450,357,458,332,485,310,516,275,581,251,642,238,685"/>
-<area shape="rect" id="Node000074" href="$d7/ddc/pmm_8c.html#ab0f5a3e0f7f54c3865a72498b6908ab1" title="Initialize the physical memory manager." alt="" coords="380,492,458,522"/>
-<area shape="poly" id="edge86_Node000069_Node000074" title=" " alt="" coords="237,684,280,612,314,569,353,531,367,524,364,528,357,536,318,573,285,615,242,686"/>
-<area shape="rect" id="Node000075" href="$da/d15/vars_8c.html#a1af7df566da5adba4f2f4b7080877b7b" title="Sets the offset for the HDDM." alt="" coords="356,569,481,599"/>
-<area shape="poly" id="edge88_Node000069_Node000075" title=" " alt="" coords="248,683,295,647,354,609,366,604,362,608,356,613,298,651,252,686"/>
-<area shape="rect" id="Node000076" href="$db/d43/vmm_8c.html#a42ed1c652eb3793ecfa7a6668ecb4869" title="Add a region to the kernel address space." alt="" coords="355,647,482,676"/>
-<area shape="poly" id="edge90_Node000069_Node000076" title=" " alt="" coords="279,688,342,676,338,680,282,692"/>
-<area shape="rect" id="Node000077" href="$db/d43/vmm_8c.html#a34e0e13c32b08fd108582567c29ccebf" title="Initialize the virtual memory manager and the kernel address space." alt="" coords="380,724,457,754"/>
-<area shape="poly" id="edge92_Node000069_Node000077" title=" " alt="" coords="279,708,367,726,362,729,282,713"/>
-<area shape="poly" id="edge83_Node000070_Node000070" title=" " alt="" coords="385,415,381,406,385,396,398,390,419,388,441,391,454,398,449,400,439,396,419,393,399,395,389,400,386,406,391,414"/>
-<area shape="poly" id="edge87_Node000074_Node000074" title=" " alt="" coords="385,492,381,483,385,474,398,467,419,465,441,468,454,476,449,478,439,473,419,471,399,473,389,477,386,483,391,491"/>
-<area shape="poly" id="edge89_Node000075_Node000075" title=" " alt="" coords="385,569,381,560,385,551,398,545,419,543,441,545,454,553,449,555,439,550,419,548,399,550,389,555,386,560,391,569"/>
-<area shape="poly" id="edge91_Node000076_Node000076" title=" " alt="" coords="385,647,381,638,385,628,398,622,419,620,441,623,454,630,449,632,439,628,419,625,399,627,389,632,386,638,391,646"/>
-<area shape="poly" id="edge93_Node000077_Node000077" title=" " alt="" coords="385,724,381,715,385,706,398,699,419,697,441,700,454,708,449,710,439,705,419,703,399,705,389,709,386,715,391,723"/>
-<area shape="poly" id="edge102_Node000078_Node000010" title=" " alt="" coords="232,1434,353,841,375,826,372,831,357,844,237,1435"/>
-<area shape="poly" id="edge99_Node000078_Node000017" title=" " alt="" coords="274,1451,511,1469,668,1477,829,1480,985,1480,1023,1476,1056,1465,1087,1448,1114,1424,1138,1397,1159,1365,1194,1293,1220,1216,1238,1142,1257,1028,1260,1024,1243,1143,1225,1218,1199,1295,1164,1368,1142,1400,1117,1428,1090,1452,1058,1470,1024,1481,986,1485,828,1485,668,1482,511,1474,276,1456"/>
-<area shape="poly" id="edge101_Node000078_Node000034" title=" " alt="" coords="232,1434,292,1153,329,997,353,919,367,907,386,899,382,903,370,911,357,922,334,998,298,1154,237,1435"/>
-<area shape="poly" id="edge100_Node000078_Node000036" title=" " alt="" coords="245,1433,353,1328,391,1296,387,1300,357,1331,249,1436"/>
-<area shape="poly" id="edge103_Node000078_Node000078" title=" " alt="" coords="199,1435,195,1426,199,1416,211,1410,230,1408,251,1411,263,1419,258,1420,249,1416,230,1413,213,1415,203,1420,200,1426,204,1434"/>
-<area shape="rect" id="Node000079" href="$d0/d56/console_8c.html#aa458c825fb8701dc71639422d2a03385" title="Clears the console (fills with bg color)." alt="" coords="366,1409,471,1439"/>
-<area shape="poly" id="edge95_Node000078_Node000079" title=" " alt="" coords="273,1441,353,1432,349,1435,276,1446"/>
-<area shape="rect" id="Node000080" href="$d0/d56/console_8c.html#acadd2a5d99d952e55a4580dbc8f8739d" title="Initializes the console struct and fills all the properties." alt="" coords="372,1537,465,1567"/>
-<area shape="poly" id="edge97_Node000078_Node000080" title=" " alt="" coords="259,1462,379,1528,374,1530,260,1468"/>
-<area shape="rect" id="Node000081" href="$d2/d72/parser_8c.html#a4667049342d5840b99b6f613c76027fc" title="Checks if a flag is present in a string and if its set to true or false." alt="" coords="374,1615,463,1644"/>
-<area shape="poly" id="edge104_Node000078_Node000081" title=" " alt="" coords="245,1462,294,1515,357,1577,388,1604,383,1605,353,1581,291,1518,245,1468"/>
-<area shape="rect" id="Node000083" href="$d2/d72/parser_8c.html#a94f6308f6d95c1bd09516894b0d14e47" title="Checks if a flag is present in a string." alt="" coords="376,1692,461,1722"/>
-<area shape="poly" id="edge106_Node000078_Node000083" title=" " alt="" coords="239,1462,285,1549,318,1603,357,1654,386,1682,380,1683,353,1658,314,1606,280,1551,238,1467"/>
-<area shape="rect" id="Node000085" href="$d8/d90/serial_8c.html#a3bcc3a07cfa3cd1f90781a819457d548" title="Initializes the serial port &amp; output." alt="" coords="592,1416,671,1446"/>
-<area shape="poly" id="edge108_Node000078_Node000085" title=" " alt="" coords="247,1432,294,1399,323,1383,354,1371,390,1363,418,1361,483,1371,538,1386,589,1408,584,1410,537,1391,482,1376,418,1366,390,1368,356,1376,325,1388,296,1404,251,1436"/>
-<area shape="rect" id="Node000086" href="$d7/df8/log_8c.html#af33ddae3110ad1cab4654dd1180612d2" title="Sets the debug mode." alt="" coords="364,1769,473,1799"/>
-<area shape="poly" id="edge111_Node000078_Node000086" title=" " alt="" coords="236,1462,252,1512,276,1581,311,1658,357,1732,384,1760,379,1760,353,1735,307,1661,271,1583,247,1513,235,1467"/>
-<area shape="rect" id="Node000087" href="$d6/d19/kstring_8c.html#a11bd144d7d44914099a3aeddf1c8567d" title="Compares 2 strings." alt="" coords="387,1847,450,1876"/>
-<area shape="poly" id="edge113_Node000078_Node000087" title=" " alt="" coords="238,1463,298,1650,333,1752,357,1809,383,1838,378,1837,353,1812,328,1754,293,1652,235,1467"/>
-<area shape="poly" id="edge96_Node000079_Node000079" title=" " alt="" coords="385,1409,381,1400,385,1391,398,1385,419,1383,441,1385,454,1393,449,1395,439,1390,419,1388,399,1390,389,1395,386,1400,391,1409"/>
-<area shape="poly" id="edge98_Node000080_Node000080" title=" " alt="" coords="385,1537,381,1528,385,1519,398,1513,419,1511,441,1513,454,1522,449,1522,439,1518,419,1516,399,1518,389,1523,386,1528,391,1537"/>
-<area shape="poly" id="edge105_Node000081_Node000081" title=" " alt="" coords="385,1614,381,1606,385,1596,398,1590,419,1588,441,1591,454,1599,449,1600,439,1596,419,1593,399,1595,389,1600,386,1606,391,1615"/>
-<area shape="poly" id="edge107_Node000083_Node000083" title=" " alt="" coords="385,1691,381,1683,385,1674,398,1667,419,1665,441,1668,454,1677,449,1677,439,1673,419,1671,399,1673,389,1677,386,1683,391,1692"/>
-<area shape="poly" id="edge109_Node000085_Node000020" title=" " alt="" coords="670,1413,798,1365,793,1368,673,1418"/>
-<area shape="poly" id="edge110_Node000085_Node000085" title=" " alt="" coords="596,1415,592,1407,596,1398,610,1391,632,1389,655,1392,669,1400,664,1401,653,1397,631,1395,611,1397,600,1401,597,1407,602,1416"/>
-<area shape="poly" id="edge112_Node000086_Node000086" title=" " alt="" coords="385,1768,381,1760,385,1751,398,1745,419,1743,441,1745,454,1754,449,1754,439,1750,419,1748,399,1750,389,1755,386,1760,390,1770"/>
-<area shape="poly" id="edge114_Node000087_Node000087" title=" " alt="" coords="385,1845,381,1838,385,1828,398,1822,419,1820,441,1823,454,1832,449,1831,439,1828,419,1825,399,1827,389,1832,386,1838,390,1847"/>
-<area shape="poly" id="edge119_Node000088_Node000007" title=" " alt="" coords="241,472,286,423,318,397,354,376,412,358,472,348,530,345,581,347,576,351,530,351,473,354,413,363,356,381,321,401,290,426,246,474"/>
-<area shape="poly" id="edge118_Node000088_Node000010" title=" " alt="" coords="239,501,309,648,322,682,329,709,339,735,357,764,384,791,379,793,353,767,334,737,324,711,317,684,305,651,239,506"/>
-<area shape="poly" id="edge120_Node000088_Node000088" title=" " alt="" coords="199,473,195,464,199,455,211,449,230,447,251,449,263,457,259,459,249,454,230,452,213,454,203,459,200,464,204,473"/>
-<area shape="rect" id="Node000089" href="$d2/d29/heap_8c.html#a87d8585002a620e687d68b38ab387a0e" title="Allocates a block of heap memory of the specified size." alt="" coords="385,287,452,316"/>
-<area shape="poly" id="edge116_Node000088_Node000089" title=" " alt="" coords="238,472,284,407,316,368,353,333,373,321,370,325,357,337,320,372,288,410,243,474"/>
-<area shape="poly" id="edge117_Node000089_Node000089" title=" " alt="" coords="385,287,381,278,385,268,398,262,419,260,441,263,454,270,449,272,439,268,419,265,399,267,389,272,386,278,391,286"/>
+<area shape="rect" id="Node000001" title="The main function called on OS boot." alt="" coords="5,955,111,982"/>
+<area shape="rect" id="Node000002" href="$d0/d29/main_8c.html#a6aa1ec39fea4415e59a5fd09d9fc9093" title="Initialize and test the GDT &amp; IST." alt="" coords="192,341,286,369"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,954,227,382,231,386,66,955"/>
+<area shape="rect" id="Node000034" href="$d0/d29/main_8c.html#aedf4780efccd3a32bf75b0d9f08b2f47" title="Halts the CPU, outputs the uptime, and outputs the user input to the console." alt="" coords="414,1185,455,1213"/>
+<area shape="poly" id="edge29_Node000001_Node000034" title=" " alt="" coords="83,980,402,1177,398,1181,82,986"/>
+<area shape="rect" id="Node000040" href="$d0/d29/main_8c.html#a69e8694f6ec19abb240e39fa00a36ec9" title="Initialize the interrupt system." alt="" coords="159,955,319,982"/>
+<area shape="poly" id="edge40_Node000001_Node000040" title=" " alt="" coords="109,966,145,967,141,970,112,971"/>
+<area shape="rect" id="Node000072" href="$de/dbd/keyboard_8c.html#a82e8f438b541d45b64e68863d84ff953" title="Waits for a key to be pressed and returns the character." alt="" coords="188,1417,290,1445"/>
+<area shape="poly" id="edge48_Node000001_Node000072" title=" " alt="" coords="63,980,97,1115,125,1208,161,1301,190,1356,221,1404,216,1404,186,1359,156,1303,120,1210,92,1117,62,986"/>
+<area shape="rect" id="Node000073" href="$d0/d29/main_8c.html#a4ca1475157d8c041b9c55b1fbc46ada1" title="Initialize the memory systems (Physical Memory Manager, Virtual Memory Manager, etc...." alt="" coords="187,1263,291,1290"/>
+<area shape="poly" id="edge50_Node000001_Node000073" title=" " alt="" coords="69,981,224,1248,219,1250,66,985"/>
+<area shape="rect" id="Node000082" href="$d0/d29/main_8c.html#ab23b1795d5e27c02a18e9b635104b585" title="Initialize the output systems (serial and framebuffer console) and parse any flags." alt="" coords="193,649,284,677"/>
+<area shape="poly" id="edge58_Node000001_Node000082" title=" " alt="" coords="65,953,222,688,221,693,70,955"/>
+<area shape="rect" id="Node000091" href="$d3/d3f/task_8c.html#a0dd765564611ce3bf2bd466fe2ca4ae5" title="Initializes the task subsystem (creates the initial task)." alt="" coords="396,84,473,112"/>
+<area shape="poly" id="edge71_Node000001_Node000091" title=" " alt="" coords="58,954,66,837,85,653,99,555,115,463,134,385,156,329,180,292,208,258,271,198,336,151,393,117,390,122,339,155,274,203,212,262,184,295,161,331,139,386,120,464,104,555,91,653,72,837,63,954"/>
+<area shape="rect" id="Node000003" href="$de/d68/gdt_8c.html#af601ef29f4118bb4df2435fdd278ace1" title="Initializes the gdt and loads it." alt="" coords="399,161,469,189"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="253,340,408,197,406,202,257,343"/>
+<area shape="rect" id="Node000008" href="$d5/d05/idt_8c.html#a42ea541423c53a479403b58384e19df7" title="Initializes the IDT and loads it." alt="" coords="401,265,467,293"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="275,339,388,295,385,299,279,343"/>
+<area shape="rect" id="Node000010" href="$da/d28/kprintf_8h.html#a4e18a6c4cd7880887ddf02af2a71286d" title="Wrapper for a standard print." alt="" coords="582,777,646,805"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="285,359,337,369,395,387,453,415,479,433,503,455,532,491,556,531,574,574,588,617,606,699,614,762,608,761,601,700,583,619,569,576,551,534,528,494,499,458,476,437,450,420,393,392,336,374,288,363"/>
+<area shape="rect" id="Node000004" href="$de/d68/gdt_8c.html#ae321dad8b17777ddf68b3a567f09131f" title="Sets an entry of the gdt with the correct access and flags." alt="" coords="559,109,669,137"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="468,163,551,140,547,144,471,167"/>
+<area shape="rect" id="Node000005" href="$de/d68/gdt_8c.html#a7c1c462cf4d8a4de0aa8a88b990804c5" title="Generates the access byte for the GDT." alt="" coords="549,161,679,189"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="468,173,536,174,531,177,471,177"/>
+<area shape="rect" id="Node000006" href="$de/d68/gdt_8c.html#ad8cc03db529e992d998bd5e8158ae776" title="Generates the flag byte for the GDT." alt="" coords="559,213,669,241"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="469,183,551,207,547,210,471,188"/>
+<area shape="rect" id="Node000007" href="$d6/d19/kstring_8c.html#aba088e716bccbc96d42da97e96316df1" title="Copies memory from one address to the other without overlapping." alt="" coords="575,57,653,85"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="452,159,495,128,548,96,563,90,559,94,551,100,498,133,456,162"/>
+<area shape="rect" id="Node000009" href="$d5/d05/idt_8c.html#aefbd2c74083ff4490cf9bcdfe89e39f0" title="Sets a gate (entry) for the idt." alt="" coords="563,265,665,293"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="467,277,550,278,546,281,469,281"/>
+<area shape="rect" id="Node000011" href="$df/d87/kprintf_8c.html#a28dfb037d64e8ddb8e2d7cdda1f8a746" title="Sends characters to print in the console and serial." alt="" coords="1199,828,1256,856"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="646,781,726,767,844,765,983,773,1151,789,1177,801,1201,818,1196,818,1175,805,1150,794,982,778,844,771,727,772,648,786"/>
+<area shape="rect" id="Node000022" href="$df/d87/kprintf_8c.html#a76ae478dcf2e297f21f84a84ed98c5ac" title="Handles printing a formatted string." alt="" coords="745,803,818,830"/>
+<area shape="poly" id="edge20_Node000010_Node000022" title=" " alt="" coords="646,793,732,808,727,810,647,799"/>
+<area shape="rect" id="Node000028" href="$df/d87/kprintf_8c.html#a597a41623e54bf87757baada28e7757a" title="Prepares a signed number to be printed through the unsigned print." alt="" coords="884,879,985,906"/>
+<area shape="poly" id="edge27_Node000010_Node000028" title=" " alt="" coords="643,803,728,839,801,861,872,879,867,881,799,866,726,844,643,808"/>
+<area shape="rect" id="Node000029" href="$df/d87/kprintf_8c.html#ac434770f0e279f8873a5c452d32bb1f4" title="Prints unsigned integers of any base lower than base 36." alt="" coords="1033,828,1151,856"/>
+<area shape="poly" id="edge28_Node000010_Node000029" title=" " alt="" coords="646,787,794,786,890,793,986,807,1037,822,1032,823,985,812,889,798,794,791,647,792"/>
+<area shape="rect" id="Node000012" href="$d0/d56/console_8c.html#a2cc63b35773608752e7c1185616acddd" title="Arranges the cursor and prints characters." alt="" coords="1324,1004,1430,1032"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1242,854,1357,993,1352,992,1240,859"/>
+<area shape="rect" id="Node000017" href="$d0/d56/console_8c.html#a694561e6566ecd06867591e5523a3329" title="Returns the status of the console (initialized or uninitialized)." alt="" coords="1304,597,1450,625"/>
+<area shape="poly" id="edge16_Node000011_Node000017" title=" " alt="" coords="1236,826,1356,640,1360,637,1240,829"/>
+<area shape="rect" id="Node000019" href="$d8/d90/serial_8c.html#a9c751f48f189bdf68240e476f01ea070" title="Prints a character to serial port." alt="" coords="1331,853,1423,881"/>
+<area shape="poly" id="edge17_Node000011_Node000019" title=" " alt="" coords="1256,844,1318,856,1313,857,1257,849"/>
+<area shape="rect" id="Node000013" href="$d0/d56/console_8c.html#afd4e0293e3ce864fc90251b8200bd8ce" title="Draws a character to the console." alt="" coords="1498,979,1587,1006"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="1430,1007,1486,1001,1480,1002,1431,1012"/>
+<area shape="rect" id="Node000014" href="$d0/d56/console_8c.html#a594f1f31ef96bcf4e7e3494fa5ab02f6" title="Scrolls the whole console up." alt="" coords="1503,1031,1582,1058"/>
+<area shape="poly" id="edge13_Node000012_Node000014" title=" " alt="" coords="1431,1024,1490,1035,1485,1036,1431,1029"/>
+<area shape="rect" id="Node000015" href="$d0/d56/console_8c.html#a00638552597f10994dcb3cad7c1ae943" title="Fills 32 bytes count times starting at dest with value." alt="" coords="1654,1081,1708,1109"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1583,1056,1642,1080,1637,1080,1582,1062"/>
+<area shape="rect" id="Node000016" href="$d6/d19/kstring_8c.html#a340d11725e5c81a874f508fbcdf1c5ef" title="Copies memory from one address to the other with possible overlap." alt="" coords="1635,1029,1727,1057"/>
+<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="1582,1041,1622,1043,1616,1044,1583,1047"/>
+<area shape="poly" id="edge19_Node000019_Node000019" title=" " alt="" coords="1351,852,1346,844,1350,835,1360,829,1377,827,1395,829,1406,838,1401,837,1393,834,1377,832,1362,834,1354,838,1352,844,1356,854"/>
+<area shape="rect" id="Node000020" href="$dc/dac/io_8h.html#a2e1e8e2c5724c1e8fd2dff2eada06479" title="Inputs a byte from the specified port." alt="" coords="1522,853,1563,881"/>
+<area shape="poly" id="edge18_Node000019_Node000020" title=" " alt="" coords="1423,865,1509,867,1504,868,1424,870"/>
+<area shape="poly" id="edge21_Node000022_Node000011" title=" " alt="" coords="817,810,881,804,964,801,1057,803,1151,814,1187,825,1181,826,1150,819,1057,808,964,806,881,810,819,815"/>
+<area shape="poly" id="edge22_Node000022_Node000028" title=" " alt="" coords="811,828,894,871,889,872,811,834"/>
+<area shape="poly" id="edge26_Node000022_Node000029" title=" " alt="" coords="817,817,1020,835,1015,837,819,822"/>
+<area shape="poly" id="edge23_Node000028_Node000011" title=" " alt="" coords="985,887,1064,879,1150,865,1186,857,1181,859,1151,870,1064,884,987,892"/>
+<area shape="poly" id="edge24_Node000028_Node000029" title=" " alt="" coords="979,876,1035,860,1030,862,981,881"/>
+<area shape="poly" id="edge25_Node000029_Node000011" title=" " alt="" coords="1150,839,1186,841,1180,843,1152,844"/>
+<area shape="poly" id="edge37_Node000034_Node000010" title=" " alt="" coords="454,1192,478,1182,499,1165,516,1141,527,1118,534,1074,536,1026,547,968,600,821,603,817,552,969,542,1027,540,1074,532,1119,521,1143,503,1169,481,1187,456,1197"/>
+<area shape="poly" id="edge32_Node000034_Node000012" title=" " alt="" coords="454,1194,477,1188,500,1177,514,1163,522,1148,531,1132,548,1118,580,1103,609,1093,660,1087,780,1093,936,1093,1040,1087,1143,1072,1236,1052,1315,1035,1310,1037,1237,1058,1144,1077,1040,1092,936,1098,780,1098,660,1092,610,1098,582,1108,551,1123,535,1136,527,1150,519,1166,503,1181,479,1193,456,1199"/>
+<area shape="poly" id="edge38_Node000034_Node000014" title=" " alt="" coords="455,1202,479,1211,503,1224,518,1237,527,1250,536,1262,551,1273,611,1296,661,1302,780,1298,1228,1298,1280,1291,1329,1272,1373,1243,1414,1209,1450,1171,1480,1134,1523,1073,1528,1070,1484,1137,1454,1175,1417,1213,1376,1248,1331,1276,1282,1296,1229,1303,780,1303,661,1307,609,1301,548,1278,532,1266,522,1253,514,1241,500,1228,477,1216,455,1207"/>
+<area shape="poly" id="edge39_Node000034_Node000019" title=" " alt="" coords="454,1195,478,1189,500,1177,516,1155,523,1132,529,1107,548,1084,575,1065,609,1048,696,1013,800,981,914,952,1141,905,1318,876,1313,877,1142,910,915,958,801,987,697,1018,611,1052,577,1070,551,1088,534,1110,528,1133,521,1157,503,1181,480,1194,456,1200"/>
+<area shape="rect" id="Node000035" href="$d0/d56/console_8c.html#aa458c825fb8701dc71639422d2a03385" title="Clears the console (fills with bg color)." alt="" coords="559,980,669,1008"/>
+<area shape="poly" id="edge30_Node000034_Node000035" title=" " alt="" coords="454,1192,478,1182,499,1165,512,1148,519,1130,523,1096,527,1061,534,1043,547,1024,558,1018,562,1015,551,1028,539,1045,532,1063,528,1097,524,1132,517,1150,503,1169,481,1186,457,1196"/>
+<area shape="rect" id="Node000036" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="568,1132,660,1160"/>
+<area shape="poly" id="edge33_Node000034_Node000036" title=" " alt="" coords="454,1191,556,1163,551,1165,457,1196"/>
+<area shape="rect" id="Node000037" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="576,1184,652,1212"/>
+<area shape="poly" id="edge34_Node000034_Node000037" title=" " alt="" coords="455,1196,563,1197,558,1199,456,1202"/>
+<area shape="rect" id="Node000038" href="$de/dbd/keyboard_8c.html#a2f3a48f837a59d9c64ddfd20ef3080e9" title="Pops byte from the keyboard key buffer." alt="" coords="562,1416,666,1444"/>
+<area shape="poly" id="edge35_Node000034_Node000038" title=" " alt="" coords="455,1201,480,1209,503,1224,522,1246,532,1268,540,1291,552,1318,599,1403,594,1402,547,1320,535,1293,527,1270,518,1249,500,1228,478,1214,456,1206"/>
+<area shape="rect" id="Node000039" href="$de/dbd/keyboard_8c.html#a4f9ed799c1ac26bb8272a16d6d66a10d" title="Convert a keyboard byte into the correct char." alt="" coords="564,1236,664,1264"/>
+<area shape="poly" id="edge36_Node000034_Node000039" title=" " alt="" coords="455,1202,552,1231,546,1232,456,1208"/>
+<area shape="poly" id="edge31_Node000035_Node000015" title=" " alt="" coords="670,996,1640,1089,1637,1094,670,1002"/>
+<area shape="poly" id="edge45_Node000040_Node000010" title=" " alt="" coords="279,952,399,908,500,865,543,839,585,812,581,816,546,843,503,870,401,912,282,956"/>
+<area shape="rect" id="Node000041" href="$d7/df8/log_8c.html#a13f3fced0262ec3f3106c1238e6c148c" title="Gets the current value of LOG_ENABLE_DEBUG." alt="" coords="378,828,490,856"/>
+<area shape="poly" id="edge41_Node000040_Node000041" title=" " alt="" coords="255,953,304,914,366,872,388,861,385,865,368,876,307,918,259,956"/>
+<area shape="rect" id="Node000042" href="$d7/d00/apic_8c.html#a895541dea2c1c833a86bd75aee1b27c6" title="Initializes the APIC and LAPIC Timer." alt="" coords="396,1032,472,1060"/>
+<area shape="poly" id="edge42_Node000040_Node000042" title=" " alt="" coords="276,980,385,1025,381,1027,276,985"/>
+<area shape="rect" id="Node000064" href="$de/dbd/keyboard_8c.html#a5aae8263abc1dec4671638e7ed4af681" title="Initialize the keyboard driver and register the handler with the IRQ handler." alt="" coords="727,929,836,957"/>
+<area shape="poly" id="edge43_Node000040_Node000064" title=" " alt="" coords="319,962,713,944,710,948,320,967"/>
+<area shape="rect" id="Node000069" href="$da/dde/pic_8c.html#a3bdbd3d92c881434f99094b82b1c5e9a" title="Initializes the PIC using ICWs and mask all lines." alt="" coords="390,1084,479,1112"/>
+<area shape="poly" id="edge46_Node000040_Node000069" title=" " alt="" coords="254,980,304,1023,368,1069,381,1077,375,1078,366,1073,301,1027,255,985"/>
+<area shape="rect" id="Node000071" href="$d6/dbf/pit_8c.html#a5c88262b5e21b4ee8cf409226629bd36" title="Initialize the PIT timer." alt="" coords="401,980,467,1008"/>
+<area shape="poly" id="edge47_Node000040_Node000071" title=" " alt="" coords="319,976,388,986,383,989,321,981"/>
+<area shape="poly" id="edge44_Node000064_Node000020" title=" " alt="" coords="836,941,1091,940,1229,941,1308,934,1385,918,1454,897,1510,880,1505,882,1456,902,1387,923,1309,939,1229,946,1091,946,837,946"/>
+<area shape="poly" id="edge49_Node000072_Node000038" title=" " alt="" coords="266,1443,313,1465,368,1482,434,1491,464,1489,501,1482,541,1468,576,1452,581,1451,543,1473,502,1487,464,1495,434,1497,366,1487,311,1470,265,1448"/>
+<area shape="poly" id="edge53_Node000073_Node000010" title=" " alt="" coords="253,1260,301,1217,366,1171,405,1156,438,1151,469,1144,484,1135,499,1121,514,1103,524,1086,533,1051,537,1014,547,968,601,822,604,817,552,969,542,1015,538,1052,529,1087,519,1106,503,1125,487,1140,471,1149,439,1157,406,1162,368,1176,304,1222,256,1264"/>
+<area shape="poly" id="edge51_Node000073_Node000034" title=" " alt="" coords="275,1260,401,1211,397,1214,277,1265"/>
+<area shape="rect" id="Node000074" href="$d2/d29/heap_8c.html#a7e7a6625a49b6a560a47ae7575575264" title="Initialize the heap and grow it the initial amount of pages." alt="" coords="394,1289,475,1317"/>
+<area shape="poly" id="edge52_Node000073_Node000074" title=" " alt="" coords="291,1281,381,1295,376,1297,292,1286"/>
+<area shape="rect" id="Node000078" href="$d7/ddc/pmm_8c.html#ab0f5a3e0f7f54c3865a72498b6908ab1" title="Initialize the physical memory manager." alt="" coords="392,1341,476,1369"/>
+<area shape="poly" id="edge54_Node000073_Node000078" title=" " alt="" coords="275,1288,368,1326,386,1335,380,1335,366,1331,275,1294"/>
+<area shape="rect" id="Node000079" href="$da/d15/vars_8c.html#a1af7df566da5adba4f2f4b7080877b7b" title="Sets the offset for the HDDM." alt="" coords="370,1393,499,1421"/>
+<area shape="poly" id="edge55_Node000073_Node000079" title=" " alt="" coords="255,1288,304,1332,368,1378,380,1387,375,1386,366,1383,301,1336,254,1294"/>
+<area shape="rect" id="Node000080" href="$db/d43/vmm_8c.html#a42ed1c652eb3793ecfa7a6668ecb4869" title="Add a region to the kernel address space." alt="" coords="367,1445,501,1473"/>
+<area shape="poly" id="edge56_Node000073_Node000080" title=" " alt="" coords="249,1288,296,1356,329,1395,369,1430,378,1438,373,1437,365,1435,326,1399,291,1359,247,1293"/>
+<area shape="rect" id="Node000081" href="$db/d43/vmm_8c.html#a34e0e13c32b08fd108582567c29ccebf" title="Initialize the virtual memory manager and the kernel address space." alt="" coords="392,1237,476,1265"/>
+<area shape="poly" id="edge57_Node000073_Node000081" title=" " alt="" coords="290,1267,379,1257,374,1260,292,1272"/>
+<area shape="poly" id="edge64_Node000082_Node000010" title=" " alt="" coords="272,675,368,713,475,748,569,777,565,779,473,753,366,718,274,680"/>
+<area shape="poly" id="edge61_Node000082_Node000017" title=" " alt="" coords="241,649,253,602,276,537,313,467,337,435,365,406,425,362,479,339,538,329,613,327,936,327,971,329,1006,335,1074,357,1138,390,1196,429,1249,472,1294,514,1358,585,1353,585,1290,518,1245,476,1193,434,1135,395,1072,362,1005,341,971,335,936,332,613,332,538,334,480,344,427,367,369,411,341,438,318,470,281,540,258,604,246,650"/>
+<area shape="poly" id="edge63_Node000082_Node000034" title=" " alt="" coords="245,675,322,943,333,994,339,1035,349,1075,369,1122,387,1149,409,1175,404,1174,383,1152,365,1124,344,1076,334,1036,328,995,316,944,243,680"/>
+<area shape="poly" id="edge59_Node000082_Node000035" title=" " alt="" coords="255,675,305,717,368,762,405,778,437,785,468,793,503,814,538,850,566,891,604,966,599,965,562,893,534,853,500,819,466,798,436,790,404,783,366,767,301,722,256,680"/>
+<area shape="poly" id="edge62_Node000082_Node000041" title=" " alt="" coords="249,675,298,738,331,774,369,808,386,820,381,821,365,812,327,778,294,741,250,680"/>
+<area shape="rect" id="Node000083" href="$d0/d56/console_8c.html#acadd2a5d99d952e55a4580dbc8f8739d" title="Initializes the console struct and fills all the properties." alt="" coords="384,468,484,496"/>
+<area shape="poly" id="edge60_Node000082_Node000083" title=" " alt="" coords="246,648,292,581,326,541,365,506,377,501,374,505,369,511,330,545,296,584,251,650"/>
+<area shape="rect" id="Node000084" href="$d2/d72/parser_8c.html#a4667049342d5840b99b6f613c76027fc" title="Checks if a flag is present in a string and if its set to true or false." alt="" coords="388,520,480,548"/>
+<area shape="poly" id="edge65_Node000082_Node000084" title=" " alt="" coords="252,647,301,604,366,558,380,553,376,557,368,563,304,609,257,650"/>
+<area shape="rect" id="Node000086" href="$d2/d72/parser_8c.html#a94f6308f6d95c1bd09516894b0d14e47" title="Checks if a flag is present in a string." alt="" coords="390,572,478,600"/>
+<area shape="poly" id="edge66_Node000082_Node000086" title=" " alt="" coords="274,647,385,604,381,608,278,651"/>
+<area shape="rect" id="Node000088" href="$d8/d90/serial_8c.html#a3bcc3a07cfa3cd1f90781a819457d548" title="Initializes the serial port &amp; output." alt="" coords="892,367,977,394"/>
+<area shape="poly" id="edge67_Node000082_Node000088" title=" " alt="" coords="242,648,255,609,280,555,316,500,339,475,366,454,429,420,498,395,570,379,641,369,710,364,774,364,879,372,874,374,774,369,710,370,641,374,571,384,500,400,432,425,368,459,343,479,321,503,285,558,260,611,247,650"/>
+<area shape="rect" id="Node000089" href="$d7/df8/log_8c.html#af33ddae3110ad1cab4654dd1180612d2" title="Sets the debug mode." alt="" coords="378,624,490,652"/>
+<area shape="poly" id="edge69_Node000082_Node000089" title=" " alt="" coords="283,655,365,645,361,649,286,659"/>
+<area shape="rect" id="Node000090" href="$d6/d19/kstring_8c.html#a11bd144d7d44914099a3aeddf1c8567d" title="Compares 2 strings." alt="" coords="401,676,467,704"/>
+<area shape="poly" id="edge70_Node000082_Node000090" title=" " alt="" coords="284,667,387,682,383,685,286,672"/>
+<area shape="poly" id="edge68_Node000088_Node000020" title=" " alt="" coords="977,383,1074,399,1136,414,1202,435,1269,461,1336,494,1398,535,1452,584,1476,614,1495,647,1521,717,1536,784,1542,839,1537,836,1531,785,1516,719,1490,649,1471,617,1448,588,1394,539,1333,499,1267,466,1200,440,1134,420,1073,405,978,388"/>
+<area shape="poly" id="edge74_Node000091_Node000007" title=" " alt="" coords="471,90,562,77,558,81,475,94"/>
+<area shape="poly" id="edge73_Node000091_Node000010" title=" " alt="" coords="461,110,485,127,504,149,517,186,532,251,564,431,611,762,606,761,559,432,527,252,512,187,499,151,481,130,463,115"/>
+<area shape="rect" id="Node000092" href="$d2/d29/heap_8c.html#a87d8585002a620e687d68b38ab387a0e" title="Allocates a block of heap memory of the specified size." alt="" coords="577,5,651,33"/>
+<area shape="poly" id="edge72_Node000091_Node000092" title=" " alt="" coords="464,82,548,43,566,38,562,41,550,48,468,85"/>
 </map>

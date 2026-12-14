@@ -68,11 +68,9 @@ var annotated_dup =
     [ "psf1_header", "d4/d4f/structpsf1__header.html", null ],
     [ "psf2_header", "df/ded/structpsf2__header.html", null ],
     [ "rgb", "df/d80/structrgb.html", null ],
-    [ "semaphore", "d1/df3/structsemaphore.html", null ],
-    [ "sp_t_thread_info", "d3/db3/structsp__t__thread__info.html", null ],
+    [ "semaphore", "d1/df3/structsemaphore.html", "d1/df3/structsemaphore" ],
     [ "spinlock_t", "d9/dda/structspinlock__t.html", null ],
     [ "task", "db/da2/structtask.html", "db/da2/structtask" ],
-    [ "task_list_2", "d6/d6c/structtask__list__2.html", null ],
     [ "vmm_region", "d8/db8/structvmm__region.html", "d8/db8/structvmm__region" ],
     [ "xoshiro256ss_t", "dd/db2/structxoshiro256ss__t.html", null ]
 ];

@@ -1,0 +1,21 @@
+<map id="sem_wait" name="sem_wait">
+<area shape="rect" id="Node000001" title="Wait on a semaphore." alt="" coords="5,108,90,136"/>
+<area shape="rect" id="Node000002" href="$db/dbe/sched_8c.html#ac48128e72b303ea22d8ec641a9516b15" title="Runs the next task in the schedule." alt="" coords="186,7,265,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="62,106,95,78,136,50,173,36,169,39,139,55,98,82,66,109"/>
+<area shape="rect" id="Node000004" href="$d3/d2d/spinlock_8c.html#ae7d9d45fdc36aa1956a419ac7436185b" title="Acquire a spinlock." alt="" coords="369,57,451,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="89,106,137,94,252,78,356,72,351,74,253,83,138,99,91,111"/>
+<area shape="rect" id="Node000005" href="$d3/d2d/spinlock_8c.html#a2e6ae2057ee835a2b0aaab4d7b823064" title="Save the irq flags and acquire a spinlock." alt="" coords="153,108,298,136"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="89,119,140,120,135,123,91,124"/>
+<area shape="rect" id="Node000007" href="$d3/d2d/spinlock_8c.html#a3e1ce11eb470eb4577c8fcafbf6fad66" title="Release a spinlock." alt="" coords="361,161,459,189"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="90,133,138,145,247,161,348,171,343,172,247,166,137,150,90,138"/>
+<area shape="rect" id="Node000008" href="$d3/d2d/spinlock_8c.html#a3efcbce2193507bced9438ae958a0c67" title="Restore the irq flags and release a spinlock." alt="" coords="138,209,313,237"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="65,134,98,161,139,189,166,203,161,204,136,193,95,166,64,139"/>
+<area shape="rect" id="Node000003" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="368,5,452,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="265,18,355,18,350,21,266,23"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="278,105,356,85,351,87,279,110"/>
+<area shape="rect" id="Node000006" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="372,109,448,137"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="298,120,359,122,354,123,299,125"/>
+<area shape="poly" id="edge10_Node000008_Node000007" title=" " alt="" coords="281,206,343,192,348,191,282,211"/>
+<area shape="rect" id="Node000009" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="364,213,456,241"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="313,222,352,226,347,226,314,228"/>
+</map>

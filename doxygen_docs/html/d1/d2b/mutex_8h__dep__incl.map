@@ -1,7 +1,9 @@
 <map id="kernel/src/include/kernel/mutex.h" name="kernel/src/include/kernel/mutex.h">
-<area shape="rect" id="Node000001" title="Locking using mutual exclusion." alt="" coords="117,5,249,54"/>
-<area shape="rect" id="Node000002" href="$d8/d62/mutex_8c.html" title="Locking using mutual exclusion." alt="" coords="5,102,169,151"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,64,113,103,109,99,146,66"/>
-<area shape="rect" id="Node000003" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="192,112,366,141"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="219,62,267,111,262,111,217,67"/>
+<area shape="rect" id="Node000001" title="Locking using mutual exclusion." alt="" coords="217,5,352,50"/>
+<area shape="rect" id="Node000002" href="$d8/d62/mutex_8c.html" title="Locking using mutual exclusion." alt="" coords="5,98,172,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,56,136,100,134,95,221,58"/>
+<area shape="rect" id="Node000003" href="$d0/d29/main_8c.html" title="Main File for the experimental kernel &amp; OS." alt="" coords="196,106,373,134"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="286,64,287,107,282,104,283,67"/>
+<area shape="rect" id="Node000004" href="$d3/d3f/task_8c.html" title="Thread management." alt="" coords="397,98,572,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="347,54,439,97,434,98,346,59"/>
 </map>

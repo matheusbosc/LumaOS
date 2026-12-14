@@ -1,10 +1,7 @@
 <map id="timer_irq" name="timer_irq">
-<area shape="rect" id="Node000001" title="Handles the timer." alt="" coords="5,68,83,98"/>
-<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="18,68,15,59,18,50,28,44,44,41,61,44,72,52,66,53,59,49,44,47,30,49,22,53,20,59,23,67"/>
-<area shape="rect" id="Node000002" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="148,29,226,59"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,70,135,57,130,60,84,75"/>
-<area shape="rect" id="Node000003" href="$db/dbe/sched_8c.html#a9008cc0035bc84fe07374b2c370b01f3" title="Wake up all sleeping threads if possible." alt="" coords="131,107,243,136"/>
-<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="83,91,118,101,113,103,83,96"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="161,28,157,20,161,11,171,5,187,3,204,5,215,14,209,14,202,10,187,8,173,10,165,14,163,20,166,30"/>
-<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="161,105,157,98,161,88,171,82,187,80,204,83,214,92,209,91,202,88,187,85,173,87,165,92,163,98,166,107"/>
+<area shape="rect" id="Node000001" title="Handles the timer." alt="" coords="5,32,86,60"/>
+<area shape="rect" id="Node000002" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="150,5,234,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,36,137,28,132,31,87,41"/>
+<area shape="rect" id="Node000003" href="$db/dbe/sched_8c.html#a9008cc0035bc84fe07374b2c370b01f3" title="Wake up all sleeping threads if possible." alt="" coords="134,57,251,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="86,50,121,58,116,59,86,55"/>
 </map>

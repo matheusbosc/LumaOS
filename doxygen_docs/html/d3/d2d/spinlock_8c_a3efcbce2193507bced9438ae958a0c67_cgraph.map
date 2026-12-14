@@ -1,0 +1,7 @@
+<map id="spin_unlock_irq_restore" name="spin_unlock_irq_restore">
+<area shape="rect" id="Node000001" title="Restore the irq flags and release a spinlock." alt="" coords="5,32,181,60"/>
+<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#afa914bece80fdf36f845fa2466fc7e02" title="Restores the IRQ and re&#45;enables interrupts (used when using a variable that is modified by an interru..." alt="" coords="232,5,324,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,31,219,27,214,29,182,36"/>
+<area shape="rect" id="Node000003" href="$d3/d2d/spinlock_8c.html#a3e1ce11eb470eb4577c8fcafbf6fad66" title="Release a spinlock." alt="" coords="229,57,327,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,55,216,62,210,62,181,61"/>
+</map>

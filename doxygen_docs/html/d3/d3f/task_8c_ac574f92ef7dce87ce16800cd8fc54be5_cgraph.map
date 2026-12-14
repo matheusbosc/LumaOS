@@ -1,10 +1,7 @@
 <map id="thread_exit" name="thread_exit">
-<area shape="rect" id="Node000001" title="Exits the current task and mark it as done." alt="" coords="5,68,96,98"/>
-<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="26,68,23,59,26,50,36,44,51,41,67,44,76,52,71,53,64,49,50,47,37,49,30,53,28,59,32,67"/>
-<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="147,29,218,59"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,67,135,57,130,60,97,72"/>
-<area shape="rect" id="Node000003" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="144,107,222,136"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="96,93,131,105,126,106,96,99"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="159,28,155,20,158,11,168,5,183,3,199,5,209,14,203,14,197,10,183,8,170,10,163,14,161,20,164,30"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="159,105,155,98,158,88,168,82,183,80,199,83,209,92,203,91,197,88,183,85,170,87,163,92,161,98,164,108"/>
+<area shape="rect" id="Node000001" title="Exits the current task and mark it as done." alt="" coords="5,32,101,60"/>
+<area shape="rect" id="Node000002" href="$d2/de7/irq_8h.html#a08d49234de27139e3d11cbd3486b45ba" title="Saves the IRQ and disables interrupts (used when using a variable that is modified by an interrupt)." alt="" coords="153,5,229,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,34,139,28,135,31,102,39"/>
+<area shape="rect" id="Node000003" href="$d3/d3f/task_8c.html#a1a3931f76bd0ec0bb884d93b56b1c7c0" title="Pick the next task to run." alt="" coords="149,57,233,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="101,52,136,60,131,61,101,57"/>
 </map>
