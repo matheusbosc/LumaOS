@@ -13,6 +13,8 @@
 
 #include "kernel/task.h"
 
+extern struct console main_console;
+
 /**
  * Halts the CPU
  */
@@ -26,10 +28,21 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
 
     asm volatile ("cli");  // 1. Disable Interrupts
 
-    set_bg_color(COLOR_BLUE_BRIGHT);
+    main_console.original_bg_color = COLOR_BLUE;
+    main_console.bg_color = COLOR_BLUE;
+
     console_clear();
 
-    kprintf("================\n= KERNEL PANIC =\n================\n");  // 2. Print Banner
+    for (int i = 0; i < main_console.cols; i++)
+        kprintf("=");
+    kprintf("===");
+    main_console.cursor_col = main_console.cols / 2 - 6;
+    kprintf("KERNEL PANIC");
+    main_console.cursor_col = main_console.cols - 3;
+    kprintf("===\n");
+    for (int i = 0; i < main_console.cols; i++)
+        kprintf("=");
+
 
     va_list ap;
     va_start(ap, func);
@@ -49,22 +62,31 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
 
     int_to_str(line_int, line); // Convert the int to a string and store it in line
 
-    char txt[strlen(file) + line_len + strlen(fmt) + strlen(func) + 9]; // A string to hold all the information
+    uint64_t len = strlen(file) + line_len + strlen(fmt) + strlen(func) + 23;
+    char txt[len]; // A string to hold all the information
     txt[0] = '\0'; // Initialize is with a \0
 
     // Build the string with all the info
+    strcat(txt, "\033[2m");
     strcat(txt, file);
     strcat(txt, ": ");
     strcat(txt, line);
     strcat(txt, " -> ");
     strcat(txt, func);
-    strcat(txt, ": ");
+    strcat(txt, ": \033[22mMSG: ");
     strcat(txt, fmt);
 
-    set_bg_color(COLOR_BLUE_BRIGHT);
+    main_console.cursor_row += 2;
+    main_console.cursor_col = (main_console.cols / 2) - (len / 2);
     kvprintf(txt, ap);  // 3. Print location and message
-    set_bg_color(COLOR_BLUE_BRIGHT);
-    kprintf("\nThread: %lu  %s\n", current->id, current->name);
+
+    main_console.cursor_row += 1;
+    main_console.cursor_col = (main_console.cols / 2) - 4;
+    kprintf("--------");
+
+    kprintf("\n\n  \033[2mTECHNICAL INFO:\033[22m\n");
+    kprintf("  Thread: id=%lu  name=%s\n", current->id, current->name);
+    kprintf("  Process: pid=%lu  uid=%lu  gid=%lu\n", 0, 0, 0);
 
     // 4. Print control registers, and stack and frame pointers
 
@@ -85,13 +107,13 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
     uintptr_t stack_pointer;
     asm volatile ("mov %%rsp, %0" : "=r"(stack_pointer));
 
-    set_bg_color(COLOR_BLUE_BRIGHT);
-    kprintf("\nCR0: 0x%x\nCR2: 0x%x\nCR3: 0x%x\nCR4: 0x%x\n\nFP: %p\nSP: %p\n\n", cr0, cr2, cr3, cr4, rbp, (void *) stack_pointer);
+    kprintf("\n\n");
+    kprintf("  CR0: \033[95m0x%lx\033[97m    CR2: \033[95m0x%lx\033[97m    CR3: \033[95m0x%lx\033[97m    CR4: \033[95m0x%lx\033[97m\n", cr0, cr2, cr3, cr4);
+    kprintf("  FP: \033[95m%p\033[97m    SP: \033[95m%p\033[97m\n\n", rbp, (void *) stack_pointer);
 
     // 5. Backtrace
 
-    set_bg_color(COLOR_BLUE_BRIGHT);
-    kprintf("Stack Backtrace:\n");
+    kprintf("  Stack Backtrace:\n");
 
     #define MAX_DEPTH 16
 
@@ -113,8 +135,7 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
         if (return_addr == 0)
             break;
 
-        set_bg_color(COLOR_BLUE_BRIGHT);
-        kprintf("%16p: Return Addr %16p\n",
+        kprintf("  \033[95m%16p\033[97m: Return Addr \033[95m%16p\033[97m\n",
                 (void *) stack_frame,
                 (void *) return_addr);
 
@@ -126,8 +147,16 @@ __attribute__((noreturn)) void panic_at(const char *file, int line_int, const ch
         rbp = (uint64_t *) previous_rbp;
     }
 
-    set_bg_color(COLOR_BLUE_BRIGHT);
-    kprintf("\n==========================\n=       END OF LOG       =\n==========================\n");
+    main_console.cursor_row = main_console.rows - 3;
+    for (int i = 0; i < main_console.cols; i++)
+        kprintf("=");
+    kprintf("===");
+    main_console.cursor_col = main_console.cols / 2 - 5;
+    kprintf("END OF LOG");
+    main_console.cursor_col = main_console.cols - 3;
+    kprintf("===\n");
+    for (int i = 0; i < main_console.cols; i++)
+        kprintf("=");
 
     va_end(ap);
 

@@ -133,6 +133,8 @@ void kmain(void) {
     interrupt_system_init();        // Initialize interrupt system
     task_init();
 
+    PANIC("Test");
+
     // Initialization successful
     LOG_INFO("LumaOS Initialization Complete!\nPress any key to continue...");
     kbd_getchar();
