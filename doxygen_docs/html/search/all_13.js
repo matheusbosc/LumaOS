@@ -43,5 +43,7 @@ var searchData=
   ['strcmp_40',['strcmp',['../d7/d63/kstring_8h.html#a11bd144d7d44914099a3aeddf1c8567d',1,'strcmp(const char *s1, const char *s2):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a11bd144d7d44914099a3aeddf1c8567d',1,'strcmp(const char *s1, const char *s2):&#160;kstring.c']]],
   ['strlen_41',['strlen',['../d7/d63/kstring_8h.html#a008e171a518fe0e0352f31b245e03875',1,'strlen(const char *str):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a008e171a518fe0e0352f31b245e03875',1,'strlen(const char *str):&#160;kstring.c']]],
   ['strncmp_42',['strncmp',['../d7/d63/kstring_8h.html#a07f4a84c11c106e95c32b6ab509346ef',1,'strncmp(const char *s1, const char *s2, size_t n):&#160;kstring.c'],['../d6/d19/kstring_8c.html#a07f4a84c11c106e95c32b6ab509346ef',1,'strncmp(const char *s1, const char *s2, size_t n):&#160;kstring.c']]],
-  ['sub_5frgb_43',['sub_rgb',['../da/dec/color_8h.html#aa171b9215addc18a89315aa9d05c0200',1,'sub_rgb(struct rgb a, struct rgb b):&#160;color.c'],['../d5/def/color_8c.html#aa171b9215addc18a89315aa9d05c0200',1,'sub_rgb(struct rgb a, struct rgb b):&#160;color.c']]]
+  ['sub_5frgb_43',['sub_rgb',['../da/dec/color_8h.html#aa171b9215addc18a89315aa9d05c0200',1,'sub_rgb(struct rgb a, struct rgb b):&#160;color.c'],['../d5/def/color_8c.html#aa171b9215addc18a89315aa9d05c0200',1,'sub_rgb(struct rgb a, struct rgb b):&#160;color.c']]],
+  ['syscall_2ec_44',['syscall.c',['../db/dd8/syscall_8c.html',1,'']]],
+  ['syscall_2eh_45',['syscall.h',['../de/ddf/syscall_8h.html',1,'']]]
 ];

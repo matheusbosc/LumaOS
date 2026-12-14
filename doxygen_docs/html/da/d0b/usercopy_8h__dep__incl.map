@@ -1,0 +1,5 @@
+<map id="kernel/src/include/mm/usercopy.h" name="kernel/src/include/mm/usercopy.h">
+<area shape="rect" id="Node000001" title="Provides utilities for safely copying memory in user mode." alt="" coords="31,5,166,50"/>
+<area shape="rect" id="Node000002" href="$d1/d2d/usercopy_8c.html" title="Provides utilities for safely copying memory in user mode." alt="" coords="5,98,192,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,64,101,98,96,96,97,68"/>
+</map>
